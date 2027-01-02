@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-10",
+  "to": "sealed.more_time",
+  "seq": 513,
+  "repeat": false,
+  "refused": {
+    "cause": "stale",
+    "says": "It has been given more time already: it ends at 11:25.",
+    "retry": "no"
+  }
+}

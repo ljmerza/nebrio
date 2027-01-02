@@ -1,0 +1,5 @@
+{
+  "cause": "from_an_agent",
+  "says": "Sign-ins can't be changed from inside an agent's session.",
+  "exitCode": 77
+}

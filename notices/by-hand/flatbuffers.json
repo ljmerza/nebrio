@@ -1,0 +1,22 @@
+{
+  "name": "FlatBuffers in emoji2",
+  "version": "1.12.0",
+  "from": "https://github.com/google/flatbuffers",
+  "licence": "Apache-2.0",
+  "why": "androidx.emoji2 holds a copy under a name of its own. The version stands in the copy (Constants.class); holder and licence in the file Table.java at the tag v1.12.0.",
+  "covers": [
+    {
+      "paths": [
+        "**/androidx/emoji2/text/flatbuffer/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright 2014 Google Inc. All rights reserved."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-6",
+  "to": "session.tool_calls",
+  "seq": 708,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "callId": "tc-3",
+        "server": {
+          "text": "tests",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "run_suite",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238488000,
+        "where": "background",
+        "canStop": false
+      }
+    ],
+    "total": 1,
+    "readAt": 1797238800000
+  }
+}

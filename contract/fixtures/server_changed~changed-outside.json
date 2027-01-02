@@ -1,0 +1,53 @@
+{
+  "type": "server_changed",
+  "seq": 3004,
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "scheduled_messages"
+    ],
+    "can": {
+      "signInOnScreen": false
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000,
+    "timeZone": "Europe/London",
+    "battery": {
+      "kind": "none"
+    }
+  },
+  "notices": [
+    {
+      "kind": "changed_outside",
+      "says": "The server's settings were changed outside Nebrio. Isolated sessions are off, and so is starting them by command, until you turn them on again.",
+      "at": 1797238680000
+    },
+    {
+      "kind": "set_aside",
+      "says": "The list of schedules couldn't be read and was set aside. Nothing in it runs. 3 were lost.",
+      "at": 1797238680000
+    },
+    {
+      "kind": "newer_version",
+      "says": "The list of kept packages was written by a newer Nebrio. It was set aside as it is, and this version begins a new one.",
+      "at": 1797238680000
+    }
+  ]
+}

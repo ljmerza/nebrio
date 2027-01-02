@@ -1,0 +1,12 @@
+{
+  "type": "isolated_choices.change",
+  "requestId": "r-c2-19",
+  "basedOn": "ch-7",
+  "change": {
+    "kind": "agents_most_minutes",
+    "minutes": 60
+  },
+  "confirmed": [
+    "cf-wider-3"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "speech.failed",
+  "takeId": "take-1",
+  "why": "too_slow",
+  "says": "This computer is too busy to listen."
+}

@@ -1,0 +1,11 @@
+{
+  "for": "maven:androidx.camera:camera-core@1.6.2",
+  "why": "Compiled from CameraX's own source. The library beside it, which holds libyuv, has an entry of its own.",
+  "covers": [
+    {
+      "paths": [
+        "**/libsurface_util_jni.so"
+      ]
+    }
+  ]
+}

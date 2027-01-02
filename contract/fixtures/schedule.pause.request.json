@@ -1,0 +1,6 @@
+{
+  "type": "schedule.pause",
+  "requestId": "r-1u5",
+  "scheduleId": "sch-backup-1",
+  "paused": true
+}

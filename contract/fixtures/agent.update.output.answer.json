@@ -1,0 +1,14 @@
+{
+  "type": "answer",
+  "requestId": "r-yl-7c1e",
+  "to": "agent.update.output",
+  "seq": 224,
+  "repeat": false,
+  "ok": {
+    "lines": [
+      "Checking for updates…",
+      "Updating to 2.1.342…"
+    ],
+    "ended": false
+  }
+}

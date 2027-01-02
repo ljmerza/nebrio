@@ -1,0 +1,12 @@
+{
+  "name": "Expat in Skia",
+  "version": "2.7.4",
+  "from": "https://github.com/libexpat/libexpat",
+  "licence": "MIT",
+  "why": "It is built into Skiko's library, which says nothing of it. The version stands in the libraries for Linux and Windows.",
+  "texts": [
+    {
+      "file": "expat-COPYING.txt"
+    }
+  ]
+}

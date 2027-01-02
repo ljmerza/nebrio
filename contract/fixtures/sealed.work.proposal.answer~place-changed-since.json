@@ -1,0 +1,49 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-32",
+  "to": "sealed.work.proposal",
+  "seq": 532,
+  "repeat": false,
+  "ok": {
+    "sessionId": "e7e7e7e7-copy",
+    "digest": "ede70afe13aa7886be3d01f921563385a130b5380d102d83e52ce611aa124df1",
+    "place": {
+      "kind": "can",
+      "host": "git.example.org:2222",
+      "path": "someone/choirbook",
+      "over": "ssh",
+      "base": "main",
+      "changedSince": true,
+      "mark": "pm-3",
+      "pull": {
+        "kind": "cannot",
+        "why": "host_not_known",
+        "says": "Nebrio can't open pull requests at git.example.org. The branch can be pushed."
+      }
+    },
+    "branch": "nebrio/Cut-the-rehearsal-recordings",
+    "title": "Cut the rehearsal recordings into songs",
+    "text": "Cuts at each long pause, then names the songs. Adds tests.",
+    "author": "Priya Example <priya@example.org>",
+    "messages": [
+      {
+        "id": "a94a8fe5ccb19ba61c4c0873d391e987982fbbd3",
+        "message": {
+          "text": "Cut recordings at the pauses\n\nAlso names the songs.",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      }
+    ],
+    "files": 5,
+    "marked": [
+      "LICENSE",
+      ".husky/pre-commit",
+      ".github/workflows/test.yml"
+    ],
+    "closed": [
+      ".env"
+    ]
+  }
+}

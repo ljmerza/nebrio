@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-12",
+  "to": "session.awaited",
+  "seq": 2612,
+  "repeat": false,
+  "refused": {
+    "cause": "moved",
+    "says": "This was cleared. Continue in the conversation started after it.",
+    "retry": "no",
+    "moved": {
+      "to": "0c4d9e77-choirbook",
+      "how": "cleared",
+      "old": "still_there",
+      "at": 1797238740000
+    }
+  }
+}

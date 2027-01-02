@@ -1,0 +1,37 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-8",
+  "to": "session.tool_calls",
+  "seq": 710,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "callId": "tc-3",
+        "server": {
+          "text": "tests",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "run_suite",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238488000,
+        "where": "another_computer",
+        "canStop": false,
+        "inventedLater": {
+          "a": 1
+        }
+      }
+    ],
+    "total": 1,
+    "readAt": 1797238800000,
+    "inventedLater": {
+      "a": 1
+    }
+  }
+}

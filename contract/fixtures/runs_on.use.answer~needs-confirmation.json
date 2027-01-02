@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-9",
+  "to": "runs_on.use",
+  "seq": 2311,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-ro-1",
+      "kind": "use_entry",
+      "says": "New sessions start on \"Orchard key\" from now on. 6 sessions run on others and stay there.",
+      "warning": "You pay Anthropic for what is used, apart from any subscription.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

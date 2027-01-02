@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-c1-6",
+  "to": "session.move_provider",
+  "seq": 485,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "Two sub-agents and one command are running; changing the provider stops them.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-mp-1",
+      "kind": "interrupt_work",
+      "says": "Another provider means starting the program running this session again. That ends it and stops two sub-agents and one command that are running.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

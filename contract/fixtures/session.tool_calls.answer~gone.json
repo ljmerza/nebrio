@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-9",
+  "to": "session.tool_calls",
+  "seq": 711,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "Nothing runs in this session any more: it is over.",
+    "retry": "no"
+  }
+}

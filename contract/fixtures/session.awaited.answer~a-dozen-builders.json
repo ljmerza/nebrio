@@ -1,0 +1,316 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-2",
+  "to": "session.awaited",
+  "seq": 2602,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-20",
+        "kind": "command",
+        "name": {
+          "text": "Build all parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236340000,
+        "alike": {
+          "text": "./build-all.sh",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "last": {
+          "text": "12 run under it",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-21",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the organ part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236340000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/organ.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238797000
+      },
+      {
+        "thingId": "th-22",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the choir part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236344000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/choir.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238794000
+      },
+      {
+        "thingId": "th-23",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the strings part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236348000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/strings.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238791000
+      },
+      {
+        "thingId": "th-24",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the brass part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236352000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/brass.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238788000
+      },
+      {
+        "thingId": "th-25",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the winds part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236356000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/winds.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238785000
+      },
+      {
+        "thingId": "th-26",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the harp part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236360000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/harp.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238782000
+      },
+      {
+        "thingId": "th-27",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the bells part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236364000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/bells.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238779000
+      },
+      {
+        "thingId": "th-28",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the solo part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236368000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/solo.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238776000
+      },
+      {
+        "thingId": "th-29",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the descant part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236372000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/descant.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238773000
+      },
+      {
+        "thingId": "th-30",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the continuo part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236376000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/continuo.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238770000
+      },
+      {
+        "thingId": "th-31",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the narrator part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236380000,
+        "under": "th-20",
+        "program": "claude_code",
+        "last": {
+          "text": "Edited parts/narrator.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238767000
+      },
+      {
+        "thingId": "th-32",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the children part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797236384000,
+        "under": "th-20",
+        "program": "codex",
+        "last": {
+          "text": "Edited parts/children.ly",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238764000
+      }
+    ],
+    "total": 13,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

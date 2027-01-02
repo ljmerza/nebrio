@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-120",
+  "to": "speech.fetch",
+  "seq": 535,
+  "repeat": false,
+  "refused": {
+    "cause": "stale",
+    "says": "It is another size now than the one you saw. Refresh and try again.",
+    "retry": "no"
+  }
+}

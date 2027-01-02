@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-ue-7c1e",
+  "to": "session.move_provider",
+  "seq": 143,
+  "repeat": false,
+  "ok": {
+    "sessionId": "0d9e8f7a-reports",
+    "copied": false
+  }
+}

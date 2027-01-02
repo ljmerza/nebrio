@@ -1,0 +1,35 @@
+{
+  "type": "session.start",
+  "requestId": "r-c2-1",
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "less",
+    "readFolders": [],
+    "onCopy": true,
+    "less": {
+      "network": "places",
+      "clean": "no",
+      "places": {
+        "lists": [
+          "packages",
+          "project_code"
+        ],
+        "names": [
+          "docs.python.org"
+        ]
+      }
+    },
+    "minutes": 30,
+    "finish": {
+      "kind": "after",
+      "minutes": 10
+    },
+    "presetId": "ps-choirbook-fix"
+  },
+  "confirmed": [
+    "cf-less-5",
+    "cf-places-5"
+  ]
+}

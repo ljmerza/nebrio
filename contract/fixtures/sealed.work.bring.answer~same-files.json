@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-3-53",
+  "to": "sealed.work.bring",
+  "seq": 458,
+  "repeat": false,
+  "refused": {
+    "cause": "folder_changed",
+    "says": "Your folder has changes in recordings/cut.py too. Nothing was brought. It can be brought as a branch.",
+    "retry": "no",
+    "realFolder": {
+      "state": "same_files",
+      "files": [
+        "recordings/cut.py"
+      ]
+    }
+  }
+}

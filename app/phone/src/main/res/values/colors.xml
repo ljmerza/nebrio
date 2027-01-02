@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The look's colours (look/src/commonMain/kotlin/atlas/Palette.kt), for what Android draws outside Compose. -->
+<resources>
+    <color name="page">#FF060A17</color>
+    <color name="words">#FFF1E9D6</color>
+    <color name="quiet">#FF8E8C80</color>
+    <color name="hairline">#FF252A3A</color>
+    <color name="go">#FF6FE0C2</color>
+    <color name="yours_now">#FFFFA63C</color>
+</resources>

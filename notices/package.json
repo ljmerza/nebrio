@@ -1,0 +1,10 @@
+{
+  "name": "nebrio-notices",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "types": "tsc -p .",
+    "test": "node --test --test-concurrency=2 'test/**/*.test.ts'"
+  }
+}

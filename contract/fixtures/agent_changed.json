@@ -1,0 +1,92 @@
+{
+  "type": "agent_changed",
+  "seq": 2085,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "wait",
+        "window": "short",
+        "endsAt": 1797246000000
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1",
+      "says": "Usage limit reached ∙ resets 11:00",
+      "resumesAt": 1797246000000
+    },
+    "modelsOut": [
+      {
+        "model": {
+          "id": "opus",
+          "label": "Opus 5.5"
+        },
+        "endsAt": 1797498000000
+      }
+    ],
+    "allowance": {
+      "state": "read",
+      "windows": [
+        {
+          "which": "short",
+          "lengthMinutes": 300,
+          "usedPercent": 100,
+          "resetsAt": 1797246000000,
+          "atLimit": true
+        },
+        {
+          "which": "week",
+          "lengthMinutes": 10080,
+          "usedPercent": 43,
+          "resetsAt": 1797584400000,
+          "atLimit": false
+        }
+      ],
+      "readAt": 1797238680000,
+      "trust": "fresh",
+      "perModel": {
+        "state": "read",
+        "models": [
+          {
+            "model": {
+              "id": "opus",
+              "label": "Opus 5.5"
+            },
+            "usedPercent": 100,
+            "resetsAt": 1797498000000,
+            "atLimit": true
+          }
+        ],
+        "readAt": 1797237600000
+      }
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 2
+  }
+}

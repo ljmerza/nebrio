@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-sl-7c1e",
+  "to": "message.send",
+  "seq": 108,
+  "repeat": false,
+  "refused": {
+    "cause": "terminal_has_words",
+    "says": "Someone left words in the terminal's box.",
+    "retry": "no",
+    "terminalWords": {
+      "text": "check why the cover",
+      "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  }
+}

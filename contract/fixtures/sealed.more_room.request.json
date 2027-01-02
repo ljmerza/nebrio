@@ -1,0 +1,9 @@
+{
+  "type": "sealed.more_room",
+  "requestId": "r-c7-9",
+  "sessionId": "d4e5f6a7-lists",
+  "disk": {
+    "kind": "up_to",
+    "gb": 20
+  }
+}

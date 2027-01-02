@@ -1,0 +1,7 @@
+{
+  "type": "toolserver.details",
+  "requestId": "r-td-1",
+  "agent": "claude_code",
+  "name": "linear",
+  "folder": "/home/priya/code/choirbook"
+}

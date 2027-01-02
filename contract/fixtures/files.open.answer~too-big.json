@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-1sg",
+  "to": "files.open",
+  "seq": 2321,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "60 GB is more than can be fetched (2 GB).",
+    "retry": "no",
+    "file": {
+      "why": "in_words",
+      "size": 64424509440,
+      "limit": 2147483648
+    }
+  }
+}

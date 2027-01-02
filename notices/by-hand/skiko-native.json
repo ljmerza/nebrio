@@ -1,0 +1,21 @@
+{
+  "name": "Skia in Skiko",
+  "version": "m150-1f14f1166a",
+  "from": "https://github.com/JetBrains/skiko",
+  "licence": "BSD-3-Clause",
+  "why": "The library that draws the app. Skiko brings it ready built, with Skia and what Skia is built with in it, and says nothing of them in its jar. Each of those parts has an entry of its own (skia-*.json); which system's library has which was found in the built files.",
+  "covers": [
+    {
+      "paths": [
+        "**/app/{lib,}skiko-*.{so,dylib,dll}",
+        "**/app/icudtl.dat"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "skia-LICENSE.txt"
+    }
+  ],
+  "expected": true
+}

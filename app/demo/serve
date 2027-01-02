@@ -1,0 +1,4 @@
+#!/bin/sh
+# Serves the two made-up computers, to this computer only, and prints the links to pair a real app with. Ctrl+C ends it.
+cd "$(dirname "$0")/.." || exit 1
+exec ./gradlew --offline -q --console=plain -I demo/demo.init.gradle.kts :demo:serve "$@"

@@ -1,0 +1,66 @@
+{
+  "found": true,
+  "version": "2.9.4",
+  "running": true,
+  "ports": [
+    41870,
+    41871
+  ],
+  "takesOut": [
+    {
+      "kind": "service",
+      "path": "/home/priya/.config/systemd/user/nebrio.service",
+      "says": "The older program's service is stopped and taken out."
+    },
+    {
+      "kind": "hook",
+      "path": "/home/priya/.claude/settings.json",
+      "says": "Its one hook is taken out; every other line stays."
+    },
+    {
+      "kind": "shell_line",
+      "path": "/home/priya/.bashrc",
+      "says": "The lines between its two marks."
+    },
+    {
+      "kind": "command",
+      "path": "/home/priya/.local/bin/nebrio",
+      "says": "The older program's command. The new one takes its place; the old one is written down."
+    },
+    {
+      "kind": "container",
+      "path": "nebrio-older-box",
+      "says": "A container of its own that still runs is stopped."
+    }
+  ],
+  "dataFolder": "/home/priya/.local/share/nebrio",
+  "notRead": [
+    {
+      "what": "pairings",
+      "count": 3,
+      "writeDown": "Nothing: pair each device again."
+    },
+    {
+      "what": "accounts",
+      "count": 2,
+      "writeDown": "The names you gave them, and sign in to each again."
+    },
+    {
+      "what": "schedules",
+      "count": 1,
+      "writeDown": "When it goes and what it says."
+    },
+    {
+      "what": "settings",
+      "writeDown": "Which folder your new projects are made in."
+    }
+  ],
+  "openSessions": [
+    {
+      "name": "Print the alto parts",
+      "folder": "/home/priya/code/choirbook",
+      "agent": "claude_code"
+    }
+  ],
+  "openSessionsUnknown": false
+}

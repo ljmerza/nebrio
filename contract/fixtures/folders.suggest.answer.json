@@ -1,0 +1,29 @@
+{
+  "type": "answer",
+  "requestId": "r-vx-7c1e",
+  "to": "folders.suggest",
+  "seq": 176,
+  "repeat": false,
+  "ok": {
+    "recent": [
+      {
+        "path": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "latestUseAt": 1797235200000,
+        "repository": "github.com/priya/choirbook",
+        "hidden": false,
+        "computerMayAsk": false
+      }
+    ],
+    "projects": [
+      {
+        "path": "/home/priya/code/choirbook-wt2",
+        "name": "choirbook-wt2",
+        "repository": "github.com/priya/choirbook",
+        "hidden": false,
+        "computerMayAsk": false
+      }
+    ],
+    "elsewhere": []
+  }
+}

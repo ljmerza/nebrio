@@ -1,0 +1,12 @@
+{
+  "type": "speech_changed",
+  "seq": 528,
+  "speech": {
+    "state": {
+      "kind": "humming",
+      "tune": "none"
+    },
+    "languages": [],
+    "checkedAt": 1797238800000
+  }
+}

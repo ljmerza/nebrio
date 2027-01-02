@@ -1,0 +1,8 @@
+{
+  "type": "provider.remove",
+  "requestId": "r-1qm",
+  "confirmed": [
+    "cf-remove-provider-1"
+  ],
+  "providerId": "pv-basalt"
+}

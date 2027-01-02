@@ -1,0 +1,15 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1t7",
+  "scheduleId": "sch-backup-1",
+  "what": {
+    "kind": "message",
+    "sessionId": "6b1f0e2a-choirbook",
+    "text": "Compare last night's backup with the scores folder and list what is missing.",
+    "attachments": []
+  },
+  "when": {
+    "kind": "daily",
+    "time": "06:20"
+  }
+}

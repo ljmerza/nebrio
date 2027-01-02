@@ -1,0 +1,5 @@
+{
+  "cause": "in_use",
+  "says": "\"Home\" is in use, or a session runs with it. Use another first.",
+  "exitCode": 1
+}

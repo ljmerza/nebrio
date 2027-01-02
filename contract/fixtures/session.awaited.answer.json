@@ -1,0 +1,188 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-1",
+  "to": "session.awaited",
+  "seq": 2601,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-1",
+        "kind": "command",
+        "name": {
+          "text": "Run the whole test suite",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797235680000,
+        "alike": {
+          "text": "npm test",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-2",
+        "kind": "helper",
+        "name": {
+          "text": "Check the hymn numbers",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797237360000,
+        "last": {
+          "text": "Read scores/advent.json",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238796000,
+        "helperId": "a81f3c"
+      },
+      {
+        "thingId": "th-3",
+        "kind": "workflow",
+        "name": {
+          "text": "Proofread every page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797237480000,
+        "last": {
+          "text": "Between two steps",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238791000
+      },
+      {
+        "thingId": "th-4",
+        "kind": "isolated",
+        "name": {
+          "text": "Try the new page breaker",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "asks_you",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797237720000,
+        "last": {
+          "text": "May it write to the scores folder?",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238620000,
+        "sessionId": "5e2d7710-choirbook"
+      },
+      {
+        "thingId": "th-5",
+        "kind": "agent_program",
+        "name": {
+          "text": "Write the cover page for the summer book",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797237900000,
+        "last": {
+          "text": "Edited covers/summer.svg",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238789000,
+        "program": "claude_code",
+        "sessionId": "c03a9e15-choirbook"
+      },
+      {
+        "thingId": "th-6",
+        "kind": "announced",
+        "name": {
+          "text": "Print proofs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797238260000,
+        "alike": {
+          "text": "Print proofs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "last": {
+          "text": "Page 14 of 40",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238780000,
+        "progress": {
+          "done": 14,
+          "of": 40
+        }
+      },
+      {
+        "thingId": "th-7",
+        "kind": "watch",
+        "name": {
+          "text": "Wait for the print shop's answer",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797238440000,
+        "alike": {
+          "text": "tail -f shop.log",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-8",
+        "kind": "tool_call",
+        "name": {
+          "text": "music-search: find_editions",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238560000,
+        "callId": "tc-9"
+      }
+    ],
+    "total": 8,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-w4-7c1e",
+  "to": "web.open",
+  "seq": 180,
+  "repeat": false,
+  "ok": {
+    "url": "https://192.168.44.6:6328/w/wl_7Hk2Pq9Xz/",
+    "expiresAt": 1797282000000
+  }
+}

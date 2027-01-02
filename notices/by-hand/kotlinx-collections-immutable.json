@@ -1,0 +1,23 @@
+{
+  "name": "kotlinx.collections.immutable in Compose",
+  "version": "as in androidx.compose.runtime 1.12.1",
+  "from": "https://github.com/Kotlin/kotlinx.collections.immutable",
+  "licence": "Apache-2.0",
+  "why": "androidx.compose.runtime holds a copy under a name of its own. The line stands in the sources of runtime-android 1.12.1.",
+  "covers": [
+    {
+      "paths": [
+        "**/androidx/compose/runtime/external/kotlinx/collections/immutable/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright 2016-2020 JetBrains s.r.o."
+  ],
+  "expected": true
+}

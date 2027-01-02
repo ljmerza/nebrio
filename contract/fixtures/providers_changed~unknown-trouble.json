@@ -1,0 +1,35 @@
+{
+  "type": "providers_changed",
+  "seq": 2231,
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://models.basalt.example",
+      "hasKey": true,
+      "models": {
+        "main": "basalt/large",
+        "small": "basalt/small"
+      },
+      "name": "Basalt relay",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 2,
+      "trouble": {
+        "kind": "overgrown",
+        "since": 1797237600000,
+        "sessionsWaiting": 2,
+        "occurrence": "oc-pv-overgrown",
+        "says": "Ivy everywhere."
+      },
+      "id": "pv-basalt",
+      "revision": "pr-4"
+    }
+  ]
+}

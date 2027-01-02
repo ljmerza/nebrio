@@ -1,0 +1,29 @@
+{
+  "name": "Cascadia Mono",
+  "version": "2407.024",
+  "from": "https://github.com/microsoft/cascadia-code",
+  "licence": "OFL-1.1",
+  "why": "A font is in no list. Code, paths and the terminal are set in it. Name, version, copyright and licence are those the files themselves say; the two are the static, upright weights of that release, unchanged.",
+  "covers": [
+    {
+      "paths": [
+        "**/{CascadiaMono,cascadia_mono}{,-*,_*,[*}.{otf,ttf}"
+      ],
+      "sha256": [
+        "06520d032ec274fa5040b22c6f4a1d829081b24ba40b2da56dae89bf10c7b481",
+        "b22cb603ed23cac36e8444846e1841caca21719a5e852780a8d37ae7a49b0a36"
+      ]
+    },
+    {
+      "paths": [
+        "**/atlas/fonts/OFL-CascadiaMono.txt"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "OFL-CascadiaMono.txt"
+    }
+  ],
+  "expected": true
+}

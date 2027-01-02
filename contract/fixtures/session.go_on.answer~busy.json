@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1vf",
+  "to": "session.go_on",
+  "seq": 2428,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "See to it in the session's own terminal: nothing could be arranged from here.",
+    "retry": "later"
+  }
+}

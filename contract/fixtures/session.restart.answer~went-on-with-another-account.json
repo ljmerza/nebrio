@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-54",
+  "to": "session.restart",
+  "seq": 666,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "sessionId": "9c9c9c9c-on"
+  }
+}

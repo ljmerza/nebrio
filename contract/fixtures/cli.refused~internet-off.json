@@ -1,0 +1,5 @@
+{
+  "cause": "internet_off",
+  "says": "The owner has said that isolated sessions an agent starts have no internet. Nothing was started. Add --no-internet, or do this work without one.",
+  "exitCode": 69
+}

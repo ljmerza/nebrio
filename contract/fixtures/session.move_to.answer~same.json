@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-29",
+  "to": "session.move_to",
+  "seq": 2328,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "This session runs on \"Home\" already.",
+    "retry": "no",
+    "field": "runsOn"
+  }
+}

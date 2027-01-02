@@ -1,0 +1,9 @@
+{
+  "type": "menu.choose",
+  "requestId": "r-tc-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "showingId": "show-31",
+  "press": {
+    "kind": "submit"
+  }
+}

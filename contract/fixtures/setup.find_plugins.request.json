@@ -1,0 +1,6 @@
+{
+  "type": "setup.find_plugins",
+  "requestId": "r-yd-7c1e",
+  "agent": "claude_code",
+  "query": "lint"
+}

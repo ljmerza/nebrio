@@ -1,0 +1,16 @@
+{
+  "type": "signin_changed",
+  "seq": 2137,
+  "signIn": {
+    "attemptId": "at-7",
+    "kind": "plan",
+    "startedAt": 1797238620000,
+    "endsAt": 1797239520000,
+    "replacing": false,
+    "step": {
+      "at": "page",
+      "address": "https://claude.example/oauth/authorize?code=true&client_id=made-up&state=kJ3vQ",
+      "windowPossible": false
+    }
+  }
+}

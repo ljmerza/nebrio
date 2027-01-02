@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1ro",
+  "to": "chat.unfollow",
+  "seq": 2293,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

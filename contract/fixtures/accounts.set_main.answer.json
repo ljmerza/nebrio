@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-42",
+  "to": "accounts.set_main",
+  "seq": 650,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

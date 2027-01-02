@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1wm",
+  "to": "sealed.limit.set",
+  "seq": 2471,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "It can be 1, 3, 5, 10 or no limit.",
+    "retry": "no",
+    "field": "limit.count"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "health.read",
+  "requestId": "r-ym-7c1e",
+  "agent": "claude_code",
+  "refresh": true
+}

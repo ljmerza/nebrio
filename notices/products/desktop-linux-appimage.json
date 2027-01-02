@@ -1,0 +1,42 @@
+{
+  "ids": [
+    "nebrio-desktop-linux-x86_64-AppImage",
+    "nebrio-desktop-linux-arm64-AppImage"
+  ],
+  "title": "the desktop app for Linux, without installing",
+  "madeOf": [
+    {
+      "product": "desktop-linux-app",
+      "at": "usr"
+    }
+  ],
+  "notices": "usr/lib/app/resources/notices",
+  "own": [
+    {
+      "paths": [
+        "AppRun",
+        "nebrio-desktop.desktop"
+      ],
+      "why": "How the AppImage starts the app."
+    },
+    {
+      "paths": [
+        ".DirIcon",
+        "nebrio-desktop.png"
+      ],
+      "kinds": [
+        "picture"
+      ],
+      "why": "The owner's own drawing."
+    }
+  ],
+  "byHand": [
+    "appimage-runtime",
+    "runtime-libfuse",
+    "runtime-mimalloc",
+    "runtime-musl",
+    "runtime-squashfuse",
+    "runtime-zlib",
+    "runtime-zstd"
+  ]
+}

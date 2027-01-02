@@ -1,0 +1,63 @@
+{
+  "type": "session_changed",
+  "seq": 2017,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Print the alto parts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "main"
+    },
+    "asks": [],
+    "queue": [
+      {
+        "messageId": "msg-0b8",
+        "text": "and prune the old pear tree",
+        "attachments": [],
+        "writtenAt": 1797238260000,
+        "where": "kept_by_server",
+        "heldBecause": "may_have_arrived",
+        "changeable": true
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "turn": {
+      "startedAt": 1797238440000,
+      "waitedSeconds": 0
+    },
+    "workingWord": "Humming"
+  }
+}

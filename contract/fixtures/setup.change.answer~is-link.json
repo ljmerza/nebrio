@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1t5",
+  "to": "setup.change",
+  "seq": 2346,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "The settings file only points to another file. Change that one, at the computer.",
+    "retry": "no",
+    "file": {
+      "why": "in_words"
+    }
+  }
+}

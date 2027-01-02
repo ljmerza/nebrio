@@ -1,0 +1,6 @@
+{
+  "name": "nebrio-contract",
+  "license": "MIT",
+  "private": true,
+  "type": "module"
+}

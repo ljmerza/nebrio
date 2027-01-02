@@ -1,0 +1,8 @@
+{
+  "type": "isolated_answers.take_back",
+  "requestId": "r-c4-32",
+  "agent": "claude_code",
+  "what": {
+    "kind": "all_folders"
+  }
+}

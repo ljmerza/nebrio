@@ -1,0 +1,12 @@
+{
+  "type": "server_update_changed",
+  "seq": 48,
+  "serverUpdate": {
+    "switch": {
+      "available": false,
+      "why": "container",
+      "howToUpdate": "Fetch the new release's files into the folder you built from, then: docker compose build --pull --no-cache && docker compose up -d"
+    },
+    "now": "idle"
+  }
+}

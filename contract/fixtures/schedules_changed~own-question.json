@@ -1,0 +1,50 @@
+{
+  "type": "schedules_changed",
+  "seq": 2407,
+  "schedules": [
+    {
+      "id": "sch-start-no-internet",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "skip_asking",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        },
+        "sealed": {
+          "network": "less",
+          "readFolders": [],
+          "onCopy": true,
+          "less": {
+            "network": "maker_only",
+            "clean": "no"
+          }
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "23:40"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238560000,
+        "waitingFor": "agent_not_ready"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "last": {
+        "at": 1797205200000,
+        "result": "failed",
+        "says": "Claude Code asked a question of its own and nobody was there."
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1ww",
+  "to": "isolated_choices.change",
+  "seq": 2481,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-discard-copies-14",
+      "kind": "discard_copies",
+      "says": "Copies whose work is safely back are then deleted automatically after 14 days: 2 of the 5 kept now go at once. A copy whose work isn't back is never deleted automatically.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

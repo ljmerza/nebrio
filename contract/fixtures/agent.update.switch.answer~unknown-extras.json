@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1mn",
+  "to": "agent.update.switch",
+  "seq": 2112,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  },
+  "note": "kept in the kitchen"
+}

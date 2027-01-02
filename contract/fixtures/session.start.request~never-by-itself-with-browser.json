@@ -1,0 +1,20 @@
+{
+  "type": "session.start",
+  "requestId": "r-c2-2",
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "internet_only",
+    "readFolders": [],
+    "onCopy": true,
+    "minutes": 120,
+    "finish": {
+      "kind": "never"
+    },
+    "browser": true
+  },
+  "confirmed": [
+    "cf-seal-6"
+  ]
+}

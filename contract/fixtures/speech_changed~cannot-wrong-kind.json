@@ -1,0 +1,13 @@
+{
+  "type": "speech_changed",
+  "seq": 527,
+  "speech": {
+    "state": {
+      "kind": "cannot",
+      "why": "wrong_kind",
+      "says": "It isn't made for this kind of computer."
+    },
+    "languages": [],
+    "checkedAt": 1797238800000
+  }
+}

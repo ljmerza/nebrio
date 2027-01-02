@@ -1,0 +1,6 @@
+{
+  "type": "accounts.remove",
+  "requestId": "r-c3-45",
+  "agent": "claude_code",
+  "accountId": "ac-2"
+}

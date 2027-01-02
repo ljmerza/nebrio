@@ -1,0 +1,32 @@
+{
+  "version": "1.2.0",
+  "at": 1797238800000,
+  "serverRunning": true,
+  "exitCode": 1,
+  "checks": [
+    {
+      "id": "older_program",
+      "state": "warning",
+      "says": "A hook of the older Nebrio is still in ~/.claude/settings.json.",
+      "why": "Both would answer for the same session.",
+      "fix": "nebrio setup"
+    },
+    {
+      "id": "accounts",
+      "state": "warning",
+      "says": "CLAUDE_CODE_OAUTH_TOKEN is set in the server's environment. Nebrio passes it to no agent.",
+      "why": "Sessions would run with it, whichever account you chose.",
+      "fix": "nebrio setup"
+    },
+    {
+      "id": "speech",
+      "state": "not_checked",
+      "says": "The server isn't running, so listening wasn't tried."
+    },
+    {
+      "id": "processes",
+      "state": "fine",
+      "says": "What runs below a session can be seen."
+    }
+  ]
+}

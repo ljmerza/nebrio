@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run by Apple's installer before it lays the files down, as the person whose folder they go to. It clears what an earlier package left there.
+set -u
+stop() { printf 'Nebrio: %s\n' "$1" >&2; exit 1; }
+
+[ "$(id -u)" != 0 ] || stop "Install this from your own account: root would get a server of its own, with rights over the whole computer."
+[ -n "${HOME:-}" ] && [ -d "$HOME" ] || stop "Your own folder isn't known."
+base="$HOME/Library/Application Support/nebrio-host"
+for place in "$base" "$base/.package"; do
+  [ ! -L "$place" ] || stop "$place is a link, and Nebrio writes through none. Move it away, then open the package again."
+done
+rm -rf "${base:?}/.package" || stop "$base/.package couldn't be cleared."
+exit 0

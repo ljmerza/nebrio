@@ -1,0 +1,30 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 3142,
+  "line": {
+    "running": 2,
+    "waiting": [
+      {
+        "waitId": "wait-12",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "computer"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting",
+          "for": "rain"
+        }
+      }
+    ]
+  }
+}

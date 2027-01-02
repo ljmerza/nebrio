@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1xj",
+  "to": "changes.diff",
+  "seq": 2504,
+  "repeat": false,
+  "ok": {
+    "kind": "too_big",
+    "path": "data/all-singers.csv",
+    "how": "changed",
+    "sizeBefore": 18874368,
+    "sizeAfter": 73400320,
+    "limit": 33554432
+  }
+}

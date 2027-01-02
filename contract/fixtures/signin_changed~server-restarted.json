@@ -1,0 +1,15 @@
+{
+  "type": "signin_changed",
+  "seq": 2145,
+  "signIn": {
+    "attemptId": "at-7",
+    "kind": "plan",
+    "startedAt": 1797238620000,
+    "endsAt": 1797239520000,
+    "replacing": false,
+    "step": {
+      "at": "ended",
+      "why": "server_restarted"
+    }
+  }
+}

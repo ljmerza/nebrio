@@ -1,0 +1,19 @@
+{
+  "name": "Start script of Node's image",
+  "version": "as in the node:24-trixie-slim the image was built from",
+  "from": "https://github.com/nodejs/docker-node",
+  "licence": "MIT",
+  "why": "docker-entrypoint.sh is the one file Node's image adds of its own; no package has it.",
+  "covers": [
+    {
+      "paths": [
+        "usr/local/bin/docker-entrypoint.sh"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "docker-node-LICENSE.txt"
+    }
+  ]
+}

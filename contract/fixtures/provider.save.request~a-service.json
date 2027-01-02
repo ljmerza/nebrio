@@ -1,0 +1,15 @@
+{
+  "type": "provider.save",
+  "requestId": "r-ro-38",
+  "kind": "anthropic_compatible",
+  "name": "Loft computer",
+  "address": "http://192.168.44.9:11434",
+  "serviceId": "ollama",
+  "key": {
+    "kind": "set",
+    "key": "pear"
+  },
+  "models": {
+    "main": "pear-coder"
+  }
+}

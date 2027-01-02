@@ -1,0 +1,27 @@
+{
+  "type": "chat_update",
+  "seq": 3002,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 19,
+  "removed": [],
+  "appends": [],
+  "upserts": [
+    {
+      "id": "t1",
+      "order": 16001,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t1",
+      "purpose": {
+        "text": "Repair the tuner",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "succeeded"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "setup_files_changed",
+  "seq": 89,
+  "agent": "claude_code",
+  "files": [
+    {
+      "level": "user",
+      "path": "/home/priya/.claude/settings.json",
+      "revision": "sha-91ab",
+      "state": "ok"
+    }
+  ]
+}

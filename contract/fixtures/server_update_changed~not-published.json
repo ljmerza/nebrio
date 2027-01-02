@@ -1,0 +1,12 @@
+{
+  "type": "server_update_changed",
+  "seq": 3006,
+  "serverUpdate": {
+    "switch": {
+      "available": false,
+      "why": "not_published",
+      "howToUpdate": "This build knows no address of its releases yet. Install a newer one by hand when there is one."
+    },
+    "now": "idle"
+  }
+}

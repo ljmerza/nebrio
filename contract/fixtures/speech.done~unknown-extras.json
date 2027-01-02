@@ -1,0 +1,6 @@
+{
+  "type": "speech.done",
+  "takeId": "take-1",
+  "text": "Yes.",
+  "sure": 1
+}

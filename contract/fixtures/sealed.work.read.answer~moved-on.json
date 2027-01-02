@@ -1,0 +1,123 @@
+{
+  "type": "answer",
+  "requestId": "r-3-29",
+  "to": "sealed.work.read",
+  "seq": 439,
+  "repeat": false,
+  "ok": {
+    "sessionId": "e7e7e7e7-copy",
+    "readAt": 1797238800000,
+    "copy": {
+      "real": "/home/priya/code/choirbook",
+      "beganAtCommit": "5e1f0c9a7b3d2e4f60718293a4b5c6d7e8f90a1b",
+      "beganOnBranch": "main",
+      "keptUntil": 1797843600000
+    },
+    "commits": [
+      {
+        "id": "a94a8fe5ccb19ba61c4c0873d391e987982fbbd3",
+        "short": "a94a8fe",
+        "firstLine": {
+          "text": "Cut recordings at the pauses",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "at": 1797238440000,
+        "files": 3,
+        "added": 120,
+        "removed": 14
+      }
+    ],
+    "commitsTotal": 1,
+    "files": [
+      {
+        "path": "LICENSE",
+        "how": "changed",
+        "added": 4,
+        "removed": 1,
+        "binary": false,
+        "closed": false,
+        "committed": true,
+        "marks": [
+          {
+            "kind": "protected",
+            "says": "The project says this must not be changed.",
+            "rule": "LICENSE"
+          }
+        ]
+      },
+      {
+        "path": ".husky/pre-commit",
+        "how": "made",
+        "added": 3,
+        "removed": 0,
+        "binary": false,
+        "closed": false,
+        "committed": false,
+        "marks": [
+          {
+            "kind": "runs_by_itself",
+            "says": "A git hook manager's hook: git would run it on your next commit."
+          }
+        ]
+      },
+      {
+        "path": "CLAUDE.md",
+        "how": "changed",
+        "added": 4,
+        "removed": 1,
+        "binary": false,
+        "closed": false,
+        "committed": true,
+        "marks": [
+          {
+            "kind": "agents_read",
+            "says": "Agents read this as instructions."
+          }
+        ]
+      },
+      {
+        "path": "recordings/cut.py",
+        "how": "changed",
+        "added": 113,
+        "removed": 13,
+        "binary": false,
+        "closed": false,
+        "committed": true,
+        "marks": []
+      },
+      {
+        "path": ".env",
+        "how": "changed",
+        "binary": false,
+        "closed": true,
+        "committed": true,
+        "marks": []
+      },
+      {
+        "path": "recordings/waves.png",
+        "how": "moved",
+        "binary": true,
+        "closed": false,
+        "committed": false,
+        "marks": [],
+        "from": "waves.png"
+      }
+    ],
+    "filesTotal": 6,
+    "protectedList": {
+      "kind": "none"
+    },
+    "real": {
+      "folder": "/home/priya/code/choirbook",
+      "state": "moved_on",
+      "branch": "main",
+      "commitsSince": 3,
+      "sameFiles": [],
+      "sameFilesTotal": 0,
+      "mark": "rm-2"
+    },
+    "digest": "ede70afe13aa7886be3d01f921563385a130b5380d102d83e52ce611aa124df1"
+  }
+}

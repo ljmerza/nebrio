@@ -1,0 +1,20 @@
+{
+  "type": "answer",
+  "requestId": "r-3-68",
+  "to": "isolated_note.set",
+  "seq": 469,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-always-1",
+      "kind": "isolated_always",
+      "says": "When a session of Claude Code wants a sub-agent that could change something, an isolated session does that work instead, without asking you each time. You see it in the list, and Nebrio's record of it goes back to the session that asked. It works on a copy: its changes come into your folder only when you bring them. sub-agents that only read files or web pages run as they are, held to reading. If work needs Docker, the real folder, the home network or a sign-in, you are asked each time. While Nebrio's server doesn't run, no sub-agent starts; your own messages go on. It counts for sessions that begin after this.",
+      "command": "~/.claude/settings.json: hooks → PreToolUse → matcher \"Agent|Workflow|SendMessage\" → http://127.0.0.1:6329/v1/agent-event/PreToolUse/gate, with this computer's key, timeout 10, onFailure \"block\"",
+      "warning": "It can't catch an agent that does the work itself, the agents of a workflow, a skill that starts agents of its own, or a Claude Code started with its own switches for leaving settings out. For a sub-agent in the background, Claude Code also shows that sub-agent's own words; Nebrio's record stands beside them, and that one counts.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-sa-w1",
+  "to": "session.start",
+  "seq": 182,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "retry": "no",
+    "says": "The isolated session would also be able to change a second folder.",
+    "confirmation": {
+      "id": "cf-write-b",
+      "kind": "sealed_write_folder",
+      "says": "It will be able to change, add and delete anything in /home/priya/code/choirbook-docs.",
+      "expiresAt": 1797239400000,
+      "command": "/home/priya/code/choirbook-docs"
+    }
+  }
+}

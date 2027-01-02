@@ -1,0 +1,6 @@
+{
+  "type": "agent.update.switch",
+  "requestId": "r-1mj",
+  "agent": "claude_code",
+  "on": true
+}

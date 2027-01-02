@@ -1,0 +1,45 @@
+{
+  "internet": false,
+  "disk": {
+    "kind": "up_to",
+    "gb": 10
+  },
+  "memory": {
+    "kind": "up_to",
+    "gb": 4
+  },
+  "now": {
+    "readAt": 1797238800000,
+    "disk": {
+      "freeBytes": 227633266688,
+      "keptFreeBytes": 10737418240,
+      "takenBytes": 24696061952
+    },
+    "memory": {
+      "totalBytes": 17179869184,
+      "freeBytes": 11811160064,
+      "takenBytes": 644245094,
+      "ownMachine": false,
+      "sizes": [
+        {
+          "gb": 2,
+          "fits": 7
+        },
+        {
+          "gb": 4,
+          "fits": 3
+        },
+        {
+          "gb": 8,
+          "fits": 1
+        },
+        {
+          "gb": 16,
+          "fits": 0
+        }
+      ]
+    },
+    "roomForOne": true,
+    "says": "About 7 more could start now."
+  }
+}

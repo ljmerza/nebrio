@@ -1,0 +1,50 @@
+{
+  "name": "nebrio-host",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node tools/check.ts",
+    "test": "node tools/run-tests.ts"
+  },
+  "dependencies": {
+    "@xterm/addon-serialize": "0.14.0",
+    "@xterm/headless": "6.0.0",
+    "node-pty": "1.1.0",
+    "ws": "8.22.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/ws": "8.18.2",
+    "typescript": "7.0.2"
+  },
+  "nebrio": {
+    "packages": {
+      "@types/node": {
+        "why": "The types of Node, for the type check."
+      },
+      "@types/ws": {
+        "why": "The types of ws, for the type check."
+      },
+      "@xterm/addon-serialize": {
+        "why": "Writes a kept screen out again, for a view that joins later."
+      },
+      "@xterm/headless": {
+        "why": "Keeps the screen of a shared terminal without a window."
+      },
+      "node-pty": {
+        "why": "Opens the terminals agents run in. Node itself can't open one.",
+        "native": "Ready builds come with it for macOS on both processors. On Linux it is built while installing, which takes Python, make and a C++ compiler. Without them the install ends with an error and nothing is started."
+      },
+      "typescript": {
+        "why": "The type check. Nothing of it runs in the server."
+      },
+      "ws": {
+        "why": "WebSockets on the server's side. Node itself has only the client's."
+      }
+    }
+  }
+}

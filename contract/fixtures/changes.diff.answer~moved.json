@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-cd-2",
+  "to": "changes.diff",
+  "seq": 125,
+  "repeat": false,
+  "ok": {
+    "kind": "text",
+    "how": "moved",
+    "path": "docs/printing.md",
+    "from": "docs/printer.md",
+    "cut": false,
+    "hunks": [
+      {
+        "oldStart": 1,
+        "newStart": 1,
+        "lines": [
+          "-# Printer",
+          "+# Printing"
+        ]
+      }
+    ],
+    "added": 1,
+    "removed": 1
+  }
+}

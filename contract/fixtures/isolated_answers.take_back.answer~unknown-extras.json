@@ -1,0 +1,14 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-36",
+  "to": "isolated_answers.take_back",
+  "seq": 736,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "inventedLater": {
+      "a": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-46",
+  "to": "session.restart",
+  "seq": 748,
+  "repeat": false,
+  "refused": {
+    "cause": "not_shut",
+    "says": "What this session was allowed to reach can't be read any more, so it isn't started again. Its conversation can still be read.",
+    "retry": "no",
+    "field": "sealed.less"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-5",
+  "to": "session.tool_calls",
+  "seq": 707,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "callId": "tc-9",
+        "server": {
+          "text": "github⟨U+202E⟩",
+          "cut": false,
+          "covered": false,
+          "cleaned": true
+        },
+        "tool": {
+          "text": "No tool call is running now. Everything is done and nothing needs y",
+          "cut": true,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238736000,
+        "where": "background",
+        "canStop": true
+      }
+    ],
+    "total": 1,
+    "readAt": 1797238800000
+  }
+}

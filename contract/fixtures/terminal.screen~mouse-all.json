@@ -1,0 +1,23 @@
+{
+  "type": "terminal.screen",
+  "cols": 120,
+  "rows": 40,
+  "lines": [
+    "$ npm test",
+    "",
+    "34 passed, 2 failed"
+  ],
+  "cursor": {
+    "row": 3,
+    "col": 0
+  },
+  "sizeFrom": "computer",
+  "modes": {
+    "bracketedPaste": true,
+    "mouse": "all",
+    "mouseSgr": true,
+    "cursorKeysApp": false,
+    "otherScreen": true,
+    "cursorShown": true
+  }
+}

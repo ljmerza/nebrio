@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-1ox",
+  "to": "accounts.signin",
+  "seq": 2194,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-isolated-signin-5",
+      "kind": "isolated_signin",
+      "says": "The isolated sessions on attic-box are signed in once, for all of them, by Claude Code itself.",
+      "warning": "What runs inside can use this sign-in, read it, and sign all isolated sessions out: one that was led astray could act with it as you. With the whole internet it could also send it away; without internet the door stops that, and with chosen places it can go only there.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-25",
+  "to": "session.move_to",
+  "seq": 2324,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "This session waits for its own subscription's limit. It can't go on with another subscription.",
+    "retry": "no",
+    "field": "runsOn"
+  }
+}

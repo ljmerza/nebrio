@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No cleartext anywhere (CS-4), and no certificate authority trusted: the app trusts only its own pins (CS-5). The
+     viewer of a server's pages accepts its pinned certificate itself (ServerPageView). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors />
+    </base-config>
+</network-security-config>

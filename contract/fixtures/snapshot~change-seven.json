@@ -1,0 +1,423 @@
+{
+  "type": "snapshot",
+  "seq": 1,
+  "serverTime": 1797238800000,
+  "bootId": "boot-31",
+  "deviceId": "dev-91c4e2",
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "search",
+      "go_back",
+      "edit_queued",
+      "codex",
+      "agent_update",
+      "agent_upkeep",
+      "continue_after_signin",
+      "sealed",
+      "sealed_less",
+      "isolated_choices",
+      "isolated_internet",
+      "isolated_room"
+    ],
+    "can": {
+      "signInOnScreen": false,
+      "sealed": {
+        "possible": true,
+        "homeNetworkPossible": true
+      }
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000
+  },
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "agentsNoInternet": false,
+    "isolatedInternet": false,
+    "isolatedRoom": {
+      "disk": {
+        "kind": "up_to",
+        "gb": 10
+      },
+      "memory": {
+        "kind": "up_to",
+        "gb": 4
+      }
+    }
+  },
+  "devices": [
+    {
+      "deviceId": "dev-91c4e2",
+      "name": "Priya's phone",
+      "model": "Larkspur L2",
+      "platform": "android",
+      "pairedAt": 1789462800000,
+      "lastConnectedAt": 1797238800000,
+      "connectedNow": true,
+      "thisDevice": true
+    },
+    {
+      "deviceId": "dev-3e0a77",
+      "name": "Priya's phone",
+      "model": "Larkspur L1",
+      "platform": "android",
+      "pairedAt": 1762678800000,
+      "lastConnectedAt": 1792054800000,
+      "connectedNow": false,
+      "thisDevice": false
+    },
+    {
+      "deviceId": "dev-d4f102",
+      "name": "work-laptop",
+      "model": "Linux desktop",
+      "platform": "desktop",
+      "pairedAt": 1795510800000,
+      "connectedNow": false,
+      "thisDevice": false
+    }
+  ],
+  "appOffer": null,
+  "sessions": [],
+  "activity": {},
+  "agents": [
+    {
+      "agent": "claude_code",
+      "version": "2.1.340",
+      "readiness": {
+        "ready": true
+      },
+      "account": {
+        "state": "fine",
+        "via": "plan",
+        "plan": "Max"
+      },
+      "modelsOut": [],
+      "allowance": {
+        "state": "read",
+        "windows": [
+          {
+            "which": "short",
+            "lengthMinutes": 300,
+            "usedPercent": 27,
+            "resetsAt": 1797246000000,
+            "atLimit": false
+          },
+          {
+            "which": "week",
+            "lengthMinutes": 10080,
+            "usedPercent": 43,
+            "resetsAt": 1797584400000,
+            "atLimit": false
+          }
+        ],
+        "readAt": 1797238680000,
+        "trust": "fresh",
+        "perModel": {
+          "state": "missing"
+        }
+      },
+      "usualCaution": "ask",
+      "update": {
+        "standing": "behind",
+        "newest": "2.1.342",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "yes",
+        "history": [
+          {
+            "from": "2.1.338",
+            "to": "2.1.340",
+            "at": 1796720400000,
+            "how": "itself",
+            "result": "changed"
+          }
+        ]
+      },
+      "jobsBehind": 0
+    }
+  ],
+  "signIn": null,
+  "sealedStatus": {
+    "container": {
+      "state": "ready",
+      "version": "27.3.1",
+      "says": "Docker 27.3.1 is running."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1797152400000
+      }
+    ]
+  },
+  "sealedLine": {
+    "running": 2,
+    "waiting": [
+      {
+        "waitId": "wait-12",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "computer"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting",
+          "for": "memory"
+        }
+      },
+      {
+        "waitId": "wait-15",
+        "name": {
+          "text": "Fetch the new fonts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "computer"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting",
+          "for": "internet"
+        }
+      }
+    ]
+  },
+  "isolatedChoices": {
+    "revision": "ch-7",
+    "presets": [
+      {
+        "presetId": "ps-choirbook-fix",
+        "name": "Choirbook fix",
+        "forFolder": "/home/priya/code/choirbook",
+        "what": {
+          "network": "less",
+          "readFolders": [
+            "/home/priya/code/shared-fonts"
+          ],
+          "onCopy": true,
+          "less": {
+            "network": "places",
+            "clean": "no",
+            "places": {
+              "lists": [
+                "packages",
+                "project_code"
+              ],
+              "names": [
+                "docs.python.org"
+              ]
+            }
+          },
+          "minutes": 30,
+          "finish": {
+            "kind": "after",
+            "minutes": 10
+          }
+        },
+        "agentsMay": false,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797184800000
+      },
+      {
+        "presetId": "ps-tests",
+        "name": "Tests only",
+        "what": {
+          "network": "less",
+          "readFolders": [],
+          "onCopy": true,
+          "less": {
+            "network": "maker_only",
+            "clean": "own_left_out"
+          },
+          "minutes": 30
+        },
+        "agentsMay": true,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797190800000
+      },
+      {
+        "presetId": "ps-look",
+        "name": "Look at the page",
+        "what": {
+          "network": "internet_only",
+          "readFolders": [],
+          "browser": true,
+          "finish": {
+            "kind": "never"
+          }
+        },
+        "agentsMay": false,
+        "setBy": {
+          "kind": "computer"
+        },
+        "at": 1797196800000,
+        "broken": "The list \"Design\" it names is gone."
+      }
+    ],
+    "lists": [
+      {
+        "listId": "packages",
+        "name": "Packages",
+        "kind": "packages",
+        "places": [
+          {
+            "name": "files.pythonhosted.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "index.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "proxy.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "pypi.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "registry.npmjs.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "static.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "sum.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          }
+        ],
+        "agentsMay": true,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797178800000
+      },
+      {
+        "listId": "project_code",
+        "name": "The project's code",
+        "kind": "project_code",
+        "places": [
+          {
+            "name": "codeberg.org",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "github.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "gitlab.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          }
+        ],
+        "agentsMay": false
+      },
+      {
+        "listId": "ls-docs",
+        "name": "Documentation",
+        "kind": "own",
+        "forFolder": "/home/priya/code/choirbook",
+        "places": [
+          {
+            "name": "docs.python.org",
+            "how": "open",
+            "warns": [
+              "shared_address"
+            ]
+          },
+          {
+            "name": "*.readthedocs.example.org:443",
+            "how": "open",
+            "warns": [
+              "many_names",
+              "anybody_can_put"
+            ]
+          }
+        ],
+        "agentsMay": false,
+        "setBy": {
+          "kind": "computer"
+        },
+        "at": 1797208800000
+      }
+    ],
+    "agentsMostMinutes": 30,
+    "oldCopiesAfterDays": 14
+  }
+}

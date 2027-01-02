@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1wf",
+  "to": "settings.change",
+  "seq": 2464,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-sealed-on-9",
+      "kind": "sealed_on",
+      "says": "Sessions can then be started in a container where nothing asks before a tool is used. Each start still asks you.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

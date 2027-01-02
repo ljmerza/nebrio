@@ -1,0 +1,45 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1td",
+  "confirmed": [
+    "cf-places-1"
+  ],
+  "scheduleId": "sch-start-places",
+  "what": {
+    "kind": "start",
+    "folder": "/home/priya/code/choirbook",
+    "agent": "claude_code",
+    "caution": "skip_asking",
+    "firstMessage": {
+      "text": "Print every part once and mend what doesn't fit its page.",
+      "attachments": []
+    },
+    "sealed": {
+      "network": "less",
+      "readFolders": [],
+      "onCopy": true,
+      "less": {
+        "network": "places",
+        "clean": "no",
+        "places": {
+          "lists": [
+            "packages"
+          ],
+          "names": [
+            "docs.python.org"
+          ]
+        }
+      },
+      "minutes": 45,
+      "finish": {
+        "kind": "after",
+        "minutes": 5
+      },
+      "presetId": "ps-choirbook-fix"
+    }
+  },
+  "when": {
+    "kind": "daily",
+    "time": "23:40"
+  }
+}

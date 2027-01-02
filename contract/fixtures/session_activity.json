@@ -1,0 +1,81 @@
+{
+  "type": "session_activity",
+  "seq": 70,
+  "sessionId": "77aa01c4-spokes",
+  "activity": {
+    "doing": {
+      "text": "Reading src/rides/lamps.ts",
+      "cut": false,
+      "covered": false,
+      "cleaned": false
+    },
+    "todo": {
+      "now": {
+        "text": "Write the lamp list",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "next": [
+        {
+          "text": "Show dusk in the preview",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        {
+          "text": "Try it with last winter's rides",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      ],
+      "later": 0
+    },
+    "stepStartedAt": 1797238780000,
+    "tokensWritten": 18400,
+    "helpers": [
+      {
+        "helperId": "agent-b11",
+        "purpose": {
+          "text": "Check the dusk rule",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "doing": {
+          "text": "Searching for 'duskOf'",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238620000,
+        "state": "running",
+        "tokens": 12031
+      },
+      {
+        "helperId": "agent-b12",
+        "purpose": {
+          "text": "Read the old gear list",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238620000,
+        "state": "succeeded",
+        "tokens": 4210,
+        "parent": "agent-b11"
+      }
+    ],
+    "workflows": [
+      {
+        "runId": "wf-31",
+        "name": "migrate-tests",
+        "stage": "Verify",
+        "running": 1,
+        "done": 4,
+        "failed": 1
+      }
+    ]
+  }
+}

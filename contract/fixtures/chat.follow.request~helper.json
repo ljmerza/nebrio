@@ -1,0 +1,8 @@
+{
+  "type": "chat.follow",
+  "requestId": "r-1rb",
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook",
+    "helperId": "agent-b11"
+  }
+}

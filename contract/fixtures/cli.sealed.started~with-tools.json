@@ -1,0 +1,25 @@
+{
+  "sessionId": "d9d9d9d9-probe",
+  "endsAt": 1797240600000,
+  "less": {
+    "network": "places",
+    "clean": "own_left_out",
+    "places": {
+      "lists": [
+        "packages"
+      ],
+      "names": []
+    }
+  },
+  "finish": {
+    "kind": "after",
+    "minutes": 10
+  },
+  "mayReach": [
+    "registry.npmjs.org",
+    "pypi.org",
+    "files.pythonhosted.org",
+    "static.crates.io"
+  ],
+  "image": "with_tools"
+}

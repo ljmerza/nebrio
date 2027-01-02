@@ -1,0 +1,10 @@
+{
+  "kind": "ended",
+  "at": 1797238800000,
+  "how": "room_used_up",
+  "exitCode": 1,
+  "look": {
+    "kind": "nothing_found",
+    "at": 1797238800000
+  }
+}

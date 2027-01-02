@@ -1,0 +1,57 @@
+{
+  "type": "server_changed",
+  "seq": 2847,
+  "server": {
+    "serverId": "srv-51d7e0",
+    "name": "shed-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "continue_after_signin",
+      "edit_queued",
+      "codex",
+      "side_questions",
+      "go_back",
+      "move_agent",
+      "move_provider",
+      "providers",
+      "agent_setup",
+      "agent_update",
+      "activity_report",
+      "health",
+      "search",
+      "web_pages",
+      "terminal",
+      "refused_calls",
+      "scheduled_messages",
+      "app_logs",
+      "server_log",
+      "sealed",
+      "sealed_less",
+      "isolated_choices",
+      "isolated_by_itself"
+    ],
+    "can": {
+      "signInOnScreen": false,
+      "sealed": {
+        "possible": false,
+        "why": "container"
+      }
+    },
+    "projectsFolder": "/projects",
+    "startedAt": 1796979600000
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xw-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "tool_server_sign_out",
+    "name": "db"
+  }
+}

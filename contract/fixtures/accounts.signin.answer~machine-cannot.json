@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1oz",
+  "to": "accounts.signin",
+  "seq": 2196,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "Docker isn't running on attic-box, and isolated sessions need it.",
+    "retry": "no"
+  }
+}

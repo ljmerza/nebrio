@@ -1,0 +1,38 @@
+{
+  "type": "chat_update",
+  "seq": 3004,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 20,
+  "removed": [],
+  "appends": [],
+  "upserts": [
+    {
+      "id": "t2",
+      "order": 16002,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t2",
+      "purpose": {
+        "text": "Find where the transposition is read",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "succeeded",
+      "startedAt": 1797235620000,
+      "endedAt": 1797235754000,
+      "report": {
+        "text": "It is read in two places.",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "helperType": "Explore",
+      "tokens": 41200,
+      "toolUses": 12
+    }
+  ]
+}

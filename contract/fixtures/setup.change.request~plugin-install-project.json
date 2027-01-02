@@ -1,0 +1,14 @@
+{
+  "type": "setup.change",
+  "requestId": "r-su-pp",
+  "agent": "claude_code",
+  "level": "project",
+  "basedOn": "rev-p-3",
+  "folder": "/home/priya/code/choirbook",
+  "change": {
+    "kind": "plugin_install",
+    "id": "lint-helper",
+    "marketplace": "anthropic-tools",
+    "scope": "project"
+  }
+}

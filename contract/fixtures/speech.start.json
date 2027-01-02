@@ -1,0 +1,6 @@
+{
+  "type": "speech.start",
+  "takeId": "take-1",
+  "rate": 16000,
+  "language": "en"
+}

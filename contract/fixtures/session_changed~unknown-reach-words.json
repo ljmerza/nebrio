@@ -1,0 +1,87 @@
+{
+  "type": "session_changed",
+  "seq": 2052,
+  "session": {
+    "id": "d4e5f6a7-lists",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Read MusicXML files",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "d4e5",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "by_ferry",
+      "setAside": [],
+      "finish": {
+        "kind": "at_dawn"
+      },
+      "overBecause": "weather",
+      "reached": {
+        "places": [
+          {
+            "kind": "satellite",
+            "name": {
+              "text": "sat-7",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 1,
+            "refused": 1,
+            "sentBytes": 10,
+            "gotBytes": 10,
+            "unusual": [
+              "very_high"
+            ],
+            "why": "cloudy"
+          }
+        ],
+        "placesTotal": 1,
+        "sentBytes": 2420128,
+        "refusedTimes": 7,
+        "complete": true,
+        "at": 1797238740000
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    }
+  }
+}

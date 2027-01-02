@@ -1,0 +1,11 @@
+{
+  "type": "ask_settled",
+  "seq": 73,
+  "sessionId": "c91d4b77-bookbus",
+  "askId": "ask-7d0",
+  "settled": {
+    "outcome": "stopped_unanswered",
+    "by": "nobody",
+    "at": 1797238800000
+  }
+}

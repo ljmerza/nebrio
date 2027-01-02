@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1x5",
+  "to": "session.set_caution",
+  "seq": 2490,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "One sub-agent is working; restarting stops them.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-sc-1",
+      "kind": "interrupt_work",
+      "says": "Restarting replaces the program running this session and stops one sub-agent that is working.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

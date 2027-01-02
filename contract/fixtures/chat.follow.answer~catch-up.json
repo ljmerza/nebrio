@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-1re",
+  "to": "chat.follow",
+  "seq": 2283,
+  "repeat": false,
+  "ok": {
+    "epoch": "ep-4",
+    "revision": 815,
+    "reset": false,
+    "entries": [
+      {
+        "id": "ln-97",
+        "order": 97000,
+        "at": 1797238740000,
+        "kind": "event",
+        "what": "started_again",
+        "says": "The limit reset, and it continued"
+      }
+    ],
+    "removed": [
+      "ln-96"
+    ],
+    "reachedStart": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "accounts.add",
+  "requestId": "r-c3-1",
+  "agent": "claude_code",
+  "name": "Work",
+  "shares": [
+    "instructions",
+    "skills",
+    "tool_servers",
+    "settings"
+  ]
+}

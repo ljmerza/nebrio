@@ -1,0 +1,70 @@
+{
+  "type": "session_changed",
+  "seq": 2054,
+  "session": {
+    "id": "0a1b2c3d-cmd",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Evening clean-up",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "0a1b",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [
+      {
+        "messageId": "m-x",
+        "text": "go",
+        "attachments": [],
+        "writtenAt": 1797238800000,
+        "where": "kept_by_server",
+        "heldBecause": "no_ladder",
+        "changeable": false
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "look": {
+        "kind": "half_done",
+        "at": 1797238800000
+      }
+    },
+    "startedBy": {
+      "kind": "doorbell",
+      "ring": 2
+    }
+  }
+}

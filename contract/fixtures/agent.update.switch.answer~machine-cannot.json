@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1mr",
+  "to": "agent.update.switch",
+  "seq": 2116,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "In a container a rebuild brings the new version.",
+    "retry": "no"
+  }
+}

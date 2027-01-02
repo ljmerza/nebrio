@@ -1,0 +1,9 @@
+{
+  "type": "session.move_agent",
+  "requestId": "r-1v9",
+  "sessionId": "6b1f0e2a-choirbook",
+  "tell": {
+    "what": "nothing"
+  },
+  "caution": "ask"
+}

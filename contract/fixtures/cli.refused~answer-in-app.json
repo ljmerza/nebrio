@@ -1,0 +1,5 @@
+{
+  "cause": "answer_in_app",
+  "says": "Claude Code has a question of its own for isolated sessions, and only the owner answers it: in the app, under \"Isolated sessions\". Nothing was started.",
+  "exitCode": 69
+}

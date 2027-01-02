@@ -1,0 +1,115 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-5",
+  "to": "session.awaited",
+  "seq": 2605,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-51",
+        "kind": "helper",
+        "name": {
+          "text": "Sort the index by first line",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238080000,
+        "last": {
+          "text": "Grep \"first line\"",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238798000,
+        "helperId": "b22e07"
+      },
+      {
+        "thingId": "th-52",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the harp part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "failed",
+        "counts": false,
+        "canSay": false,
+        "startedAt": 1797237000000,
+        "endedAt": 1797238620000,
+        "program": "codex",
+        "last": {
+          "text": "The build stopped at bar 41.",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238620000
+      },
+      {
+        "thingId": "th-53",
+        "kind": "command",
+        "name": {
+          "text": "Make the PDF",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "succeeded",
+        "counts": false,
+        "canSay": false,
+        "startedAt": 1797236940000,
+        "endedAt": 1797238320000
+      },
+      {
+        "thingId": "th-54",
+        "kind": "announced",
+        "name": {
+          "text": "Print proofs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "ended_unknown",
+        "counts": false,
+        "canSay": false,
+        "startedAt": 1797235800000,
+        "endedAt": 1797237540000,
+        "last": {
+          "text": "Page 14 of 40",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797236940000,
+        "progress": {
+          "done": 14,
+          "of": 40
+        }
+      },
+      {
+        "thingId": "th-55",
+        "kind": "command",
+        "name": {
+          "text": "Copy the scans",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "stopped",
+        "counts": false,
+        "canSay": false,
+        "startedAt": 1797235320000,
+        "endedAt": 1797236400000
+      }
+    ],
+    "total": 5,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

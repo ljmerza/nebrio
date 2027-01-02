@@ -1,0 +1,25 @@
+{
+  "type": "sealed_status_changed",
+  "seq": 153,
+  "status": {
+    "container": {
+      "state": "ready",
+      "version": "27.3.1",
+      "says": "Docker 27.3.1 is running."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1797152400000
+      }
+    ]
+  },
+  "disk": 1000
+}

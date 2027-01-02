@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1s0",
+  "to": "files.open",
+  "seq": 2305,
+  "repeat": false,
+  "ok": {
+    "kind": "too_big",
+    "size": 954204160,
+    "viewLimit": 33554432,
+    "downloadable": true,
+    "downloadLimit": 2147483648,
+    "etag": "\"b7c1-9f3e\""
+  }
+}

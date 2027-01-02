@@ -1,0 +1,9 @@
+{
+  "type": "settings.change",
+  "requestId": "r-sc-s2",
+  "confirmed": [
+    "cf-sc-1"
+  ],
+  "setting": "sealed_command",
+  "on": true
+}

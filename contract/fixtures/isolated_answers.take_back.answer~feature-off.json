@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-37",
+  "to": "isolated_answers.take_back",
+  "seq": 737,
+  "repeat": false,
+  "refused": {
+    "cause": "feature_off",
+    "says": "Isolated sessions are switched off on this server.",
+    "retry": "no"
+  }
+}

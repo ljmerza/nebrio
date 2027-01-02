@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-55",
+  "to": "sealed.work.push",
+  "seq": 553,
+  "repeat": false,
+  "refused": {
+    "cause": "stale",
+    "says": "The work or the place isn't as you saw it. Refresh and try again.",
+    "retry": "no"
+  }
+}

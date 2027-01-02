@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-70",
+  "to": "sealed.kept.discard",
+  "seq": 565,
+  "repeat": false,
+  "ok": {
+    "freedBytes": 1205862400,
+    "left": 1
+  }
+}

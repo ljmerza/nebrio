@@ -1,0 +1,12 @@
+{
+  "name": "mimalloc in the AppImage runtime",
+  "version": "2.1.7",
+  "from": "https://github.com/microsoft/mimalloc",
+  "licence": "MIT",
+  "why": "It is linked into the program at the beginning of an AppImage. Its makers' own list leaves it out, but their Makefile links it and its words stand in the program. The version is the one of Alpine 3.21 (community/mimalloc2), on which they build it.",
+  "texts": [
+    {
+      "file": "mimalloc-LICENSE.txt"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "answer",
+  "requestId": "r-ur-7c1f",
+  "to": "session.rules",
+  "seq": 151,
+  "repeat": false,
+  "ok": {
+    "rules": [
+      {
+        "list": "deny",
+        "rule": {
+          "text": "Bash(curl * -H 'Authorization: Bearer ⟦hidden⟧' *)",
+          "cut": false,
+          "covered": true,
+          "cleaned": false
+        },
+        "from": "user",
+        "path": "/home/priya/.claude/settings.json"
+      }
+    ],
+    "managedOnly": false,
+    "looksAllowedIn": [],
+    "notRead": [
+      {
+        "path": "/home/priya/code/choirbook/.claude/settings.json",
+        "from": "project",
+        "says": "A comma is missing in line 14, so nothing in this file counts."
+      }
+    ]
+  }
+}

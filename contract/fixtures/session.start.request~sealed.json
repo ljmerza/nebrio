@@ -1,0 +1,17 @@
+{
+  "type": "session.start",
+  "requestId": "r-sa-7c1e",
+  "confirmed": [
+    "cf-sealed-1",
+    "cf-home-1"
+  ],
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "home_network",
+    "readFolders": [
+      "/home/priya/code/shared-fonts"
+    ]
+  }
+}

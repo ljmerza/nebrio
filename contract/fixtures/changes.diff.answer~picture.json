@@ -1,0 +1,22 @@
+{
+  "type": "answer",
+  "requestId": "r-cd-1",
+  "to": "changes.diff",
+  "seq": 125,
+  "repeat": false,
+  "ok": {
+    "kind": "picture",
+    "path": "assets/cover.png",
+    "how": "changed",
+    "before": {
+      "ticket": "tk-before-0123456789abcdef0123456789abcdef",
+      "mime": "image/png",
+      "size": 18342
+    },
+    "after": {
+      "ticket": "tk-after-0123456789abcdef0123456789abcdef0",
+      "mime": "image/png",
+      "size": 20110
+    }
+  }
+}

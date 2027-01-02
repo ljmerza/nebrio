@@ -1,0 +1,30 @@
+// By the alphabet; the reason stands above each. Sources: typescriptlang.org/tsconfig and nodejs.org/api/typescript.html, for Node 24 and TypeScript 7.
+{
+  "compilerOptions": {
+    // Node loads just the file an import names, so an import ends in `.ts`.
+    "allowImportingTsExtensions": true,
+    // Node takes types out and makes nothing in their place, so what would need code of its own (`enum`, `namespace`) can't run.
+    "erasableSyntaxOnly": true,
+    // What Node 24 has of the language itself. Named, since the usual list holds a browser's things too, and there is no window here.
+    "lib": ["ES2025"],
+    // How Node finds what is imported.
+    "module": "NodeNext",
+    // Nothing is built: the files run as they are.
+    "noEmit": true,
+    // Who puts a method in a parent's place says so, or a new name in the parent would be taken over unseen.
+    "noImplicitOverride": true,
+    // A name brought in or made and never used is taken out, or it reads as if it did something.
+    "noUnusedLocals": true,
+    // How the types of a package are written is its makers' matter; how we use them is checked all the same.
+    "skipLibCheck": true,
+    // What may be missing is looked at before it is used. The rest leans on it, so it doesn't hang on what a version takes for usual.
+    "strict": true,
+    // The newest language that Node 24 knows whole.
+    "target": "ES2025",
+    // Node's own things are there without an import; no other package's are.
+    "types": ["node"],
+    // An import that is only a type says so: Node would look for it as a value otherwise.
+    "verbatimModuleSyntax": true
+  },
+  "include": ["container/**/*.ts", "contract/ts/**/*.ts", "install/**/*.ts", "package/**/*.mts", "package/**/*.ts", "server/**/*.ts", "test/**/*.ts", "tools/**/*.ts"]
+}

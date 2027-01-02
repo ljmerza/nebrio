@@ -1,0 +1,19 @@
+{
+  "type": "server_update_changed",
+  "seq": 2453,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797237600000,
+    "failure": {
+      "release": "1.1.0",
+      "why": "did_not_start",
+      "says": "1.1.0 didn't start four times. It isn't tried again; the next version is.",
+      "at": 1797237600000,
+      "nextTryAt": null
+    }
+  }
+}

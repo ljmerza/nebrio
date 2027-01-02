@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-12",
+  "to": "session.tool_call.stop",
+  "seq": 713,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

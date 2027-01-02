@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-3",
+  "to": "accounts.add",
+  "seq": 619,
+  "repeat": false,
+  "ok": {
+    "accountId": "ac-2",
+    "attemptId": "sa-7"
+  }
+}

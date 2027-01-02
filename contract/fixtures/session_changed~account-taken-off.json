@@ -1,0 +1,107 @@
+{
+  "type": "session_changed",
+  "seq": 2002,
+  "session": {
+    "id": "91de77c0-rehearsal",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Rehearsal guide",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "91de",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "menu"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "menu": {
+      "kind": "choices",
+      "showingId": "show-31",
+      "question": {
+        "text": "Which model for this session?",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "options": [
+        {
+          "label": {
+            "text": "Opus 5.5",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "description": {
+            "text": "Most capable",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "current": true
+        },
+        {
+          "label": {
+            "text": "Sonnet 5.5",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "current": false
+        },
+        {
+          "label": {
+            "text": "Haiku 5.5",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "description": {
+            "text": "Quick answers",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "current": false
+        }
+      ],
+      "multiple": false,
+      "more": false
+    },
+    "account": {
+      "accountId": "ac-choir",
+      "name": "Choir committee",
+      "removed": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3082",
+  "to": "message.send",
+  "seq": 3082,
+  "repeat": false,
+  "refused": {
+    "cause": "moved",
+    "says": "This moved to another provider. Continue in the session under its name.",
+    "retry": "no",
+    "moved": {
+      "to": "c0dec0de-bookbus",
+      "how": "moved_provider",
+      "old": "finished",
+      "at": 1797235200000
+    }
+  }
+}

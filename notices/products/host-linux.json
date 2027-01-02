@@ -1,0 +1,25 @@
+{
+  "ids": [
+    "nebrio-host-linux-x86_64",
+    "nebrio-host-linux-arm64"
+  ],
+  "title": "the server as a Debian package",
+  "madeOf": [
+    {
+      "product": "host",
+      "at": "usr/lib/nebrio-host/program"
+    }
+  ],
+  "notices": "usr/lib/nebrio-host/program",
+  "own": [
+    {
+      "paths": [
+        "usr/share/doc/nebrio-host/README.Debian"
+      ],
+      "why": "Tells its user what to do first. Two more things are links: the commands in usr/bin, and `copyright` next to this file."
+    }
+  ],
+  "byHand": [
+    "nodejs"
+  ]
+}

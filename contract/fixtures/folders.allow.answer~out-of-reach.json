@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1zp",
+  "to": "folders.allow",
+  "seq": 2513,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "No device may see this place.",
+    "retry": "no",
+    "file": {
+      "why": "kept_shut"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "answer",
+  "requestId": "r-ss-1",
+  "to": "sealed.status",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "too_old",
+      "version": "19.03",
+      "says": "Docker 19.03 can't run isolated sessions; 24 or newer is needed."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": false,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1797152400000
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1my",
+  "to": "agent.update.own",
+  "seq": 2123,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  },
+  "note": "kept in the kitchen"
+}

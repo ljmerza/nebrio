@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-20",
+  "to": "settings.change",
+  "seq": 3120,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-isolated-internet-on-1",
+      "kind": "isolated_internet_on",
+      "says": "Isolated sessions on attic-box may then reach the internet when that is chosen for them. 1 start and 2 schedules wait for it and go then.",
+      "warning": "What runs in one with the internet can send away whatever it can read: its folder, the folders it was given, and the isolated sessions' sign-in.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

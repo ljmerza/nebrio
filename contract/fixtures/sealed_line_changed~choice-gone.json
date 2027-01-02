@@ -1,0 +1,73 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 573,
+  "line": {
+    "running": 3,
+    "waiting": [
+      {
+        "waitId": "wait-1",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        },
+        "less": {
+          "network": "places",
+          "clean": "own_left_out",
+          "places": {
+            "lists": [
+              "packages"
+            ],
+            "names": []
+          }
+        }
+      },
+      {
+        "waitId": "wait-10",
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "choice_gone",
+          "says": "You have since said that agents may not use the list \"Packages\".",
+          "at": 1797238800000
+        },
+        "less": {
+          "network": "places",
+          "clean": "own_left_out",
+          "places": {
+            "lists": [
+              "packages"
+            ],
+            "names": []
+          }
+        }
+      }
+    ]
+  }
+}

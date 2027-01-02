@@ -1,0 +1,11 @@
+{
+  "type": "ask_settled",
+  "seq": 72,
+  "sessionId": "6b1f0e2a-choirbook",
+  "askId": "asked-7b",
+  "settled": {
+    "outcome": "refused",
+    "by": "computer",
+    "at": 1797238800000
+  }
+}

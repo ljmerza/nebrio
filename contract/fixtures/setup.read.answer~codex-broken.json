@@ -1,0 +1,30 @@
+{
+  "type": "answer",
+  "requestId": "r-xf-7c1e",
+  "to": "setup.read",
+  "seq": 212,
+  "repeat": false,
+  "ok": {
+    "agent": "codex",
+    "account": "ChatGPT Plus",
+    "files": [
+      {
+        "level": "codex_config",
+        "path": "/home/priya/.codex/config.toml",
+        "revision": "sha-77",
+        "state": "broken"
+      }
+    ],
+    "everyday": [],
+    "settings": [],
+    "rules": [],
+    "env": [],
+    "toolServers": [],
+    "plugins": [],
+    "skills": [],
+    "leftOut": 0,
+    "undo": {
+      "possible": false
+    }
+  }
+}

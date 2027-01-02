@@ -1,0 +1,70 @@
+{
+  "type": "agent_changed",
+  "seq": 2095,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "grafted",
+        "twigs": 3
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1",
+      "says": "The pear was grafted this week and has to take first."
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "read",
+      "windows": [
+        {
+          "which": "short",
+          "lengthMinutes": 300,
+          "usedPercent": 27,
+          "resetsAt": 1797246000000,
+          "atLimit": false
+        },
+        {
+          "which": "week",
+          "lengthMinutes": 10080,
+          "usedPercent": 43,
+          "resetsAt": 1797584400000,
+          "atLimit": false
+        }
+      ],
+      "readAt": 1797238680000,
+      "trust": "fresh",
+      "perModel": {
+        "state": "missing"
+      }
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 0
+  }
+}

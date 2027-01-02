@@ -1,0 +1,10 @@
+{
+  "type": "isolated_room.set",
+  "requestId": "r-c7-7",
+  "change": {
+    "kind": "disk",
+    "size": {
+      "kind": "no_limit"
+    }
+  }
+}

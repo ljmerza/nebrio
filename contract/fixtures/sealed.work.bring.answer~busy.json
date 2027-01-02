@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-3-55",
+  "to": "sealed.work.bring",
+  "seq": 460,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "Another session's work is being brought into this folder.",
+    "retry": "later",
+    "retryAfterSeconds": 10
+  }
+}

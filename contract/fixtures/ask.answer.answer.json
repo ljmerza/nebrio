@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-t5-7c1e",
+  "to": "ask.answer",
+  "seq": 116,
+  "repeat": false,
+  "ok": {
+    "settled": {
+      "outcome": "allowed_once",
+      "by": "this_device",
+      "deviceName": "Priya's phone",
+      "at": 1797238800000
+    }
+  }
+}

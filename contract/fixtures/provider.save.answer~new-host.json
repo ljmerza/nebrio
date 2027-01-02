@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1qz",
+  "to": "provider.save",
+  "seq": 2268,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "A stored key stays with the address it was saved for. This one is at another host, so enter the key you have for it.",
+    "retry": "no",
+    "field": "key"
+  }
+}

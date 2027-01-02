@@ -1,0 +1,80 @@
+{
+  "type": "session_changed",
+  "seq": 3156,
+  "session": {
+    "id": "d4e5f6a7-lists",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Read MusicXML files",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "d4e5",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "stopped"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "less",
+      "setAside": [],
+      "less": {
+        "network": "maker_only",
+        "clean": "no"
+      },
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main"
+      },
+      "finish": {
+        "kind": "after",
+        "minutes": 10
+      },
+      "room": {
+        "disk": {
+          "kind": "no_limit"
+        },
+        "memory": {
+          "kind": "no_limit"
+        },
+        "near": false,
+        "most": []
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    }
+  }
+}

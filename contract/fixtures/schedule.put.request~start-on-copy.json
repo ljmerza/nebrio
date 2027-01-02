@@ -1,0 +1,38 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1tc",
+  "confirmed": [
+    "cf-ss-1",
+    "cf-ss-2"
+  ],
+  "scheduleId": "sch-start-on-copy",
+  "what": {
+    "kind": "start",
+    "folder": "/home/priya/code/choirbook",
+    "agent": "claude_code",
+    "caution": "skip_asking",
+    "firstMessage": {
+      "text": "Print every part once.",
+      "attachments": [
+        {
+          "kind": "server_file",
+          "path": "/home/priya/code/choirbook/docs/backup.md",
+          "name": "backup.md"
+        }
+      ]
+    },
+    "sealed": {
+      "network": "internet_only",
+      "readFolders": [],
+      "onCopy": true
+    }
+  },
+  "when": {
+    "kind": "days",
+    "days": [
+      2,
+      5
+    ],
+    "time": "23:40"
+  }
+}

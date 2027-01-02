@@ -1,0 +1,13 @@
+{
+  "type": "session.move_to",
+  "requestId": "r-ro-17",
+  "sessionId": "77aa01c4-spokes",
+  "runsOn": "ac-choir",
+  "trust": {
+    "questionId": "tq-ro-1",
+    "digest": "9e7dcbe51760b3ebde8566521ce5c3683bd9b5bb2a66685daefc330593aa02a8"
+  },
+  "confirmed": [
+    "cf-ro-2"
+  ]
+}

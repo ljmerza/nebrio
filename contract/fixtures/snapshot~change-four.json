@@ -1,0 +1,940 @@
+{
+  "type": "snapshot",
+  "seq": 1,
+  "serverTime": 1797238800000,
+  "bootId": "boot-31",
+  "deviceId": "dev-91c4e2",
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "self_update",
+      "continue_after_signin",
+      "edit_queued",
+      "codex",
+      "sealed",
+      "side_questions",
+      "go_back",
+      "move_agent",
+      "move_provider",
+      "providers",
+      "agent_setup",
+      "agent_update",
+      "activity_report",
+      "health",
+      "search",
+      "web_pages",
+      "terminal",
+      "refused_calls",
+      "scheduled_messages",
+      "app_logs",
+      "server_log",
+      "after_turn_prompts",
+      "sealed_less",
+      "isolated_choices",
+      "isolated_push",
+      "isolated_kept",
+      "isolated_browser",
+      "agent_upkeep",
+      "allowed_folders",
+      "copilot"
+    ],
+    "can": {
+      "signInOnScreen": false,
+      "sealed": {
+        "possible": true,
+        "homeNetworkPossible": true
+      }
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000,
+    "timeZone": "Europe/London"
+  },
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "agentsNoInternet": false
+  },
+  "devices": [
+    {
+      "deviceId": "dev-91c4e2",
+      "name": "Priya's phone",
+      "model": "Larkspur L2",
+      "platform": "android",
+      "pairedAt": 1789462800000,
+      "lastConnectedAt": 1797238800000,
+      "connectedNow": true,
+      "thisDevice": true
+    },
+    {
+      "deviceId": "dev-3e0a77",
+      "name": "Priya's phone",
+      "model": "Larkspur L1",
+      "platform": "android",
+      "pairedAt": 1762678800000,
+      "lastConnectedAt": 1792054800000,
+      "connectedNow": false,
+      "thisDevice": false
+    },
+    {
+      "deviceId": "dev-d4f102",
+      "name": "work-laptop",
+      "model": "Linux desktop",
+      "platform": "desktop",
+      "pairedAt": 1795510800000,
+      "connectedNow": false,
+      "thisDevice": false
+    }
+  ],
+  "appOffer": null,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797235200000
+  },
+  "serverLog": {
+    "on": true,
+    "endsAt": 1797310800000,
+    "size": 88120
+  },
+  "sessions": [
+    {
+      "id": "6b1f0e2a-choirbook",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Print the alto parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "6b1f",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "asks_you",
+        "by": "ask"
+      },
+      "asks": [
+        {
+          "id": "asked-7b",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "3cc5b779a48c63b56a5c180c7c5223c8591f4c01f7d29a1c9e06ef28a18e6f90",
+          "kind": "tool",
+          "tool": "Bash",
+          "action": {
+            "kind": "run",
+            "command": "npm run release -- --token made-up-russet",
+            "folder": "/home/priya/code/choirbook"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [
+            {
+              "rule": "Bash(npm run release *)",
+              "wider": [
+                "Bash(npm run *)"
+              ],
+              "narrower": [
+                "Bash(npm run release)"
+              ],
+              "scopes": [
+                "session",
+                "project",
+                "everywhere"
+              ]
+            }
+          ],
+          "short": {
+            "text": "npm run release -- --token ⟦hidden⟧",
+            "cut": false,
+            "covered": true,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_always",
+            "allow_once",
+            "refuse"
+          ],
+          "why": {
+            "text": "Commands that publish always ask.",
+            "source": "agent"
+          }
+        },
+        {
+          "id": "ask-2",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238793000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "7d1d224534978e135879f6fb09b89e7996c7e91e2982bf12915818c8c4a692ab",
+          "kind": "tool",
+          "tool": "WebFetch",
+          "action": {
+            "kind": "fetch",
+            "url": "https://scores.example.org/altos"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [],
+          "short": {
+            "text": "Fetch scores.example.org/altos",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_once",
+            "refuse"
+          ],
+          "helper": {
+            "id": "agent-b11",
+            "purpose": {
+              "text": "Count the descants",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            }
+          }
+        },
+        {
+          "id": "ask-3",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "fd0d3d58eb69d18d2dc3f6d46af1e629441322b3ee700194fa055e6e3bfe9c85",
+          "kind": "tool",
+          "tool": "Read",
+          "action": {
+            "kind": "read",
+            "path": "/srv/shared/singers.csv"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [],
+          "short": {
+            "text": "Read /srv/shared/singers.csv",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_lookups",
+            "allow_once",
+            "refuse"
+          ],
+          "looksIn": "/srv/shared"
+        }
+      ],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "waitsSince": 1797238760000,
+      "canStop": true,
+      "agentBehind": false,
+      "turn": {
+        "startedAt": 1797238260000,
+        "waitedSeconds": 12,
+        "waitingSince": 1797238760000
+      }
+    },
+    {
+      "id": "77aa01c4-spokes",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Night rides",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/srv/spokes",
+        "name": "spokes",
+        "folderAccess": "open"
+      },
+      "shortId": "77aa",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "under_way",
+        "because": "main"
+      },
+      "asks": [],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "canStop": true,
+      "agentBehind": false,
+      "turn": {
+        "startedAt": 1797238440000,
+        "waitedSeconds": 0
+      },
+      "workingWord": "Humming"
+    }
+  ],
+  "activity": {},
+  "agents": [
+    {
+      "agent": "claude_code",
+      "version": "2.1.340",
+      "readiness": {
+        "ready": true
+      },
+      "account": {
+        "state": "fine",
+        "via": "plan",
+        "plan": "Max"
+      },
+      "modelsOut": [],
+      "allowance": {
+        "state": "read",
+        "windows": [
+          {
+            "which": "short",
+            "lengthMinutes": 300,
+            "usedPercent": 27,
+            "resetsAt": 1797246000000,
+            "atLimit": false
+          },
+          {
+            "which": "week",
+            "lengthMinutes": 10080,
+            "usedPercent": 43,
+            "resetsAt": 1797584400000,
+            "atLimit": false
+          }
+        ],
+        "readAt": 1797238680000,
+        "trust": "fresh",
+        "perModel": {
+          "state": "missing"
+        }
+      },
+      "usualCaution": "ask",
+      "update": {
+        "standing": "behind",
+        "newest": "2.1.342",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "yes",
+        "history": [
+          {
+            "from": "2.1.338",
+            "to": "2.1.340",
+            "at": 1796720400000,
+            "how": "itself",
+            "result": "changed"
+          }
+        ]
+      },
+      "jobsBehind": 0
+    }
+  ],
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://models.basalt.example",
+      "hasKey": true,
+      "models": {
+        "main": "basalt/large",
+        "small": "basalt/small"
+      },
+      "name": "Basalt relay",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 2,
+      "trouble": {
+        "kind": "empty",
+        "since": 1797237600000,
+        "sessionsWaiting": 2,
+        "occurrence": "oc-pv-empty",
+        "says": "Insufficient balance."
+      },
+      "id": "pv-basalt",
+      "revision": "pr-4"
+    },
+    {
+      "address": "https://openrouter.ai/api",
+      "hasKey": true,
+      "models": {},
+      "name": "OpenRouter",
+      "kind": "openrouter",
+      "credit": {
+        "readAt": 1797238260000,
+        "freeRequestsLeftToday": 41,
+        "keyRemaining": {
+          "microUsd": 7420000
+        },
+        "spentToday": {
+          "microUsd": 311250
+        }
+      },
+      "sessionsUsing": 0,
+      "id": "pv-or",
+      "revision": "pr-2"
+    },
+    {
+      "address": "http://192.168.44.9:8080",
+      "hasKey": false,
+      "models": {},
+      "name": "Loft computer",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 0,
+      "id": "pv-loft",
+      "revision": "pr-1"
+    }
+  ],
+  "signIn": null,
+  "schedules": [
+    {
+      "id": "sch-backup-1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "06:20"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797315600000,
+      "last": {
+        "at": 1797229200000,
+        "result": "sent",
+        "sessionId": "6b1f0e2a-choirbook",
+        "messageId": "m-sch-6"
+      }
+    }
+  ],
+  "sealedStatus": {
+    "container": {
+      "state": "ready",
+      "version": "27.3.1",
+      "says": "Docker 27.3.1 is running."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1797152400000
+      }
+    ]
+  },
+  "toolServerSignIn": null,
+  "sealedLine": {
+    "running": 3,
+    "waiting": [
+      {
+        "waitId": "wait-1",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        }
+      },
+      {
+        "waitId": "wait-2",
+        "place": 2,
+        "name": {
+          "text": "Write the user guide",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": false,
+        "startedBy": {
+          "kind": "computer"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "agent": "claude_code",
+      "revision": "ac-r14",
+      "accounts": [
+        {
+          "accountId": "ac-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "signed_in",
+          "whose": "p…a@quaver.example",
+          "plan": "Max",
+          "endsAt": 1799485200000,
+          "askedAt": 1797238560000,
+          "running": 3,
+          "folder": "/home/priya/.claude",
+          "shares": [],
+          "latestUseAt": 1797238800000
+        },
+        {
+          "accountId": "ac-choir",
+          "name": "Choir committee",
+          "usual": false,
+          "main": false,
+          "inUse": false,
+          "state": "signed_in",
+          "whose": "c…e@choir.example",
+          "plan": "Pro",
+          "askedAt": 1797238560000,
+          "running": 1,
+          "folder": "/home/priya/.local/state/nebrio-host/agent-folders/claude_code/ac-choir",
+          "shares": [
+            {
+              "part": "instructions",
+              "how": "follows"
+            },
+            {
+              "part": "tool_servers",
+              "how": "copied_once",
+              "leftOut": [
+                "village-calendar"
+              ]
+            },
+            {
+              "part": "settings",
+              "how": "copied_once",
+              "leftOut": [
+                "apiKeyHelper"
+              ]
+            }
+          ],
+          "addedAt": 1795510800000,
+          "latestUseAt": 1797235200000
+        }
+      ],
+      "isolated": {
+        "state": "signed_in",
+        "whose": "p…a@quaver.example",
+        "plan": "Max",
+        "askedAt": 1797238560000
+      },
+      "canAdd": {
+        "possible": true
+      }
+    },
+    {
+      "agent": "codex",
+      "revision": "ac-c3",
+      "accounts": [
+        {
+          "accountId": "cx-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "signed_in",
+          "whose": "p…a@quaver.example",
+          "plan": "Plus",
+          "askedAt": 1797238560000,
+          "running": 0,
+          "folder": "/home/priya/.codex",
+          "shares": []
+        }
+      ],
+      "isolated": {
+        "state": "not_made"
+      },
+      "canAdd": {
+        "possible": true
+      }
+    }
+  ],
+  "speech": {
+    "state": {
+      "kind": "ready",
+      "by": "own"
+    },
+    "languages": [
+      "en"
+    ],
+    "checkedAt": 1797238800000,
+    "ownBytes": 494000000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  },
+  "isolatedAnswers": [
+    {
+      "agent": "claude_code",
+      "version": "2.1.361",
+      "questions": [
+        {
+          "question": "welcome",
+          "says": "Claude Code greets whoever starts it for the first time, and asks which look its terminal is to have. Your answer is given in every isolated session here.",
+          "words": "Welcome to Claude Code\n\nChoose the text style that looks best with your terminal\n\nSecurity notes:\n1. Claude can make mistakes. You should always review Claude's responses, especially when running code.\n2. Due to prompt injection risks, only use it with code you trust.",
+          "choices": [
+            {
+              "id": "dark",
+              "label": "Dark mode"
+            },
+            {
+              "id": "light",
+              "label": "Light mode"
+            },
+            {
+              "id": "dark-daltonized",
+              "label": "Dark mode (colorblind-friendly)"
+            }
+          ],
+          "digest": "9a8e50cac37a8b5345de0753b404abe502179f27af391426f9b11e06d6c2e4f4",
+          "answered": {
+            "at": 1797152400000,
+            "by": {
+              "kind": "device",
+              "deviceId": "dev-phone-1",
+              "deviceName": "Priya's phone"
+            },
+            "choice": "dark"
+          }
+        },
+        {
+          "question": "works_unasked",
+          "says": "In an isolated session Claude Code works without asking before each step. That is only for isolated sessions here, never for others.",
+          "words": "WARNING: Claude Code running in Bypass Permissions mode\n\nIn Bypass Permissions mode, Claude Code will not ask for your approval before running potentially dangerous commands.\nThis mode should only be used in a sandboxed container/VM that has restricted internet access and can easily be restored if damaged.\n\nBy proceeding, you accept all responsibility for actions taken while running in Bypass Permissions mode.",
+          "digest": "c6e9711c2f9c2e737455bde11cb22506cdb9fda8dccd30d531c9b31e702df343",
+          "answered": {
+            "at": 1797152400000,
+            "by": {
+              "kind": "device",
+              "deviceId": "dev-phone-1",
+              "deviceName": "Priya's phone"
+            }
+          }
+        }
+      ],
+      "folders": [
+        {
+          "folder": "/home/priya/code/choirbook",
+          "at": 1797238680000,
+          "by": {
+            "kind": "device",
+            "deviceId": "dev-phone-1",
+            "deviceName": "Priya's phone"
+          }
+        },
+        {
+          "folder": "/home/priya/code/spokes",
+          "at": 1797152400000,
+          "by": {
+            "kind": "device",
+            "deviceId": "dev-desk-1",
+            "deviceName": "Priya's desktop"
+          }
+        }
+      ],
+      "foldersTotal": 2
+    }
+  ],
+  "isolatedChoices": {
+    "revision": "ch-7",
+    "presets": [
+      {
+        "presetId": "ps-choirbook-fix",
+        "name": "Choirbook fix",
+        "forFolder": "/home/priya/code/choirbook",
+        "what": {
+          "network": "less",
+          "readFolders": [
+            "/home/priya/code/shared-fonts"
+          ],
+          "onCopy": true,
+          "less": {
+            "network": "places",
+            "clean": "no",
+            "places": {
+              "lists": [
+                "packages",
+                "project_code"
+              ],
+              "names": [
+                "docs.python.org"
+              ]
+            }
+          },
+          "minutes": 30,
+          "finish": {
+            "kind": "after",
+            "minutes": 10
+          }
+        },
+        "agentsMay": false,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797184800000
+      },
+      {
+        "presetId": "ps-tests",
+        "name": "Tests only",
+        "what": {
+          "network": "less",
+          "readFolders": [],
+          "onCopy": true,
+          "less": {
+            "network": "maker_only",
+            "clean": "own_left_out"
+          },
+          "minutes": 30
+        },
+        "agentsMay": true,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797190800000
+      },
+      {
+        "presetId": "ps-look",
+        "name": "Look at the page",
+        "what": {
+          "network": "internet_only",
+          "readFolders": [],
+          "browser": true,
+          "finish": {
+            "kind": "never"
+          }
+        },
+        "agentsMay": false,
+        "setBy": {
+          "kind": "computer"
+        },
+        "at": 1797196800000,
+        "broken": "The list \"Design\" it names is gone."
+      }
+    ],
+    "lists": [
+      {
+        "listId": "packages",
+        "name": "Packages",
+        "kind": "packages",
+        "places": [
+          {
+            "name": "files.pythonhosted.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "index.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "proxy.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "pypi.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "registry.npmjs.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "static.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "sum.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          }
+        ],
+        "agentsMay": true,
+        "setBy": {
+          "kind": "device",
+          "deviceId": "dev-77",
+          "deviceName": "Priya's phone"
+        },
+        "at": 1797178800000
+      },
+      {
+        "listId": "project_code",
+        "name": "The project's code",
+        "kind": "project_code",
+        "places": [
+          {
+            "name": "codeberg.org",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "github.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "gitlab.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          }
+        ],
+        "agentsMay": false
+      },
+      {
+        "listId": "ls-docs",
+        "name": "Documentation",
+        "kind": "own",
+        "forFolder": "/home/priya/code/choirbook",
+        "places": [
+          {
+            "name": "docs.python.org",
+            "how": "open",
+            "warns": [
+              "shared_address"
+            ]
+          },
+          {
+            "name": "*.readthedocs.example.org:443",
+            "how": "open",
+            "warns": [
+              "many_names",
+              "anybody_can_put"
+            ]
+          }
+        ],
+        "agentsMay": false,
+        "setBy": {
+          "kind": "computer"
+        },
+        "at": 1797208800000
+      }
+    ],
+    "agentsMostMinutes": 30,
+    "oldCopiesAfterDays": 14
+  },
+  "companions": []
+}

@@ -1,0 +1,6 @@
+{
+  "type": "agent.update.own",
+  "requestId": "r-1mv",
+  "agent": "claude_code",
+  "on": false
+}

@@ -1,0 +1,12 @@
+{
+  "at": 1797238800000,
+  "system": "seaweed",
+  "processor": "x86_64",
+  "version": "1.0.0",
+  "would": "dive",
+  "says": "Nebrio 1.0.0 will be installed for your user.",
+  "older": false,
+  "missing": [],
+  "needsAdmin": [],
+  "puts": []
+}

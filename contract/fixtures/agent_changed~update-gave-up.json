@@ -1,0 +1,82 @@
+{
+  "type": "agent_changed",
+  "seq": 2093,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "fine",
+      "via": "plan",
+      "plan": "Max"
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "read",
+      "windows": [
+        {
+          "which": "short",
+          "lengthMinutes": 300,
+          "usedPercent": 27,
+          "resetsAt": 1797246000000,
+          "atLimit": false
+        },
+        {
+          "which": "week",
+          "lengthMinutes": 10080,
+          "usedPercent": 43,
+          "resetsAt": 1797584400000,
+          "atLimit": false
+        }
+      ],
+      "readAt": 1797238680000,
+      "trust": "fresh",
+      "perModel": {
+        "state": "missing"
+      }
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": true,
+        "onBy": "Priya's phone"
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.340",
+          "to": "2.1.340",
+          "at": 1797152400000,
+          "how": "switch",
+          "result": "failed",
+          "says": "The updater said: no write permission for /opt/node/lib."
+        },
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1797066000000,
+          "how": "tap",
+          "result": "unchanged"
+        },
+        {
+          "from": "2.1.330",
+          "to": "2.1.338",
+          "at": 1796461200000,
+          "how": "elsewhere",
+          "result": "changed"
+        }
+      ],
+      "gaveUpOn": "2.1.342"
+    },
+    "jobsBehind": 0
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "cause": "no_memory",
+  "says": "Too little memory is free for one more now. Nothing was started. Without --no-wait it waits and starts by itself.",
+  "exitCode": 75
+}

@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1qn",
+  "to": "provider.remove",
+  "seq": 2256,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

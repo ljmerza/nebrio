@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-75",
+  "to": "sealed.kept.discard",
+  "seq": 570,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "Copies are being deleted at this moment.",
+    "retry": "later"
+  }
+}

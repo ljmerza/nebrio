@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Nebrio on Android. What leaves the app and how:
+  - Nothing goes into a backup or a device-to-device transfer (CS-36): allowBackup false, and both rule files exclude
+    every domain. ManifestTest reads the merged manifest and checks it.
+  - No cleartext anywhere (CS-4): usesCleartextTraffic false and a network security config that trusts no certificate
+    authority at all (the app trusts only the pins it keeps, in its own TLS code).
+  - Exported: only the launcher activity (launcher, pairing link, share in) and the widget's provider (the system must
+    reach it). Every receiver and service the app's own notifications, widget and installer use is not exported (CS-29).
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions by name: whoever looks one up, in the system's list or in ManifestTest, finds it here in the same order. What only some
+         phones have stands with the permission it goes with, wanted and never needed. -->
+
+    <!-- Which network the paired computers can be reached by. Granted without asking. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Pairing: reading the code on the computer's screen; also a photo for a message. Asked when Scan or Take photo is pressed. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <!-- The service that keeps the line in a pocket. From Android 14 its kind has to be said, and holding a line to one's own computers is none of the named kinds. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <!-- The connection to the paired computers. Granted without asking. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Being called while the app is closed: from Android 13 asked once, after the first pairing. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Being called again after the phone was switched off. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Speaking instead of typing. Asked when Speak is pressed. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+
+    <!-- Handing the app's own update to Android's installer, which shows its question each time (CS-50). -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <!-- Making sure that it is the owner who says yes: the phone's own question for a finger, a face or the screen lock's code. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <!-- Everything can also be done with a keyboard. -->
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+
+    <!-- Android 11+ package visibility: the system's speech recogniser and the browser are reached by these intents. -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:name="nebrio.phone.PhoneProcess"
+        android:label="Nebrio"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Nebrio"
+        android:allowBackup="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:enableOnBackInvokedCallback="true"
+        android:supportsRtl="true"
+        android:hasFragileUserData="false"
+        tools:targetApi="36">
+
+        <!-- The app's one screen. Others may only start it, offer it a pairing link or share something into it; what it is told that way is asked about, never obeyed. -->
+        <activity
+            android:name="nebrio.phone.PhoneActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode|fontScale|layoutDirection|locale"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- A pairing link from a QR code read by another app, or tapped in a message. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="nebrio" android:host="join" />
+            </intent-filter>
+            <!-- Words and files shared in: the core asks where they go (CS-31). -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <!-- A server's page in the app's own viewer (CS-37); reached only from the app itself. -->
+        <activity
+            android:name="nebrio.phone.PageActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|density|uiMode|fontScale"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Holds the line to the paired computers while the app isn't in front: an agent stands still until its question is
+             answered, so the question must reach the phone when it comes, not when the app is next opened. Only while the
+             person has "stay connected" on, with a notice that can end it. -->
+        <service
+            android:name="nebrio.phone.KeepAliveService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="A coding agent on the person's own computer stops and waits when it needs an answer. This service holds the encrypted connection to the computers the person paired, so that the question is shown when it is asked. It runs only while the person has turned on staying connected, and its notification has a button that ends it. No other foreground service type covers a lasting connection to one's own computers." />
+        </service>
+
+        <!-- Presses on the app's own notifications and widget. Not exported, so no other app can answer for the person (CS-29). -->
+        <receiver android:name="nebrio.phone.AnswerReceiver" android:exported="false" />
+        <!-- Told by Android's installer that it wants to ask the person, and how it ended (CS-50). Not exported. -->
+        <receiver android:name="nebrio.phone.InstallReceiver" android:exported="false" />
+
+        <!-- After a restart and after an update, staying connected starts again (both are exempt from start limits). -->
+        <receiver android:name="nebrio.phone.StartAgainReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- The widget: exported because the launcher's side of Android calls it, and closed to everyone without Android's own permission for that. -->
+        <receiver
+            android:name="nebrio.phone.WidgetProvider"
+            android:exported="true"
+            android:permission="android.permission.BIND_APPWIDGET"
+            android:label="@string/widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" />
+        </receiver>
+
+        <!-- Files handed to another app, each by a link that ends (Outside.hand); photos being taken. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.lent"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- What this app is known by: a server hands out no file without it (server/upkeep/src/names.ts, PHONE_MARK). -->
+        <meta-data android:name="nebrio.phone.app" android:value="true" />
+    </application>
+</manifest>

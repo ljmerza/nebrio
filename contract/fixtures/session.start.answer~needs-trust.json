@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-sc-7c1e",
+  "to": "session.start",
+  "seq": 102,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_trust",
+    "says": "Claude Code asks whether to trust this folder.",
+    "retry": "no",
+    "trust": {
+      "id": "tq-1",
+      "folder": "/home/priya/code/new-clone",
+      "words": "Do you trust the files in this folder?\n/home/priya/code/new-clone\nClaude Code may read, write, or execute files contained in this directory.",
+      "digest": "d7bcb7a1a7fc84cb1faab767ef57bfe19b4493f1881b57da60bdff0c30edd719",
+      "sessionId": "5b0de0a4-9a64-4c0e-8d50-3f2f6f1b7a21"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1v7",
+  "to": "session.move_agent",
+  "seq": 2420,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "One command is running; moving stops it.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-ma-1",
+      "kind": "interrupt_work",
+      "says": "Moving to Codex ends the program running this session and stops one command that is running.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

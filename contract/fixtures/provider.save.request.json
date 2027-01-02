@@ -1,0 +1,16 @@
+{
+  "type": "provider.save",
+  "requestId": "r-1qr",
+  "kind": "anthropic_compatible",
+  "name": "Basalt relay",
+  "key": {
+    "kind": "keep"
+  },
+  "models": {
+    "main": "basalt/large",
+    "small": "basalt/small"
+  },
+  "providerId": "pv-basalt",
+  "basedOn": "pr-4",
+  "address": "https://models.basalt.example"
+}

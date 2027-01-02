@@ -1,0 +1,7 @@
+{
+  "type": "chat.unfollow",
+  "requestId": "r-1rn",
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  }
+}

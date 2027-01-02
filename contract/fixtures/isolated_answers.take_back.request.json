@@ -1,0 +1,9 @@
+{
+  "type": "isolated_answers.take_back",
+  "requestId": "r-c4-30",
+  "agent": "claude_code",
+  "what": {
+    "kind": "question",
+    "question": "works_unasked"
+  }
+}

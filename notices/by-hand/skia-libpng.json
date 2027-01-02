@@ -1,0 +1,12 @@
+{
+  "name": "libpng in Skia",
+  "version": "1.6.56",
+  "from": "https://skia.googlesource.com/third_party/libpng",
+  "licence": "libpng-2.0",
+  "why": "It is built into Skiko's library, which says nothing of it. The version stands in the library.",
+  "texts": [
+    {
+      "file": "libpng-LICENSE.txt"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Yarn",
+  "version": {
+    "in": "opt/yarn-v*/package.json",
+    "matches": "\"version\":\\s*\"([^\"]+)\""
+  },
+  "from": "https://github.com/yarnpkg/yarn",
+  "licence": "BSD-2-Clause",
+  "why": "Node's image brings it in opt/, unpacked from its makers' archive, where dpkg knows nothing of it. Nebrio doesn't use it.",
+  "covers": [
+    {
+      "paths": [
+        "opt/yarn-v*/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "in": "opt/yarn-v*/LICENSE"
+    }
+  ]
+}

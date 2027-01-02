@@ -1,0 +1,9 @@
+{
+  "type": "isolated_choices.change",
+  "requestId": "r-c2-18",
+  "basedOn": "ch-7",
+  "change": {
+    "kind": "remove_list",
+    "listId": "packages"
+  }
+}

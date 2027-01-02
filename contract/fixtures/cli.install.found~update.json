@@ -1,0 +1,29 @@
+{
+  "at": 1797238800000,
+  "system": "linux",
+  "processor": "x86_64",
+  "version": "1.1.0",
+  "would": "update",
+  "says": "Nebrio 1.0.0 is replaced by 1.1.0. Pairings, settings and running sessions stay.",
+  "older": false,
+  "missing": [],
+  "needsAdmin": [],
+  "puts": [
+    {
+      "path": "/home/priya/.local/lib/nebrio-host/1.1.0",
+      "what": "the program"
+    },
+    {
+      "path": "/home/priya/.local/bin/nebrio",
+      "what": "the command"
+    },
+    {
+      "path": "/home/priya/.config/systemd/user/nebrio-host.service",
+      "what": "the service"
+    }
+  ],
+  "installed": {
+    "version": "1.0.0",
+    "running": true
+  }
+}

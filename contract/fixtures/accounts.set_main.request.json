@@ -1,0 +1,6 @@
+{
+  "type": "accounts.set_main",
+  "requestId": "r-c3-41",
+  "agent": "claude_code",
+  "accountId": "ac-2"
+}

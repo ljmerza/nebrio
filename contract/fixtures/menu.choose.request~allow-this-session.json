@@ -1,0 +1,11 @@
+{
+  "type": "menu.choose",
+  "requestId": "r-3-17",
+  "sessionId": "6b1f0e2a-choirbook",
+  "showingId": "show-90",
+  "press": {
+    "kind": "allow",
+    "choice": "this_session",
+    "digest": "e8146031d314ba1cd7816f1b8045859c94cd0dec51af39805d87cc7a0fcbf09b"
+  }
+}

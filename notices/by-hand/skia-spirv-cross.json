@@ -1,0 +1,15 @@
+{
+  "name": "SPIRV-Cross in Skia",
+  "version": "b8fcf307f1f3",
+  "from": "https://github.com/KhronosGroup/SPIRV-Cross",
+  "licence": "Apache-2.0",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; only the library for Windows has it. The holder is named in spirv_cross.hpp, which leaves the choice between Apache 2.0 and MIT.",
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright 2015-2021 Arm Limited"
+  ]
+}

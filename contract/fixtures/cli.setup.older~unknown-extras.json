@@ -1,0 +1,14 @@
+{
+  "found": false,
+  "ports": [],
+  "takesOut": [
+    {
+      "kind": "sticker",
+      "path": "/dev/lid",
+      "says": "A sticker."
+    }
+  ],
+  "notRead": [],
+  "openSessions": [],
+  "openSessionsUnknown": false
+}

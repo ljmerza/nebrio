@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1ol",
+  "to": "signin.on_computer",
+  "seq": 2182,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "attic-box has no screen it could open a window on.",
+    "retry": "no"
+  }
+}

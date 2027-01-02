@@ -1,0 +1,28 @@
+{
+  "type": "answer",
+  "requestId": "r-t9-7c1e",
+  "to": "ask.allow_many",
+  "seq": 119,
+  "repeat": false,
+  "ok": {
+    "results": [
+      {
+        "askId": "ask-5c1",
+        "result": "allowed"
+      },
+      {
+        "askId": "ask-5c3",
+        "result": "already_settled",
+        "settled": {
+          "outcome": "allowed_once",
+          "by": "computer",
+          "at": 1797238796000
+        }
+      },
+      {
+        "askId": "ask-6a0",
+        "result": "allowed"
+      }
+    ]
+  }
+}

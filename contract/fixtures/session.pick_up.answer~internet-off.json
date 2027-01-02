@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-16",
+  "to": "session.pick_up",
+  "seq": 3116,
+  "repeat": false,
+  "refused": {
+    "cause": "internet_off",
+    "says": "It had the internet, and isolated sessions have none on attic-box now. It can go on without.",
+    "retry": "no",
+    "field": "noInternet"
+  }
+}

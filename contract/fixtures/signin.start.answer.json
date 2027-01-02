@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-1nq",
+  "to": "signin.start",
+  "seq": 2151,
+  "repeat": false,
+  "ok": {
+    "attemptId": "at-7",
+    "kind": "plan",
+    "startedAt": 1797238800000,
+    "endsAt": 1797239700000,
+    "replacing": false,
+    "step": {
+      "at": "starting"
+    }
+  }
+}

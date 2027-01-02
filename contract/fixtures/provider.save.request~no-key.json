@@ -1,0 +1,11 @@
+{
+  "type": "provider.save",
+  "requestId": "r-1qs",
+  "kind": "anthropic_compatible",
+  "name": "Loft computer",
+  "key": {
+    "kind": "none"
+  },
+  "models": {},
+  "address": "http://192.168.44.9:8080"
+}

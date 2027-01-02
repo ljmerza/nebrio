@@ -1,0 +1,16 @@
+{
+  "type": "speech_changed",
+  "seq": 523,
+  "speech": {
+    "state": {
+      "kind": "failed",
+      "why": "disk_full",
+      "says": "The disk is full.",
+      "at": 1797238800000,
+      "bytes": 494000000
+    },
+    "languages": [],
+    "checkedAt": 1797238800000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  }
+}

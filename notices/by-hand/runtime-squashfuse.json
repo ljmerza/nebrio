@@ -1,0 +1,15 @@
+{
+  "name": "squashfuse in the AppImage runtime",
+  "version": "0.5.2",
+  "from": "https://github.com/vasi/squashfuse",
+  "licence": "BSD-2-Clause",
+  "why": "It is linked into the program at the beginning of an AppImage. The version stands in its makers' build script.",
+  "texts": [
+    {
+      "file": "squashfuse-LICENSE.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright (c) 2012 Phillip Lougher <phillip@squashfs.org.uk>"
+  ]
+}

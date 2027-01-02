@@ -1,0 +1,13 @@
+{
+  "type": "isolated_answers_changed",
+  "seq": 725,
+  "answers": [
+    {
+      "agent": "claude_code",
+      "version": "3.0.0",
+      "questions": [],
+      "folders": [],
+      "foldersTotal": 0
+    }
+  ]
+}

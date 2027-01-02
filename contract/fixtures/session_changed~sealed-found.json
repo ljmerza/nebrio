@@ -1,0 +1,113 @@
+{
+  "type": "session_changed",
+  "seq": 2046,
+  "session": {
+    "id": "0a1b2c3d-cmd",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Evening clean-up",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "0a1b",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [
+        {
+          "id": "sa-1",
+          "path": "/home/priya/code/choirbook/.git/hooks/post-merge",
+          "why": "A git hook would run whenever someone used the repository.",
+          "at": 1797237900000
+        }
+      ],
+      "writeFolders": [
+        "/home/priya/code/shared-fonts"
+      ],
+      "look": {
+        "kind": "found",
+        "at": 1797237960000,
+        "findings": [
+          {
+            "kind": "set_aside",
+            "path": "/home/priya/code/choirbook/.git/hooks/post-merge",
+            "says": "A git hook: set aside until you put it back.",
+            "fileId": "sa-1"
+          },
+          {
+            "kind": "link_out",
+            "path": "/home/priya/code/choirbook/data/latest",
+            "says": "A link that leads out of the folder."
+          },
+          {
+            "kind": "more_rights",
+            "path": "/home/priya/code/choirbook/bin/print",
+            "says": "It would run with another user's rights."
+          },
+          {
+            "kind": "runs_by_itself",
+            "path": "/home/priya/code/choirbook/.envrc",
+            "says": "Your shell may run it when you enter the folder."
+          },
+          {
+            "kind": "agents_read",
+            "path": "/home/priya/code/choirbook/AGENTS.md",
+            "says": "Agents read it as instructions."
+          }
+        ]
+      }
+    },
+    "startedBy": {
+      "kind": "schedule",
+      "scheduleId": "sch-backup-1"
+    },
+    "repo": {
+      "branch": "cover-page",
+      "head": "4f1c9a7",
+      "isMain": false,
+      "worktree": false,
+      "upstream": {
+        "name": "origin/cover-page",
+        "ahead": 2,
+        "behind": 0
+      },
+      "uncommittedLines": {
+        "added": 41,
+        "removed": 7
+      }
+    }
+  }
+}

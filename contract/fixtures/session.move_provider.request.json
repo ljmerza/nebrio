@@ -1,0 +1,9 @@
+{
+  "type": "session.move_provider",
+  "requestId": "r-ud-7c1e",
+  "confirmed": [
+    "cf-pp-1"
+  ],
+  "sessionId": "0d9e8f7a-reports",
+  "providerId": "prv-quill"
+}

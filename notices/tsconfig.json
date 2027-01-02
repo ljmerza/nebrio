@@ -1,0 +1,28 @@
+// This program can also lie by itself, without the server's tree around it, so it names its settings anew. By the alphabet; the reasons are in the server's tsconfig.json.
+{
+  "compilerOptions": {
+    // Imports name the file, with `.ts`, as Node wants it.
+    "allowImportingTsExtensions": true,
+    // Only types that Node can take out.
+    "erasableSyntaxOnly": true,
+    // Node 24's language, without a browser's things.
+    "lib": ["ES2025"],
+    // Imports are found as Node finds them.
+    "module": "NodeNext",
+    // It runs unbuilt.
+    "noEmit": true,
+    // A method in a parent's place says so.
+    "noImplicitOverride": true,
+    // Node's types are their makers' to check.
+    "skipLibCheck": true,
+    // What may be missing is looked at first.
+    "strict": true,
+    // As `lib`.
+    "target": "ES2025",
+    // Node's own things, and no other package's.
+    "types": ["node"],
+    // Imports of types say so, since Node drops only those.
+    "verbatimModuleSyntax": true
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

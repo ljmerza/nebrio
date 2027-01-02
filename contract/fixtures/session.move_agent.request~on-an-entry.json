@@ -1,0 +1,9 @@
+{
+  "type": "session.move_agent",
+  "requestId": "r-ro-33",
+  "sessionId": "0a0a0a0a-codex",
+  "tell": {
+    "what": "all"
+  },
+  "runsOn": "pv-direct"
+}

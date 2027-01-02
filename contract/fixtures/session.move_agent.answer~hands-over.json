@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1v3",
+  "to": "session.move_agent",
+  "seq": 2418,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "What was said here goes to Codex.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-ma-0",
+      "kind": "hand_over",
+      "says": "Codex, and the service whose models it uses, get to read what was said here from “Print the alto parts in choirbook.” on: 14 messages, 38,112 characters. Keys and passwords the server recognises are covered in it.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

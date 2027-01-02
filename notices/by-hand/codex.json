@@ -1,0 +1,30 @@
+{
+  "name": "Codex",
+  "version": {
+    "in": "opt/nebrio-agents/codex/lib/node_modules/@openai/codex/package.json",
+    "matches": "\"version\":\\s*\"([^\"]+)\""
+  },
+  "from": "https://www.npmjs.com/package/@openai/codex",
+  "licence": "Apache-2.0, and those of its parts",
+  "why": "Whoever builds the image has npm fetch it, unchanged, unless `AGENTS` names the other one or none. It isn't in the lockfile, since the newest one is taken.",
+  "covers": [
+    {
+      "paths": [
+        "opt/nebrio-agents/codex/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "codex-LICENSE.txt"
+    },
+    {
+      "file": "codex-NOTICE.txt"
+    },
+    {
+      "in": "opt/nebrio-agents/codex/**/{LICENSE*,LICENCE*,NOTICE*,COPYING*}",
+      "ifThere": true
+    }
+  ],
+  "note": "It is OpenAI's program and not part of Nebrio."
+}

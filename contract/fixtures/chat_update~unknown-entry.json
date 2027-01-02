@@ -1,0 +1,20 @@
+{
+  "type": "chat_update",
+  "seq": 88,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook",
+    "helperId": "agent-a41"
+  },
+  "epoch": "ep-5",
+  "revision": 3,
+  "upserts": [
+    {
+      "kind": "hologram",
+      "id": "ln-20",
+      "order": 30000,
+      "beams": 4
+    }
+  ],
+  "removed": [],
+  "appends": []
+}

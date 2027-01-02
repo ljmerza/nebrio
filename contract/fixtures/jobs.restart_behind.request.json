@@ -1,0 +1,8 @@
+{
+  "type": "jobs.restart_behind",
+  "requestId": "r-v1-7c1e",
+  "confirmed": [
+    "cf-rb-1"
+  ],
+  "agent": "claude_code"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "isolated_answers.give",
+  "requestId": "r-c4-21",
+  "agent": "claude_code",
+  "question": "welcome",
+  "digest": "9a8e50cac37a8b5345de0753b404abe502179f27af391426f9b11e06d6c2e4f4",
+  "choice": "dark"
+}

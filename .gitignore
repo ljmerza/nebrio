@@ -1,0 +1,35 @@
+# One name to a line, `*` for any part of it, `/` at the end for a folder: tools/rules.ts reads these lines too.
+
+# Installed or built. What only the app's build makes stands in app/.gitignore.
+node_modules/
+*.AppImage
+*.aab
+*.apk
+*.deb
+*.dmg
+*.msi
+*.pkg
+*.rpm
+*.tar.gz
+*.tgz
+
+# Tests' and trials' own place
+scratch/
+
+# A server's state, when one is tried from a checkout
+nebrio-host/
+
+# Keys and what else is personal
+.env
+*.jks
+*.key
+*.keystore
+*.p12
+*.pem
+*.pfx
+
+# What systems and editors leave
+.DS_Store
+.idea/
+.vscode/
+*.swp

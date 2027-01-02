@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-13",
+  "to": "session.awaited.count",
+  "seq": 2613,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "type": "schedules_changed",
+  "seq": 2403,
+  "schedules": [
+    {
+      "id": "sch-d1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "08:50"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238200000,
+        "waitingFor": "session_busy"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-d2",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "08:50"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238200000,
+        "waitingFor": "ask_open"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-d3",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "08:50"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238200000,
+        "waitingFor": "words_in_terminal"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-d4",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "08:50"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238200000,
+        "waitingFor": "limit"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-backup-1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "06:20"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797315600000,
+      "last": {
+        "at": 1797229200000,
+        "result": "sent",
+        "sessionId": "6b1f0e2a-choirbook",
+        "messageId": "m-sch-6"
+      }
+    },
+    {
+      "id": "sch-w",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Count the voices that have said they come tonight, and say which part is too thin to sing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "weekdays",
+        "time": "08:20"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797322800000,
+      "last": {
+        "at": 1797236400000,
+        "result": "skipped_previous_waiting",
+        "says": "Passed over: the time before was still waiting."
+      }
+    },
+    {
+      "id": "sch-m",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "days",
+        "days": [
+          1,
+          5
+        ],
+        "time": "05:30"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797571800000,
+      "last": {
+        "at": 1797226200000,
+        "result": "skipped_missed",
+        "says": "Missed: the computer was off or asleep, and too long for this still to be wanted."
+      }
+    },
+    {
+      "id": "sch-l",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "07:10"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797318600000,
+      "last": {
+        "at": 1797233700000,
+        "result": "sent_late",
+        "sessionId": "6b1f0e2a-choirbook"
+      }
+    },
+    {
+      "id": "sch-s",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "ask",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        }
+      },
+      "when": {
+        "kind": "limit_lifts",
+        "agent": "claude_code"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-o",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "at",
+        "at": 1797530400000
+      },
+      "paused": true,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797530400000
+    },
+    {
+      "id": "sch-f",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "ask",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "23:40"
+      },
+      "paused": false,
+      "state": {
+        "kind": "stopped",
+        "why": "failures",
+        "at": 1797205200000,
+        "says": "Paused after 3 runs that came to nothing. Find out why, and then let it go on."
+      },
+      "failuresInRow": 3,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "last": {
+        "at": 1797205200000,
+        "result": "failed",
+        "says": "The server ended while it was starting, so it isn't known whether it began."
+      }
+    },
+    {
+      "id": "sch-r",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "09:30"
+      },
+      "paused": false,
+      "state": {
+        "kind": "stopped",
+        "why": "setter_removed",
+        "at": 1797152400000,
+        "says": "The device that set it was removed."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-3e0a77",
+        "deviceName": "Old phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-x",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": [
+          {
+            "kind": "server_file",
+            "path": "/home/priya/code/choirbook/docs/backup.md",
+            "name": "backup.md"
+          }
+        ]
+      },
+      "when": {
+        "kind": "daily",
+        "time": "09:45"
+      },
+      "paused": false,
+      "state": {
+        "kind": "stopped",
+        "why": "files_gone",
+        "at": 1797152400000,
+        "says": "This schedule sends backup.md along, and the server has lost that file since. Choose anew in the schedule what goes with it."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-e1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "at",
+        "at": 1797152400000
+      },
+      "paused": false,
+      "state": {
+        "kind": "ended",
+        "why": "done",
+        "at": 1797152400000,
+        "says": "It went, as it was set to."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "last": {
+        "at": 1797152400000,
+        "result": "sent",
+        "sessionId": "6b1f0e2a-choirbook"
+      }
+    },
+    {
+      "id": "sch-e2",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "09:00"
+      },
+      "paused": false,
+      "state": {
+        "kind": "ended",
+        "why": "session_gone",
+        "at": 1797152400000,
+        "says": "Its session isn't there any more, so it has ended."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-e3",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "ask",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "09:00"
+      },
+      "paused": false,
+      "state": {
+        "kind": "ended",
+        "why": "folder_gone",
+        "at": 1797152400000,
+        "says": "Its folder isn't there any more, so it has ended."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "last": {
+        "at": 1797152400000,
+        "result": "started",
+        "sessionId": "ab12cd35"
+      }
+    }
+  ]
+}

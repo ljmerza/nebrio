@@ -1,0 +1,7 @@
+{
+  "for": "maven:androidx.*:*",
+  "why": "AndroidX is one project. Of its parts forty name this holder in their own files and the others name nobody; so does every file with a holder in the sources of androidx.compose.runtime:runtime-android 1.12.1, but for a copy with an entry of its own.",
+  "copyright": [
+    "Copyright The Android Open Source Project (the years differ from file to file)"
+  ]
+}

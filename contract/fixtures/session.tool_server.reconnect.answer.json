@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-uv-7c1e",
+  "to": "session.tool_server.reconnect",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

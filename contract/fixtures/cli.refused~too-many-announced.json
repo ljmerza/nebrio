@@ -1,0 +1,5 @@
+{
+  "cause": "too_many",
+  "says": "This session already has 50 pieces of work announced. End one first; the script can go on without this one.",
+  "exitCode": 75
+}

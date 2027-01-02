@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1ub",
+  "to": "schedule.pause",
+  "seq": 2388,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "mood": "rested"
+  }
+}

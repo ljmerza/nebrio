@@ -1,0 +1,12 @@
+{
+  "kind": "ended",
+  "at": 1797238800000,
+  "how": "timed_out",
+  "look": {
+    "kind": "incomplete",
+    "why": "time",
+    "findings": [],
+    "at": 1797238800000
+  },
+  "exitCode": 3
+}

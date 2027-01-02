@@ -1,0 +1,51 @@
+{
+  "type": "agent_changed",
+  "seq": 2087,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "sign_in",
+        "why": "ended",
+        "planMayBeOver": true
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1",
+      "says": "Please run /login"
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "not_measurable",
+      "why": "signed_out"
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 0
+  }
+}

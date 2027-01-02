@@ -1,0 +1,7 @@
+{
+  "for": "maven:com.google.code.findbugs:jsr305@3.0.2",
+  "why": "Neither its jar nor its sources name a holder, but for four files with an entry of their own (jcip-annotations). What is said here is its POM's.",
+  "copyright": [
+    "No copyright line: published by the project JSR305 (com.google.code.findbugs)"
+  ]
+}

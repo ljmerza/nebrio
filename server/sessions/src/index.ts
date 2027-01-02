@@ -1,0 +1,10 @@
+/** The session watcher. `program/src/server.ts` joins it to the others. */
+export { Watcher, type SessionDetail, type UnderSession, type WatcherOptions } from "./watcher.ts"
+export { sessionRequests, type RequestOptions } from "./requests.ts"
+export { knownSessions, sessionsInTerminals } from "./offers.ts"
+export { conversationUses } from "./uses.ts"
+export { SealedRecords } from "./sealed-records.ts"
+export { turnedCalls } from "./go-betweens.ts"
+export { classifyProcess, linuxComputer, macComputer, thisComputer, type Computer, type ProcessInfo } from "./computer.ts"
+export type * from "./ports.ts"
+export type * from "./sessions.ts"

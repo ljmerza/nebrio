@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3084",
+  "to": "message.send",
+  "seq": 3084,
+  "repeat": false,
+  "refused": {
+    "cause": "moved",
+    "says": "This was cleared. Continue in the conversation started after it.",
+    "retry": "no",
+    "moved": {
+      "to": "c0dec0de-bookbus",
+      "how": "cleared",
+      "old": "finished",
+      "at": 1797235200000
+    }
+  }
+}

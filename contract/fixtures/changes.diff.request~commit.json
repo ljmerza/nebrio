@@ -1,0 +1,14 @@
+{
+  "type": "changes.diff",
+  "requestId": "r-cd-3",
+  "target": {
+    "kind": "session",
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "folder": "/home/priya/code/choirbook-wt-page-breaks",
+  "path": "src/legacy/old-breaks.ts",
+  "side": {
+    "kind": "commit",
+    "commit": "7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e"
+  }
+}

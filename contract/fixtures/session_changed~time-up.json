@@ -1,0 +1,207 @@
+{
+  "type": "session_changed",
+  "seq": 2034,
+  "session": {
+    "id": "d4e5f6a7-lists",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Read MusicXML files",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "d4e5",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "stopped"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "less",
+      "setAside": [],
+      "less": {
+        "network": "places",
+        "clean": "no",
+        "places": {
+          "lists": [
+            "packages"
+          ],
+          "names": [
+            "docs.python.org"
+          ]
+        }
+      },
+      "mayReach": [
+        "registry.npmjs.org",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "static.crates.io",
+        "docs.python.org"
+      ],
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main",
+        "keptUntil": 1797843600000
+      },
+      "endsAt": 1797238740000,
+      "finish": {
+        "kind": "after",
+        "minutes": 10
+      },
+      "reached": {
+        "places": [
+          {
+            "kind": "address",
+            "name": {
+              "text": "192.168.44.6",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 3,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "by_address"
+            ],
+            "why": "private_address"
+          },
+          {
+            "kind": "address",
+            "name": {
+              "text": "127.0.0.1",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 2,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "by_address"
+            ],
+            "why": "this_computer"
+          },
+          {
+            "kind": "place",
+            "name": {
+              "text": "cdn.example.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 2,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "never_before"
+            ],
+            "why": "another_name"
+          },
+          {
+            "kind": "place",
+            "name": {
+              "text": "mirror.example.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 1,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "odd_name"
+            ],
+            "why": "name_hidden"
+          },
+          {
+            "kind": "maker",
+            "name": {
+              "text": "api.anthropic.com",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 9,
+            "refused": 1,
+            "sentBytes": 120832,
+            "gotBytes": 51200,
+            "unusual": [],
+            "why": "makers_web"
+          },
+          {
+            "kind": "place",
+            "name": {
+              "text": "pypi.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 3,
+            "refused": 1,
+            "sentBytes": 2048,
+            "gotBytes": 90112,
+            "unusual": [],
+            "why": "not_only_fetching"
+          }
+        ],
+        "placesTotal": 6,
+        "sentBytes": 122880,
+        "refusedTimes": 10,
+        "complete": true,
+        "at": 1797238740000
+      },
+      "preset": "Choirbook fix",
+      "overBecause": "time_up",
+      "leftWork": {
+        "kind": "kept",
+        "files": 4,
+        "bytes": 18244,
+        "at": 1797237000000,
+        "keptUntil": 1797841800000
+      },
+      "look": {
+        "kind": "nothing_found",
+        "at": 1797237060000
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    }
+  }
+}

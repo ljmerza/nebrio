@@ -1,0 +1,6 @@
+{
+  "cause": "out_of_tune",
+  "says": "Come back when the organ is tuned.",
+  "retry": "after_the_tuner",
+  "pitch": "flat"
+}

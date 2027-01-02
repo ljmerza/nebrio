@@ -1,0 +1,5 @@
+{
+  "outcome": "refused",
+  "over": true,
+  "says": "NEBRIO: NOT STARTED. Docker isn't running on this computer, so there are no isolated sessions now. Nothing was done, and no sub-agent runs in its place. Asking again changes nothing until Docker runs. Tell the person."
+}

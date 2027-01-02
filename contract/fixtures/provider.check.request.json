@@ -1,0 +1,9 @@
+{
+  "type": "provider.check",
+  "requestId": "r-1q0",
+  "kind": "openrouter",
+  "key": {
+    "kind": "set",
+    "key": "sk-or-…41"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "type": "server_changed",
+  "seq": 2450,
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 1860310800000,
+      "successor": {
+        "fingerprint": "8bdddd5faf159281fb0009da3898e7f068b2fb7787abd7b635e3e91c4efb5b33",
+        "notBefore": 1797238800000,
+        "notAfter": 2333350800000
+      }
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "search",
+      "go_back",
+      "edit_queued",
+      "codex",
+      "providers",
+      "agent_update",
+      "agent_upkeep"
+    ],
+    "can": {
+      "signInOnScreen": false,
+      "maySleep": false,
+      "sealed": {
+        "possible": true,
+        "homeNetworkPossible": true
+      }
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000
+  }
+}

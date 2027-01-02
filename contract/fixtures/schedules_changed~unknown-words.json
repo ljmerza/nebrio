@@ -1,0 +1,85 @@
+{
+  "type": "schedules_changed",
+  "seq": 2411,
+  "schedules": [
+    {
+      "id": "sch-u1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "rehearsal",
+        "with": "the altos"
+      },
+      "when": {
+        "kind": "apple_harvest",
+        "orchard": "north"
+      },
+      "paused": false,
+      "state": {
+        "kind": "tuning_up"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-u2",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "08:50"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238200000,
+        "waitingFor": "dry_ladder"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-backup-1",
+      "revision": "sr-1",
+      "what": {
+        "kind": "message",
+        "sessionId": "6b1f0e2a-choirbook",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": []
+      },
+      "when": {
+        "kind": "daily",
+        "time": "06:20"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797315600000,
+      "last": {
+        "at": 1797229200000,
+        "result": "sent",
+        "sessionId": "6b1f0e2a-choirbook",
+        "messageId": "m-sch-6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "session_activity",
+  "seq": 71,
+  "sessionId": "77aa01c4-spokes",
+  "activity": {
+    "helpers": [
+      {
+        "helperId": "agent-b13",
+        "purpose": {
+          "text": "Count the spare tubes",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238800000,
+        "state": "hibernating"
+      }
+    ],
+    "workflows": []
+  }
+}

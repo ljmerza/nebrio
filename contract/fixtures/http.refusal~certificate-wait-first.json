@@ -1,0 +1,6 @@
+{
+  "cause": "wait_first",
+  "says": "New certificates were asked for too often. Try again in 10 minutes.",
+  "retry": "later",
+  "retryAfterSeconds": 600
+}

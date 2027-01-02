@@ -1,0 +1,35 @@
+{
+  "type": "providers_changed",
+  "seq": 2229,
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://models.basalt.example",
+      "hasKey": true,
+      "models": {
+        "main": "basalt/large",
+        "small": "basalt/small"
+      },
+      "name": "Basalt relay",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 2,
+      "trouble": {
+        "kind": "paused",
+        "since": 1797237600000,
+        "sessionsWaiting": 2,
+        "occurrence": "oc-pv-paused",
+        "until": 1797239040000
+      },
+      "id": "pv-basalt",
+      "revision": "pr-4"
+    }
+  ]
+}

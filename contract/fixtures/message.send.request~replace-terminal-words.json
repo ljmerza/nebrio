@@ -1,0 +1,12 @@
+{
+  "type": "message.send",
+  "requestId": "r-sg-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b8",
+  "text": "check why the cover is blank",
+  "attachments": [],
+  "terminalWords": {
+    "kind": "replace",
+    "digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  }
+}

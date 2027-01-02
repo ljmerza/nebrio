@@ -1,0 +1,54 @@
+{
+  "type": "answer",
+  "requestId": "r-1x8",
+  "to": "session.lookup",
+  "seq": 2493,
+  "repeat": false,
+  "ok": {
+    "kind": "listed",
+    "session": {
+      "id": "77aa01c4-spokes",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Night rides",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/srv/spokes",
+        "name": "spokes",
+        "folderAccess": "open"
+      },
+      "shortId": "77aa",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "under_way",
+        "because": "helpers"
+      },
+      "asks": [],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 1
+      },
+      "stirredAt": 1797238620000,
+      "canStop": true,
+      "agentBehind": true
+    }
+  }
+}

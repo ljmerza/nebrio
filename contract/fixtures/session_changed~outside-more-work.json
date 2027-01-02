@@ -1,0 +1,76 @@
+{
+  "type": "session_changed",
+  "seq": 2115,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Lend out the scores",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "first_message"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "ask"
+    },
+    "asks": [
+      {
+        "kind": "outside",
+        "id": "ask-out-2115",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238795000,
+        "announceAt": 1797238795000,
+        "silence": {
+          "then": "waits"
+        },
+        "leftStack": false,
+        "short": {
+          "text": "Wants to give more to do to a sub-agent that isn't isolated",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "answers": [
+          "allow_once",
+          "refuse"
+        ],
+        "digest": "fc8f34711258d4cf7746753d7eb7fcdb3f192d521aca7b05c481bca4f8c3b8fa",
+        "what": "more_work",
+        "task": "Now delete the old database volumes too.",
+        "whole": true,
+        "cleaned": false
+      }
+    ],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238795000,
+    "waitsSince": 1797238795000,
+    "canStop": true,
+    "agentBehind": false
+  }
+}

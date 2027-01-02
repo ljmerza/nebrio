@@ -1,0 +1,11 @@
+{
+  "type": "ask.answer",
+  "requestId": "r-aa-n2",
+  "sessionId": "6b1f0e2a-choirbook",
+  "askId": "ask-p-78",
+  "digest": "5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d",
+  "reply": {
+    "kind": "approve_plan"
+  },
+  "via": "notification"
+}

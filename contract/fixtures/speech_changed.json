@@ -1,0 +1,16 @@
+{
+  "type": "speech_changed",
+  "seq": 514,
+  "speech": {
+    "state": {
+      "kind": "ready",
+      "by": "own"
+    },
+    "languages": [
+      "en"
+    ],
+    "checkedAt": 1797238800000,
+    "ownBytes": 494000000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  }
+}

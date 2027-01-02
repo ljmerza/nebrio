@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1t3",
+  "to": "setup.change",
+  "seq": 2344,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "Your user may not write the settings file. Change that at the computer, then try again.",
+    "retry": "no",
+    "file": {
+      "why": "in_words"
+    }
+  }
+}

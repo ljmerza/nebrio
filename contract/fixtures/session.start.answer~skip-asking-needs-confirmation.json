@@ -1,0 +1,35 @@
+{
+  "type": "answer",
+  "requestId": "r-sa-2b40",
+  "to": "session.start",
+  "seq": 104,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This session won't ask before acting.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-skip-1",
+      "kind": "skip_asking_mode",
+      "says": "The session works in /home/priya/code/choirbook. It will not ask before it runs commands, changes files or uses tools.",
+      "warning": "Nothing will be asked. Mistakes happen at full speed, and some can't be undone.",
+      "atStake": {
+        "uncommittedFiles": 9,
+        "unpushedCommits": 3,
+        "pushesTo": [
+          "github.com/priya/choirbook"
+        ],
+        "signedIn": [
+          "AWS",
+          "GitHub"
+        ],
+        "notKnown": [],
+        "safer": [
+          "copy",
+          "isolated"
+        ]
+      },
+      "expiresAt": 1797239400000
+    }
+  }
+}

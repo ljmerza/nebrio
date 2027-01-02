@@ -1,0 +1,6 @@
+{
+  "type": "speech.failed",
+  "takeId": "take-1",
+  "why": "cannot_listen",
+  "says": "The recogniser didn't start."
+}

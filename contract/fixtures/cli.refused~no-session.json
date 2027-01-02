@@ -1,0 +1,5 @@
+{
+  "cause": "no_session",
+  "says": "Nothing below a session called this, so there is nothing to announce it under. The script can go on without it.",
+  "exitCode": 77
+}

@@ -1,0 +1,11 @@
+/** Asks and typing: what other parts and the host use. NOTES.md says how. */
+export { createDesk, type DeskOptions, type DeskServer } from "./desk.ts"
+export { OwnScreens, type OwnScreensOptions } from "./own-screens.ts"
+export type * from "./ports.ts"
+export type { ToolCallNews, ToolCallSet, RunningToolCall } from "./tool-calls.ts"
+export type { StillOpen } from "./chat-asks.ts"
+export type { AgentNote, EditKeeper } from "./hooks/claude.ts"
+export { AGENT_PID_HEADER, BERTH_HEADER, HOOK_PATH } from "./hooks/endpoint.ts"
+export { GATE_FROM, GATE_PATH, bearer, claudeSettings, versionAtLeast, type HooksAt, type SettingsParts } from "./hooks/settings.ts"
+export type { KeptStore, TakenStore, Uploads } from "./messages.ts"
+export type { RefusedStore } from "./refused.ts"

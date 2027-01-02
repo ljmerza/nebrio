@@ -1,0 +1,86 @@
+{
+  "type": "session_changed",
+  "seq": 3159,
+  "session": {
+    "id": "0a1b2c3d-cmd",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Evening clean-up",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "0a1b",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "writeFolders": [
+        "/home/priya/code/shared-fonts"
+      ],
+      "look": {
+        "kind": "found",
+        "at": 1797237960000,
+        "findings": [
+          {
+            "kind": "runs_by_itself",
+            "path": "/home/priya/code/choirbook/vendor/tuner/.git/hooks/post-checkout",
+            "says": "This couldn't be moved away, so it is still there and can run by itself. Don't open the folder in a shell, an editor or an agent until you have taken it away; then say that it is dealt with, here or with `nebrio sealed left`.",
+            "fileId": "lf-1"
+          }
+        ]
+      }
+    },
+    "startedBy": {
+      "kind": "schedule",
+      "scheduleId": "sch-backup-1"
+    },
+    "repo": {
+      "branch": "cover-page",
+      "head": "4f1c9a7",
+      "isMain": false,
+      "worktree": false,
+      "upstream": {
+        "name": "origin/cover-page",
+        "ahead": 2,
+        "behind": 0
+      },
+      "uncommittedLines": {
+        "added": 41,
+        "removed": 7
+      }
+    }
+  }
+}

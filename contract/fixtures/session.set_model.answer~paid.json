@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-u4-7c1e",
+  "to": "session.set_model",
+  "seq": 137,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This model is charged by Basalt relay.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-pm-1",
+      "kind": "paid_model",
+      "says": "basalt/large costs $2.40 in and $11.00 out per million tokens on Basalt relay, beyond your subscription.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

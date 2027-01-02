@@ -1,0 +1,5 @@
+{
+  "cause": "internet_off",
+  "says": "Isolated sessions have no internet on this computer; only a person can turn that on. Nothing was started. Add --no-internet, or do without; asking again changes nothing.",
+  "exitCode": 69
+}

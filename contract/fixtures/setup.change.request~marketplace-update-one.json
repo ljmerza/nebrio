@@ -1,0 +1,11 @@
+{
+  "type": "setup.change",
+  "requestId": "r-su-m2",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "rev-u-9",
+  "change": {
+    "kind": "marketplace_update",
+    "name": "anthropic-tools"
+  }
+}

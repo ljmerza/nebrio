@@ -1,0 +1,7 @@
+{
+  "for": "maven:com.google.j2objc:j2objc-annotations@*",
+  "why": "Its jar names nobody. The line stands in its sources (3.0.0).",
+  "copyright": [
+    "Copyright 2012 Google Inc. All Rights Reserved."
+  ]
+}

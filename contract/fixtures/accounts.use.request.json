@@ -1,0 +1,7 @@
+{
+  "type": "accounts.use",
+  "requestId": "r-c3-26",
+  "agent": "claude_code",
+  "accountId": "ac-2",
+  "basedOn": "ac-r12"
+}

@@ -1,0 +1,79 @@
+{
+  "type": "answer",
+  "requestId": "r-3-25",
+  "to": "models.list",
+  "seq": 437,
+  "repeat": false,
+  "ok": {
+    "usual": {
+      "id": "claude-opus-5-6",
+      "label": "Opus 5.6"
+    },
+    "usualEffort": "medium",
+    "models": [
+      {
+        "model": {
+          "id": "claude-opus-5-6",
+          "label": "Opus 5.6"
+        },
+        "contextTokens": 1000000,
+        "contextFrom": "known",
+        "price": {
+          "in": {
+            "microUsd": 4000000
+          },
+          "out": {
+            "microUsd": 20000000
+          }
+        },
+        "free": false,
+        "hasNewer": false
+      },
+      {
+        "model": {
+          "id": "claude-haiku-5-5",
+          "label": "Haiku 5.5"
+        },
+        "contextTokens": 1000000,
+        "contextFrom": "known",
+        "price": {
+          "in": {
+            "microUsd": 100000
+          },
+          "out": {
+            "microUsd": 500000
+          }
+        },
+        "priceAbove": {
+          "tokens": 100000,
+          "in": {
+            "microUsd": 500000
+          },
+          "out": {
+            "microUsd": 2500000
+          }
+        },
+        "free": false,
+        "hasNewer": false
+      },
+      {
+        "model": {
+          "id": "claude-opus-6-0",
+          "label": "Opus 6.0"
+        },
+        "contextTokens": 1000000,
+        "contextFrom": "family",
+        "free": false,
+        "hasNewer": false
+      }
+    ],
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "readAt": 1797238800000
+  }
+}

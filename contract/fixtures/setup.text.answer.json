@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-xh-7c1e",
+  "to": "setup.text",
+  "seq": 213,
+  "repeat": false,
+  "ok": {
+    "level": "user",
+    "path": "/home/priya/.claude/settings.json",
+    "revision": "sha-91ab",
+    "text": "{\n  \"model\": \"opus\",\n  \"env\": { \"ANTHROPIC_AUTH_TOKEN\": \"⟦hidden:1⟧\" }\n}\n"
+  }
+}

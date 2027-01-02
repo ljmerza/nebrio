@@ -1,0 +1,21 @@
+{
+  "left": [
+    {
+      "id": "lf-1",
+      "sessionId": "0a1b2c3d-cmd",
+      "folder": "/home/priya/code/choirbook",
+      "rel": "vendor/tuner/.git/hooks/post-checkout",
+      "says": "This couldn't be moved away, so it is still there and can run by itself. Don't open the folder in a shell, an editor or an agent until you have taken it away; then say that it is dealt with, here or with `nebrio sealed left`.",
+      "at": 1797237960000
+    },
+    {
+      "id": "lf-2",
+      "sessionId": "0a1b2c3d-cmd",
+      "folder": "/home/priya/code/choirbook",
+      "rel": "scores/caf\\xe9.sh",
+      "says": "This couldn't be looked into, so what the session left there isn't known. Don't go there with a shell, an editor or an agent before you have looked; then say that it is dealt with, here or with `nebrio sealed left`.",
+      "at": 1797237960000,
+      "dealtAt": 1797238740000
+    }
+  ]
+}

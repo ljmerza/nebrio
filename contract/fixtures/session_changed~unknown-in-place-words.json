@@ -1,0 +1,83 @@
+{
+  "type": "session_changed",
+  "seq": 2107,
+  "session": {
+    "id": "c41e77a0-turned",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Repair the tuner",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "c41e",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "main"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238780000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "endsAt": 1797244800000,
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "9f2c41d07be85a63c1d4e0f7a92b36585de0c7f1",
+        "beganOnBranch": "main"
+      },
+      "inPlaceOf": {
+        "askedAs": {
+          "text": "Repair the tuner",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "helperType": "general-purpose",
+        "waits": {
+          "kind": "another_server",
+          "name": "attic"
+        },
+        "given": {
+          "outcome": "half_done",
+          "at": 1797238780000,
+          "how": "by_letter"
+        }
+      },
+      "moreMinutes": 0,
+      "signIn": "box",
+      "image": "with_tools"
+    },
+    "startedBy": {
+      "kind": "session",
+      "sessionId": "6b1f0e2a-choirbook"
+    }
+  }
+}

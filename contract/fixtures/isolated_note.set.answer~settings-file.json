@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-71",
+  "to": "isolated_note.set",
+  "seq": 472,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "~/.claude/settings.json is a link to a file outside your home folder, so Nebrio doesn't write its line into it. Put a file of its own there, then try again.",
+    "retry": "no"
+  }
+}

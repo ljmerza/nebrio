@@ -1,0 +1,48 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3001",
+  "to": "session.board",
+  "seq": 3000,
+  "repeat": false,
+  "ok": {
+    "sessionId": "6b1f0e2a-choirbook",
+    "readAt": 1797238800000,
+    "rows": [
+      {
+        "kind": "helper",
+        "helperId": "agent-r1",
+        "name": {
+          "text": "Find where the blower is started",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "startedAt": 1797238560000,
+        "last": {
+          "text": "Read organ/blower.py",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "use": {
+          "tokens": 48210,
+          "microUsd": 193000
+        }
+      },
+      {
+        "kind": "helper",
+        "helperId": "agent-r2",
+        "parent": "agent-r1",
+        "name": {
+          "text": "List the tests",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "ended_unknown"
+      }
+    ],
+    "total": 2
+  }
+}

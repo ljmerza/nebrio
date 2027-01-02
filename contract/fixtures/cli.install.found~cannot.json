@@ -1,0 +1,12 @@
+{
+  "at": 1797238800000,
+  "system": "linux",
+  "processor": "x86_64",
+  "version": "1.0.0",
+  "would": "stop",
+  "says": "Run this from your own account: root would get a server of its own, with rights over the whole computer.",
+  "older": false,
+  "missing": [],
+  "needsAdmin": [],
+  "puts": []
+}

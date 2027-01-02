@@ -1,0 +1,30 @@
+{
+  "type": "answer",
+  "requestId": "r-cd-1",
+  "to": "changes.diff",
+  "seq": 125,
+  "repeat": false,
+  "ok": {
+    "kind": "text",
+    "how": "changed",
+    "path": "src/pages.ts",
+    "cut": false,
+    "hunks": [
+      {
+        "oldStart": 40,
+        "newStart": 40,
+        "lines": [
+          " export function breakPages(systems: System[]) {",
+          "-  const pages = cutEvery(systems, 6)",
+          "+  const pages = []",
+          "+  for (const system of systems) placeWhole(pages, system)",
+          "+  log.pages(pages.length)",
+          "   return pages",
+          " }"
+        ]
+      }
+    ],
+    "added": 3,
+    "removed": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3052",
+  "to": "schedule.pause",
+  "seq": 3052,
+  "repeat": false,
+  "refused": {
+    "cause": "internet_off",
+    "says": "It needs the internet, and isolated sessions have none on attic-box. It is set again as soon as that is turned on.",
+    "retry": "no"
+  }
+}

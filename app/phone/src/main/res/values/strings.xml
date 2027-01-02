@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only what Android reads before the app runs; every other word is the core's. -->
+<resources>
+    <string name="app_name" translatable="false">Nebrio</string>
+    <string name="widget_name" translatable="false">Nebrio</string>
+    <string name="widget_description" translatable="false">For days when you leave the agents to it: a look at the home screen says whether one is waiting for you</string>
+</resources>

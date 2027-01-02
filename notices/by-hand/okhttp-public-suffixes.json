@@ -1,0 +1,23 @@
+{
+  "name": "Public Suffix List in OkHttp",
+  "version": "as in the OkHttp named here",
+  "from": "https://publicsuffix.org/list/",
+  "licence": "MPL-2.0",
+  "why": "OkHttp brings the list in a form of its own, and its licence, Apache's, isn't the list's.",
+  "covers": [
+    {
+      "paths": [
+        "**/PublicSuffixDatabase.list"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "MPL-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Made by Mozilla and those who add to the list (publicsuffix.org)"
+  ],
+  "note": "The list itself, its source, is at https://publicsuffix.org/list/."
+}

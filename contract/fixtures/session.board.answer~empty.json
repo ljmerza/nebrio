@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-3-73",
+  "to": "session.board",
+  "seq": 476,
+  "repeat": false,
+  "ok": {
+    "sessionId": "6b1f0e2a-choirbook",
+    "readAt": 1797238800000,
+    "rows": [],
+    "total": 0
+  }
+}

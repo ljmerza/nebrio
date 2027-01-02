@@ -1,0 +1,12 @@
+{
+  "kind": "question",
+  "at": 1797238800000,
+  "askId": "ask-q-90",
+  "text": "Which backup should I try to restore?",
+  "choices": [
+    "The small one (2 minutes)",
+    "The full one (40 minutes)"
+  ],
+  "multiple": false,
+  "freeWords": true
+}

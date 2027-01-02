@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-rn-2",
+  "to": "release.notes",
+  "seq": 170,
+  "repeat": false,
+  "ok": {
+    "notes": [],
+    "readAt": 1797238800000,
+    "unavailable": "The release page couldn't be reached. Once this computer is online, open the notes again."
+  }
+}

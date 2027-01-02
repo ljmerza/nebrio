@@ -1,0 +1,18 @@
+{
+  "version": "9.0.0",
+  "at": 1797238800000,
+  "serverRunning": true,
+  "exitCode": 0,
+  "checks": [
+    {
+      "id": "gpu",
+      "state": "fine",
+      "says": "No GPU needed."
+    },
+    {
+      "id": "clock",
+      "state": "drifting",
+      "says": "The clock is 3 s off."
+    }
+  ]
+}

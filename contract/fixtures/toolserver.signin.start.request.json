@@ -1,0 +1,6 @@
+{
+  "type": "toolserver.signin.start",
+  "requestId": "r-tss-1",
+  "agent": "claude_code",
+  "name": "linear"
+}

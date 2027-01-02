@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-19",
+  "to": "session.tool_call.stop",
+  "seq": 720,
+  "repeat": false,
+  "refused": {
+    "cause": "terminal_has_words",
+    "says": "Someone left words in the terminal's box.",
+    "retry": "no",
+    "terminalWords": {
+      "text": "and then the",
+      "digest": "89db7f01ade53d2ad14217c688ed5633ce1cf982d28b18d4e28c9fcfbd0c4fc9"
+    }
+  }
+}

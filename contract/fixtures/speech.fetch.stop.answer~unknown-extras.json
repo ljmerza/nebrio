@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-123",
+  "to": "speech.fetch.stop",
+  "seq": 537,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "tookMs": 4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "setup.change",
+  "requestId": "r-su-af",
+  "agent": "claude_code",
+  "level": "local",
+  "basedOn": "rev-l-2",
+  "folder": "/home/priya/code/choirbook",
+  "change": {
+    "kind": "approvals_forget"
+  }
+}

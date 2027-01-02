@@ -1,0 +1,15 @@
+{
+  "name": "SpiderSymbol in Skia",
+  "version": "m150-1f14f1166a",
+  "from": "https://skia.googlesource.com/skia",
+  "licence": "OFL-1.1",
+  "why": "A font that Skia has in its library for Macs. Its copyright line stands in the library.",
+  "texts": [
+    {
+      "file": "OFL-1.1.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright (c) 2015, Google"
+  ]
+}

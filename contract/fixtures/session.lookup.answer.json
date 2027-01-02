@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-s0-7c1e",
+  "to": "session.lookup",
+  "seq": 95,
+  "repeat": false,
+  "ok": {
+    "kind": "moved",
+    "moved": {
+      "to": "f00dfeed-choirbook2",
+      "how": "went_back",
+      "old": "gone",
+      "at": 1797152400000
+    }
+  }
+}

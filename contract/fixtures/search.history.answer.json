@@ -1,0 +1,31 @@
+{
+  "type": "answer",
+  "requestId": "r-1vv",
+  "to": "search.history",
+  "seq": 2444,
+  "repeat": false,
+  "ok": {
+    "hits": [
+      {
+        "sessionId": "ab12cd35",
+        "name": {
+          "text": "Scanner service",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "project": "bookbus",
+        "at": 1793782800000,
+        "extract": "the return slip lost its barcode, so the scanner has to",
+        "marks": [
+          [
+            4,
+            11
+          ]
+        ],
+        "speaker": "person"
+      }
+    ],
+    "incomplete": true
+  }
+}

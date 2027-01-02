@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-th-7c1e",
+  "to": "session.stop",
+  "seq": 122,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

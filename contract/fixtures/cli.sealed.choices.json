@@ -1,0 +1,30 @@
+{
+  "mostMinutes": 30,
+  "noInternetOnly": false,
+  "presets": [
+    {
+      "name": "Tests only",
+      "what": {
+        "network": "less",
+        "readFolders": [],
+        "onCopy": true,
+        "less": {
+          "network": "maker_only",
+          "clean": "own_left_out"
+        },
+        "minutes": 30
+      }
+    }
+  ],
+  "lists": [
+    {
+      "name": "Packages",
+      "places": [
+        "registry.npmjs.org",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "static.crates.io"
+      ]
+    }
+  ]
+}

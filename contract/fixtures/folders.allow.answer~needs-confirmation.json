@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1zk",
+  "to": "folders.allow",
+  "seq": 2510,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-allow-folder-1",
+      "kind": "allow_folder",
+      "says": "Let your paired devices see what is in /home/priya/songs on attic-box? All of them can, until you take it back. They won't get its keys and sign-ins: for those somebody has to sit at the computer.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

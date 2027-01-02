@@ -1,0 +1,6 @@
+{
+  "type": "speech.failed",
+  "takeId": "take-1",
+  "why": "too_fast",
+  "says": "More sound came than was spoken."
+}

@@ -1,0 +1,13 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xp-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "set_env",
+    "name": "MY_FLAG",
+    "value": "1",
+    "keep": false
+  }
+}

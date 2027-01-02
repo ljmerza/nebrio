@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-3-24",
+  "to": "session.restart",
+  "seq": 436,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "modelNow": {
+      "id": "claude-opus-5-6",
+      "label": "Opus 5.6"
+    }
+  }
+}

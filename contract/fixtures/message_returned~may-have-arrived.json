@@ -1,0 +1,10 @@
+{
+  "type": "message_returned",
+  "seq": 75,
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b8",
+  "text": "and prune the old pear tree",
+  "attachments": [],
+  "why": "may_have_arrived",
+  "says": "Look at the session before you send this again: the agent may have it. The server stopped while it was handing it over, and can't find out what became of it."
+}

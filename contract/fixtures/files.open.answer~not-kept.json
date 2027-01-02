@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-1sk",
+  "to": "files.open",
+  "seq": 2325,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "Look for the original where it was sent from. The copy that was here went after 90 days.",
+    "retry": "no",
+    "file": {
+      "why": "in_words",
+      "keptDays": 90
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Plus Jakarta Sans",
+  "version": "2.071",
+  "from": "https://github.com/tokotype/PlusJakartaSans",
+  "licence": "OFL-1.1",
+  "why": "A font is in no list. DESIGN §10.28 has it come with the app. The file is the one github.com/google/fonts publishes in ofl/plusjakartasans, to the byte.",
+  "covers": [
+    {
+      "paths": [
+        "**/{PlusJakartaSans,plus_jakarta_sans}{,-*,_*,[*}.{otf,ttf}"
+      ],
+      "sha256": [
+        "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8"
+      ]
+    },
+    {
+      "paths": [
+        "**/atlas/fonts/OFL-PlusJakartaSans.txt"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "OFL-PlusJakartaSans.txt"
+    }
+  ],
+  "expected": true
+}

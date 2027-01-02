@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1r1",
+  "to": "provider.save",
+  "seq": 2270,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "Change http to https, so that nobody between here and the provider can copy your key.",
+    "retry": "no",
+    "field": "address"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-3-14",
+  "to": "sealed.patch.open",
+  "seq": 416,
+  "repeat": false,
+  "ok": {
+    "ticket": "vt3-a4895eb44afc336fecbba6e520cd67e178dace02",
+    "name": "cut-recordings.patch",
+    "bytes": 18214,
+    "sha256": "3afa71dabc3e38d95dbb254e5b474f2fe02c361d9add92e046e1ec74c2bc4962"
+  }
+}

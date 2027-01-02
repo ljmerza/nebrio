@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1o9",
+  "to": "signin.code",
+  "seq": 2170,
+  "repeat": false,
+  "ok": {
+    "kind": "not_allowed",
+    "says": "This account can't use Claude Code."
+  }
+}

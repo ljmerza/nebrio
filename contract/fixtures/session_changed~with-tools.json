@@ -1,0 +1,181 @@
+{
+  "type": "session_changed",
+  "seq": 2032,
+  "session": {
+    "id": "d4e5f6a7-lists",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Read MusicXML files",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "d4e5",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "main"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "less",
+      "setAside": [],
+      "less": {
+        "network": "places",
+        "clean": "no",
+        "places": {
+          "lists": [
+            "packages"
+          ],
+          "names": [
+            "docs.python.org"
+          ]
+        }
+      },
+      "mayReach": [
+        "registry.npmjs.org",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "static.crates.io",
+        "docs.python.org"
+      ],
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main"
+      },
+      "endsAt": 1797239520000,
+      "finish": {
+        "kind": "after",
+        "minutes": 10
+      },
+      "moreMinutes": 210,
+      "reached": {
+        "places": [
+          {
+            "kind": "place",
+            "name": {
+              "text": "docs.pyth⟨U+043E⟩n.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": true
+            },
+            "times": 0,
+            "refused": 6,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "never_before",
+              "often_refused",
+              "odd_name"
+            ],
+            "why": "not_on_list"
+          },
+          {
+            "kind": "address",
+            "name": {
+              "text": "203.0.113.9",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 1,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "by_address"
+            ],
+            "why": "not_on_list"
+          },
+          {
+            "kind": "maker",
+            "name": {
+              "text": "api.anthropic.com",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 48,
+            "refused": 0,
+            "sentBytes": 2411008,
+            "gotBytes": 914432,
+            "unusual": []
+          },
+          {
+            "kind": "place",
+            "name": {
+              "text": "docs.python.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 5,
+            "refused": 0,
+            "sentBytes": 9120,
+            "gotBytes": 418304,
+            "unusual": []
+          },
+          {
+            "kind": "package",
+            "name": {
+              "text": "abcjs 6.4.0",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 1,
+            "refused": 0,
+            "sentBytes": 0,
+            "gotBytes": 4096,
+            "unusual": []
+          }
+        ],
+        "placesTotal": 5,
+        "sentBytes": 2420128,
+        "refusedTimes": 7,
+        "complete": true,
+        "at": 1797238740000
+      },
+      "preset": "Choirbook fix",
+      "image": "with_tools"
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    },
+    "turn": {
+      "startedAt": 1797238440000,
+      "waitedSeconds": 0
+    },
+    "workingWord": "Humming"
+  }
+}

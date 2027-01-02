@@ -1,0 +1,16 @@
+#!/bin/sh
+# Starts the app out of this folder: out of the AppImage, or where that was unpacked.
+#
+# The app is told by which path it can be started again (for links, and for starting with the computer). Out of an AppImage this folder is another
+# one each time, and the file is what stays; unpacked by the one line, it is the path this was called by, through the link to the version in use.
+case $0 in
+  /*) me=$0 ;;
+  *) me=$PWD/$0 ;;
+esac
+here=$(cd -P -- "${me%/*}" && pwd -P) || exit 1
+# Another AppImage that this was started from has set these too.
+if [ -n "${APPIMAGE:-}" ] && [ -n "${APPDIR:-}" ] && [ "$(cd -P -- "$APPDIR" 2>/dev/null && pwd -P)" = "$here" ]; then me=$APPIMAGE; fi
+NEBRIO_DESKTOP_APPDIR=$here
+NEBRIO_DESKTOP_LAUNCHER=$me
+export NEBRIO_DESKTOP_APPDIR NEBRIO_DESKTOP_LAUNCHER
+exec "$here/usr/bin/nebrio-desktop" "$@"

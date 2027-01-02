@@ -1,0 +1,30 @@
+{
+  "type": "answer",
+  "requestId": "r-sa-2b41",
+  "to": "session.start",
+  "seq": 105,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This session won't ask before acting.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-skip-2",
+      "kind": "skip_asking_mode",
+      "says": "The session works in /home/priya/notes. It will not ask before it runs commands, changes files or uses tools.",
+      "warning": "Nothing will be asked. Mistakes happen at full speed, and some can't be undone.",
+      "atStake": {
+        "noRepository": true,
+        "pushesTo": [],
+        "signedIn": [],
+        "notKnown": [
+          "sign_ins"
+        ],
+        "safer": [
+          "isolated"
+        ]
+      },
+      "expiresAt": 1797239400000
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "libjpeg-turbo in Skia",
+  "version": "3.1.0",
+  "from": "https://chromium.googlesource.com/chromium/deps/libjpeg_turbo",
+  "licence": "IJG AND BSD-3-Clause",
+  "why": "It is built into Skiko's library, which says nothing of it. The version stands in the library. The licence asks for the sentence in the note, and for README.ijg.",
+  "texts": [
+    {
+      "file": "libjpeg-turbo-LICENSE.md"
+    },
+    {
+      "file": "libjpeg-turbo-README.ijg"
+    }
+  ],
+  "note": "This software is based in part on the work of the Independent JPEG Group."
+}

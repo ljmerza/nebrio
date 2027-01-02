@@ -1,0 +1,11 @@
+{
+  "type": "isolated_room.set",
+  "requestId": "r-c7-5",
+  "change": {
+    "kind": "disk",
+    "size": {
+      "kind": "up_to",
+      "gb": 20
+    }
+  }
+}

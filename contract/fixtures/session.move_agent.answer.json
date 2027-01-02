@@ -1,0 +1,10 @@
+{
+  "type": "answer",
+  "requestId": "r-1v4",
+  "to": "session.move_agent",
+  "seq": 2417,
+  "repeat": false,
+  "ok": {
+    "sessionId": "cx-41d0"
+  }
+}

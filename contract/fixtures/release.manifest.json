@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1000000,
+  "publishedAt": 1797152400000,
+  "files": [
+    {
+      "name": "nebrio-host-1.0.0.tar.gz",
+      "kind": "server",
+      "size": 18220112,
+      "sha256": "0423e4331eea8284ea0bbe28ae8e01dc87c272af76dea329956d04cb4bb1ee41"
+    },
+    {
+      "name": "nebrio-phone-1.0.0.apk",
+      "kind": "phone_app",
+      "size": 41822208,
+      "sha256": "5d4eec0dd5d43814732ce0be8e8f65de7012a509581e5720f4c52c278311113e"
+    },
+    {
+      "name": "nebrio-desktop-1.0.0-linux-x86_64.deb",
+      "kind": "desktop_app",
+      "size": 88120001,
+      "sha256": "1748a117f1c44fce3f3e5b58538ae807cfb2d75857adbe152a49831695690919",
+      "system": "linux",
+      "processor": "x86_64"
+    },
+    {
+      "name": "nebrio-desktop-1.0.0-mac-arm64.dmg",
+      "kind": "desktop_app",
+      "size": 91200455,
+      "sha256": "1a6fac8dc7ecaaf9a4260e2989ff5b32b4a2e831b91b99800836110751a0347a",
+      "system": "mac",
+      "processor": "arm64"
+    },
+    {
+      "name": "nebrio-host-1.0.0-linux-x86_64.deb",
+      "kind": "server_package",
+      "size": 18330001,
+      "sha256": "5c36a251a1f29899afbea0f3a970fca4ec35d548518bd4224fec95ba0f014088",
+      "system": "linux",
+      "processor": "x86_64"
+    },
+    {
+      "name": "install-host.sh",
+      "kind": "installer",
+      "size": 14022,
+      "sha256": "cd87f917d588049d8a6e8d0f84b310c76cc87ea6c0783f3ac8b6fe6b5b467029"
+    },
+    {
+      "name": "NOTICES-1.0.0.tar.gz",
+      "kind": "notices",
+      "size": 220133,
+      "sha256": "5be2c07f12708a8a78b73dcfad73295dfe32bf384d887a4cbea8423328698a46"
+    }
+  ],
+  "leftOut": [
+    {
+      "name": "nebrio-desktop-1.0.0-windows-x86_64.msi",
+      "why": "The Windows package didn't pass its install test."
+    }
+  ],
+  "unsigned": [
+    "nebrio-desktop-1.0.0-mac-arm64.dmg"
+  ]
+}

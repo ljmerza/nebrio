@@ -1,0 +1,58 @@
+{
+  "type": "session_changed",
+  "seq": 2018,
+  "session": {
+    "id": "0c9d3a51-seating",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Seating plan",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "0c9d",
+    "place": "background_job",
+    "control": "watches",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": false,
+    "agentBehind": false,
+    "pullRequests": {
+      "count": 3,
+      "needingYou": 2,
+      "why": [
+        "failing_check",
+        "review_not_given"
+      ],
+      "tendsThemItself": false
+    },
+    "howToStop": "On the computer, run claude attach 0c9d and press Esc there."
+  }
+}

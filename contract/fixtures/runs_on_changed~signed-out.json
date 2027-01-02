@@ -1,0 +1,23 @@
+{
+  "type": "runs_on_changed",
+  "seq": 2304,
+  "runsOn": {
+    "revision": "ro-r9",
+    "entries": [
+      {
+        "entryId": "ac-usual",
+        "name": "Home",
+        "kind": "subscription",
+        "paid": "Paid by your Claude subscription.",
+        "forNew": true,
+        "state": "signed_out",
+        "running": 0,
+        "isolated": {
+          "possible": false,
+          "says": "Isolated sessions have a sign-in of their own."
+        },
+        "says": "Claude Code isn't signed in to it."
+      }
+    ]
+  }
+}

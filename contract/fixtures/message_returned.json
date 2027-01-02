@@ -1,0 +1,10 @@
+{
+  "type": "message_returned",
+  "seq": 74,
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b7",
+  "text": "use the large-print layout instead",
+  "attachments": [],
+  "why": "session_ended",
+  "says": "The session ended and wasn't resumed, so your message wasn't sent."
+}

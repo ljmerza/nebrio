@@ -1,0 +1,19 @@
+{
+  "type": "server_update_changed",
+  "seq": 2455,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797237600000,
+    "failure": {
+      "release": "1.1.0",
+      "why": "bad_release",
+      "says": "What came didn't match its published fingerprint, so it wasn't used.",
+      "at": 1797237600000,
+      "nextTryAt": 1797242400000
+    }
+  }
+}

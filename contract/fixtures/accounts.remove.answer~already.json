@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-47",
+  "to": "accounts.remove",
+  "seq": 654,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": true
+  }
+}

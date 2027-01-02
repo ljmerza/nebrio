@@ -1,0 +1,47 @@
+{
+  "type": "answer",
+  "requestId": "r-v7-7c1e",
+  "to": "commands.list",
+  "seq": 159,
+  "repeat": false,
+  "ok": {
+    "supported": true,
+    "commands": [
+      {
+        "name": "/review",
+        "description": "Review a pull request",
+        "takes": "<pr number>",
+        "wordsExpected": true,
+        "from": "own",
+        "terminalOnly": false,
+        "sweeping": false,
+        "signsOutAll": false
+      },
+      {
+        "name": "/clear",
+        "description": "Start a new conversation here",
+        "wordsExpected": false,
+        "from": "agent",
+        "terminalOnly": false,
+        "sweeping": true,
+        "signsOutAll": false
+      },
+      {
+        "name": "/logout",
+        "wordsExpected": false,
+        "from": "agent",
+        "terminalOnly": false,
+        "sweeping": false,
+        "signsOutAll": true
+      },
+      {
+        "name": "/config",
+        "wordsExpected": false,
+        "from": "agent",
+        "terminalOnly": true,
+        "sweeping": false,
+        "signsOutAll": false
+      }
+    ]
+  }
+}

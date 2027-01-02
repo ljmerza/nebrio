@@ -1,0 +1,28 @@
+{
+  "type": "answer",
+  "requestId": "r-ss-1",
+  "to": "sealed.status",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "ready",
+      "version": "27.3.1",
+      "says": "Docker 27.3.1 is running."
+    },
+    "signIn": {
+      "state": "ends_soon",
+      "endsAt": 1797498000000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "outdated",
+        "builtAt": 1789462800000,
+        "says": "Made by an older recipe; make it again."
+      }
+    ]
+  }
+}

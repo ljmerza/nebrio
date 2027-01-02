@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-yb-7c1e",
+  "to": "setup.undo",
+  "seq": 218,
+  "repeat": false,
+  "ok": {
+    "revision": "sha-91ad",
+    "counts": "new_sessions",
+    "undoPossible": false
+  }
+}

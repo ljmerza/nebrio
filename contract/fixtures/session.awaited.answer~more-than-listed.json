@@ -1,0 +1,28 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-7",
+  "to": "session.awaited",
+  "seq": 2607,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-71",
+        "kind": "command",
+        "name": {
+          "text": "Render page 1",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797238620000
+      }
+    ],
+    "total": 231,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

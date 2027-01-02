@@ -1,0 +1,8 @@
+# Lets phones in: the way in and the web links, published on the one address phones use and on no other.
+services:
+  nebrio-host:
+    environment:
+      NEBRIO_PHONE_ADDRESS: ${NEBRIO_PHONE_ADDRESS:?the address phones reach this computer at, as 192.168.1.20}
+    ports:
+      # The same numbers outside and inside, since they go into links.
+      - "${NEBRIO_PHONE_ADDRESS}:${NEBRIO_PORTS:-6327-6328}:${NEBRIO_PORTS:-6327-6328}"

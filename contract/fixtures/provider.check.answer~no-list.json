@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-37",
+  "to": "provider.check",
+  "seq": 2330,
+  "repeat": false,
+  "ok": {
+    "result": "works",
+    "noList": true
+  }
+}

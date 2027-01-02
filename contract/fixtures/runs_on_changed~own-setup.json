@@ -1,0 +1,22 @@
+{
+  "type": "runs_on_changed",
+  "seq": 2303,
+  "runsOn": {
+    "revision": "ro-r1",
+    "entries": [
+      {
+        "entryId": "ac-usual",
+        "name": "Claude Code",
+        "kind": "own_setup",
+        "paid": "Paid to the service Claude Code is set up for on attic-box.",
+        "forNew": true,
+        "state": "ready",
+        "running": 0,
+        "isolated": {
+          "possible": false,
+          "says": "Isolated sessions can't use what Claude Code is set up for outside."
+        }
+      }
+    ]
+  }
+}

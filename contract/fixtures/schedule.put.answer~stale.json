@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1tx",
+  "to": "schedule.put",
+  "seq": 2374,
+  "repeat": false,
+  "refused": {
+    "cause": "stale",
+    "says": "Changed on another device since you opened it.",
+    "retry": "now"
+  }
+}

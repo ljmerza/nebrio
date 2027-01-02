@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3052",
+  "to": "schedule.put",
+  "seq": 3052,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "Isolated sessions need Docker on a Linux computer.",
+    "retry": "no"
+  }
+}

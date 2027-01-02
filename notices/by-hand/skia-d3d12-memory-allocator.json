@@ -1,0 +1,12 @@
+{
+  "name": "D3D12 Memory Allocator in Skia",
+  "version": "169895d529df",
+  "from": "https://github.com/GPUOpen-LibrariesAndSDKs/D3D12MemoryAllocator",
+  "licence": "MIT",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; Skia's BUILD.gn links it wherever Direct3D is used, and the library for Windows has Skia's Direct3D part.",
+  "texts": [
+    {
+      "file": "d3d12allocator-LICENSE.txt"
+    }
+  ]
+}

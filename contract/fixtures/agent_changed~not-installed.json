@@ -1,0 +1,31 @@
+{
+  "type": "agent_changed",
+  "seq": 2090,
+  "agent": {
+    "agent": "codex",
+    "readiness": {
+      "ready": false,
+      "why": "not_installed",
+      "says": "Codex isn't installed on attic-box."
+    },
+    "account": {
+      "state": "unknown"
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "not_measurable",
+      "why": "turned_off"
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "cannot_tell",
+      "fromPhone": {
+        "possible": false,
+        "says": "Codex isn't installed on attic-box."
+      },
+      "itself": "cannot_tell",
+      "history": []
+    },
+    "jobsBehind": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "isolated_choices.change",
+  "requestId": "r-c2-17",
+  "basedOn": "ch-7",
+  "change": {
+    "kind": "put_list",
+    "listId": "ls-docs",
+    "name": "Documentation",
+    "forFolder": "/home/priya/code/choirbook",
+    "places": [
+      "docs.python.org",
+      "*.readthedocs.example.org"
+    ],
+    "agentsMay": true
+  },
+  "confirmed": [
+    "cf-wider-2"
+  ]
+}

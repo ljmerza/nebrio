@@ -1,0 +1,25 @@
+{
+  "at": 1797238800000,
+  "system": "linux",
+  "processor": "x86_64",
+  "version": "1.0.0",
+  "would": "replace_older",
+  "says": "The older Nebrio 2.9.4 is taken out and 1.0.0 put in. Its pairings aren't carried over.",
+  "older": true,
+  "missing": [],
+  "needsAdmin": [],
+  "puts": [
+    {
+      "path": "/home/priya/.local/lib/nebrio-host/1.0.0",
+      "what": "the program"
+    },
+    {
+      "path": "/home/priya/.local/bin/nebrio",
+      "what": "the command"
+    },
+    {
+      "path": "/home/priya/.config/systemd/user/nebrio-host.service",
+      "what": "the service"
+    }
+  ]
+}

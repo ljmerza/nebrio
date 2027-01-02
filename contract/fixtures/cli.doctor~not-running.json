@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "at": 1797238800000,
+  "serverRunning": false,
+  "exitCode": 2,
+  "checks": [
+    {
+      "id": "service",
+      "state": "wrong",
+      "says": "nebrio-host isn't running.",
+      "why": "No device can reach this computer.",
+      "fix": "systemctl --user start nebrio-host"
+    }
+  ]
+}

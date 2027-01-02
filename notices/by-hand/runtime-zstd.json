@@ -1,0 +1,12 @@
+{
+  "name": "Zstandard in the AppImage runtime",
+  "version": "1.5.6",
+  "from": "https://github.com/facebook/zstd",
+  "licence": "BSD-3-Clause",
+  "why": "It is linked into the program at the beginning of an AppImage. The version stands in the program.",
+  "texts": [
+    {
+      "file": "zstd-LICENSE.txt"
+    }
+  ]
+}

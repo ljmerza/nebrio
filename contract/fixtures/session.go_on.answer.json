@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1v9",
+  "to": "session.go_on",
+  "seq": 2422,
+  "repeat": false,
+  "ok": {
+    "whatNext": {
+      "kind": "if_arranged",
+      "says": "It won't continue by itself unless you turn that on here. Then it does, as soon as nothing stands in its way."
+    }
+  }
+}

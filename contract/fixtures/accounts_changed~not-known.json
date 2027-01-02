@@ -1,0 +1,68 @@
+{
+  "type": "accounts_changed",
+  "seq": 2222,
+  "accounts": [
+    {
+      "agent": "claude_code",
+      "revision": "ac-r14",
+      "accounts": [
+        {
+          "accountId": "ac-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "not_known",
+          "askedAt": 1797238560000,
+          "running": 3,
+          "folder": "/home/priya/.claude",
+          "shares": [],
+          "latestUseAt": 1797238800000,
+          "says": "Claude Code didn't answer within 10 seconds."
+        },
+        {
+          "accountId": "ac-choir",
+          "name": "Choir committee",
+          "usual": false,
+          "main": false,
+          "inUse": false,
+          "state": "not_known",
+          "askedAt": 1797238560000,
+          "running": 1,
+          "folder": "/home/priya/.local/state/nebrio-host/agent-folders/claude_code/ac-choir",
+          "shares": [
+            {
+              "part": "instructions",
+              "how": "follows"
+            },
+            {
+              "part": "tool_servers",
+              "how": "copied_once",
+              "leftOut": [
+                "village-calendar"
+              ]
+            },
+            {
+              "part": "settings",
+              "how": "copied_once",
+              "leftOut": [
+                "apiKeyHelper"
+              ]
+            }
+          ],
+          "addedAt": 1795510800000,
+          "latestUseAt": 1797235200000,
+          "says": "Its folder can't be read."
+        }
+      ],
+      "isolated": {
+        "state": "not_known",
+        "says": "Docker isn't running.",
+        "askedAt": 1797238560000
+      },
+      "canAdd": {
+        "possible": true
+      }
+    }
+  ]
+}

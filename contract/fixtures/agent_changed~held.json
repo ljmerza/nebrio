@@ -1,0 +1,51 @@
+{
+  "type": "agent_changed",
+  "seq": 2089,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "held",
+        "by": "plan_over",
+        "page": "https://claude.example/plans"
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1",
+      "says": "Your plan has ended."
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "not_measurable",
+      "why": "held"
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 0
+  }
+}

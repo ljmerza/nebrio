@@ -1,0 +1,53 @@
+{
+  "type": "devices_changed",
+  "seq": 45,
+  "devices": [
+    {
+      "deviceId": "dev-91c4e2",
+      "name": "Priya's phone",
+      "model": "Larkspur L2",
+      "platform": "android",
+      "pairedAt": 1789462800000,
+      "lastConnectedAt": 1797238800000,
+      "connectedNow": true,
+      "thisDevice": true
+    },
+    {
+      "deviceId": "dev-3e0a77",
+      "name": "Priya's phone",
+      "model": "Larkspur L1",
+      "platform": "android",
+      "pairedAt": 1762678800000,
+      "lastConnectedAt": 1792054800000,
+      "connectedNow": false,
+      "thisDevice": false
+    },
+    {
+      "deviceId": "dev-d4f102",
+      "name": "work-laptop",
+      "model": "Linux desktop",
+      "platform": "desktop",
+      "pairedAt": 1795510800000,
+      "connectedNow": false,
+      "thisDevice": false
+    },
+    {
+      "deviceId": "dev-e5e5e5",
+      "name": "Priya's tablet",
+      "model": "Larkspur Slate",
+      "platform": "android",
+      "pairedAt": 1797238800000,
+      "connectedNow": true,
+      "thisDevice": false
+    }
+  ],
+  "paired": {
+    "deviceId": "dev-e5e5e5",
+    "name": "Priya's tablet",
+    "model": "Larkspur Slate",
+    "platform": "android",
+    "pairedAt": 1797238800000,
+    "connectedNow": true,
+    "thisDevice": false
+  }
+}

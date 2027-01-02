@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-40",
+  "to": "schedule.put",
+  "seq": 3172,
+  "repeat": false,
+  "refused": {
+    "cause": "internet_off",
+    "says": "Isolated sessions have no internet on attic-box, so this would never run. Nothing was saved.",
+    "retry": "no",
+    "field": "what.sealed.network"
+  }
+}

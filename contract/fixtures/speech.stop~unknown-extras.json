@@ -1,0 +1,6 @@
+{
+  "type": "speech.stop",
+  "takeId": "take-1",
+  "keep": true,
+  "why": "tired"
+}

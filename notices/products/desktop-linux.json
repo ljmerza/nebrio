@@ -1,0 +1,39 @@
+{
+  "ids": [
+    "nebrio-desktop-linux-x86_64-deb",
+    "nebrio-desktop-linux-x86_64-rpm",
+    "nebrio-desktop-linux-arm64-deb",
+    "nebrio-desktop-linux-arm64-rpm"
+  ],
+  "title": "the desktop app for Linux",
+  "madeOf": [
+    {
+      "product": "desktop-linux-app",
+      "at": "opt/nebrio-desktop"
+    }
+  ],
+  "notices": "opt/nebrio-desktop/lib/app/resources/notices",
+  "own": [
+    {
+      "paths": [
+        "usr/share/applications/nebrio-desktop.desktop"
+      ],
+      "why": "The entry in the menus."
+    },
+    {
+      "paths": [
+        "usr/share/icons/hicolor/512x512/apps/nebrio-desktop.png"
+      ],
+      "kinds": [
+        "picture"
+      ],
+      "why": "The owner's own drawing."
+    },
+    {
+      "paths": [
+        "usr/share/doc/nebrio-desktop/README{,.Debian}"
+      ],
+      "why": "Our own page about the package."
+    }
+  ]
+}

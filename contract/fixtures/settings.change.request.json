@@ -1,0 +1,6 @@
+{
+  "type": "settings.change",
+  "requestId": "r-1wj",
+  "setting": "continue_after_signin",
+  "on": true
+}

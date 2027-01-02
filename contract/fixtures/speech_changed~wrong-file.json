@@ -1,0 +1,16 @@
+{
+  "type": "speech_changed",
+  "seq": 518,
+  "speech": {
+    "state": {
+      "kind": "failed",
+      "why": "wrong_file",
+      "says": "What came wasn't the file it should be. It was deleted.",
+      "at": 1797238800000,
+      "bytes": 494000000
+    },
+    "languages": [],
+    "checkedAt": 1797238800000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  }
+}

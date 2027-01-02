@@ -1,0 +1,35 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1te",
+  "confirmed": [
+    "cf-ss-1",
+    "cf-wf-1"
+  ],
+  "scheduleId": "sch-start-folders",
+  "what": {
+    "kind": "start",
+    "folder": "/home/priya/code/choirbook",
+    "agent": "claude_code",
+    "caution": "skip_asking",
+    "firstMessage": {
+      "text": "Print every part once and mend what doesn't fit its page.",
+      "attachments": []
+    },
+    "sealed": {
+      "network": "internet_only",
+      "readFolders": [
+        "/home/priya/code/shared-fonts"
+      ],
+      "writeFolders": [
+        "/home/priya/code/reports"
+      ]
+    }
+  },
+  "when": {
+    "kind": "days",
+    "days": [
+      7
+    ],
+    "time": "04:20"
+  }
+}

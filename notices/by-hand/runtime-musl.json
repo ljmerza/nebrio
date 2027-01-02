@@ -1,0 +1,12 @@
+{
+  "name": "musl in the AppImage runtime",
+  "version": "1.2.5",
+  "from": "https://musl.libc.org/",
+  "licence": "MIT",
+  "why": "It is linked into the program at the beginning of an AppImage. The version is the one of Alpine 3.21, on which its makers build it. The text is from the archive whose SHA-512 Alpine's recipe names.",
+  "texts": [
+    {
+      "file": "musl-COPYRIGHT.txt"
+    }
+  ]
+}

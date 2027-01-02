@@ -1,0 +1,12 @@
+{
+  "name": "ICU in Skia",
+  "version": "74.2",
+  "from": "https://chromium.googlesource.com/chromium/deps/icu",
+  "licence": "Unicode-3.0, and those its text names",
+  "why": "It is built into Skiko's library, which says nothing of it. The version stands in the libraries for Linux and the Mac.",
+  "texts": [
+    {
+      "file": "icu-LICENSE.txt"
+    }
+  ]
+}

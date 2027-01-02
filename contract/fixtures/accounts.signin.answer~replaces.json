@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1p1",
+  "to": "accounts.signin",
+  "seq": 2198,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-replace-account-6",
+      "kind": "replace_account",
+      "says": "\"Choir committee\" is signed in as c…e@choir.example already, and 2 sessions run with it. Signing in again replaces that.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

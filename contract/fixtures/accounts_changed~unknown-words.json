@@ -1,0 +1,64 @@
+{
+  "type": "accounts_changed",
+  "seq": 2227,
+  "accounts": [
+    {
+      "agent": "claude_code",
+      "revision": "ac-r14",
+      "accounts": [
+        {
+          "accountId": "ac-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "half_asleep",
+          "whose": "p…a@quaver.example",
+          "plan": "Max",
+          "endsAt": 1799485200000,
+          "askedAt": 1797238560000,
+          "running": 3,
+          "folder": "/home/priya/.claude",
+          "shares": [],
+          "latestUseAt": 1797238800000,
+          "hat": "straw"
+        },
+        {
+          "accountId": "ac-choir",
+          "name": "Choir committee",
+          "usual": false,
+          "main": false,
+          "inUse": false,
+          "state": "signed_out",
+          "askedAt": 1797238560000,
+          "running": 0,
+          "folder": "/home/priya/.local/state/nebrio-host/agent-folders/claude_code/ac-choir",
+          "shares": [
+            {
+              "part": "recipes",
+              "how": "by_post"
+            }
+          ],
+          "addedAt": 1795510800000,
+          "signingIn": {
+            "attemptId": "as-1",
+            "startedAt": 1797238680000,
+            "endsAt": 1797239580000,
+            "step": {
+              "kind": "knocking",
+              "times": 3
+            }
+          }
+        }
+      ],
+      "isolated": {
+        "state": "on_leave"
+      },
+      "canAdd": {
+        "possible": false,
+        "why": "choir_practice",
+        "says": "Not tonight."
+      }
+    }
+  ]
+}

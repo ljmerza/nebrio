@@ -1,0 +1,50 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 405,
+  "line": {
+    "running": 3,
+    "waiting": [
+      {
+        "waitId": "wait-1",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        }
+      },
+      {
+        "waitId": "wait-2",
+        "place": 2,
+        "name": {
+          "text": "Write the user guide",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": false,
+        "startedBy": {
+          "kind": "computer"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        }
+      }
+    ]
+  }
+}

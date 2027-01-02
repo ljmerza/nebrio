@@ -1,0 +1,51 @@
+{
+  "type": "agent_changed",
+  "seq": 2088,
+  "agent": {
+    "agent": "codex",
+    "version": "0.144.0",
+    "readiness": {
+      "ready": false,
+      "why": "signed_out",
+      "says": "Nobody is signed in to Codex.",
+      "command": "codex login"
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "sign_in",
+        "why": "never"
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1"
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "nothing_yet"
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 0
+  }
+}

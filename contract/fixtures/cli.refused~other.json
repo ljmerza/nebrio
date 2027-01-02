@@ -1,0 +1,5 @@
+{
+  "cause": "other",
+  "says": "The server broke while doing this; see `nebrio logs`.",
+  "exitCode": 1
+}

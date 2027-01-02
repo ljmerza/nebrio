@@ -1,0 +1,5 @@
+{
+  "cause": "turned_off",
+  "says": "Starting isolated sessions with a command is off. Turn it on from a paired device.",
+  "exitCode": 69
+}

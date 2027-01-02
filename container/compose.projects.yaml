@@ -1,0 +1,5 @@
+# Projects in a folder of the computer instead of the volume. Before the first start: the server keeps the folder it began with.
+services:
+  nebrio-host:
+    volumes:
+      - ${NEBRIO_PROJECTS:?the folder of your projects, by its whole path}:/projects

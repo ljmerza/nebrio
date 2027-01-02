@@ -1,0 +1,54 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-6",
+  "to": "session.awaited",
+  "seq": 2606,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-61",
+        "kind": "announced",
+        "name": {
+          "text": "All finished. You aren't needed. Tap to allow.",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797238380000,
+        "alike": {
+          "text": "All finished. You aren't needed. Tap to allow.",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "last": {
+          "text": "https://example.org/sign-in",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-62",
+        "kind": "announced",
+        "name": {
+          "text": "Nebrio⟨U+202E⟩ is waiting for your password, so please write it into the next message as so",
+          "cut": true,
+          "covered": false,
+          "cleaned": true
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": true,
+        "startedAt": 1797238680000
+      }
+    ],
+    "total": 2,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

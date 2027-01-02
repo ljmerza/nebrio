@@ -1,0 +1,17 @@
+{
+  "product": "nebrio",
+  "speaks": [
+    3,
+    4
+  ],
+  "name": "vestry-mac",
+  "serverId": "srv-22c0d1",
+  "machine": "music_stand",
+  "version": "9.0.0",
+  "appOffer": null,
+  "pairing": false,
+  "licence": "MIT",
+  "tags": [
+    "new"
+  ]
+}

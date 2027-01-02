@@ -1,0 +1,913 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-7",
+  "to": "session.tool_calls",
+  "seq": 709,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "callId": "tc-m0",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238600000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m1",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238601000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m2",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238602000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m3",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238603000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m4",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238604000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m5",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238605000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m6",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238606000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m7",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238607000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m8",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238608000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m9",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238609000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m10",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238610000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m11",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238611000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m12",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238612000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m13",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238613000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m14",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238614000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m15",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238615000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m16",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238616000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m17",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238617000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m18",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238618000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m19",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238619000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m20",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238620000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m21",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238621000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m22",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238622000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m23",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238623000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m24",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238624000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m25",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238625000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m26",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238626000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m27",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238627000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m28",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238628000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m29",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238629000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m30",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238630000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m31",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238631000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m32",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238632000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m33",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238633000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m34",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238634000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m35",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238635000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m36",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238636000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m37",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238637000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m38",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238638000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m39",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238639000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m40",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238640000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m41",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238641000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m42",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238642000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m43",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238643000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m44",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238644000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m45",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238645000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m46",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238646000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m47",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238647000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m48",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238648000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-m49",
+        "server": {
+          "text": "browser",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "open_page",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238649000,
+        "where": "turn",
+        "canStop": false
+      }
+    ],
+    "total": 63,
+    "readAt": 1797238800000
+  }
+}

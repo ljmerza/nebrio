@@ -1,0 +1,16 @@
+{
+  "name": "Adobe DNG SDK in Skia",
+  "version": "1.4 (dbe0a676450d)",
+  "from": "https://android.googlesource.com/platform/external/dng_sdk",
+  "licence": "Adobe DNG SDK License Agreement",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; the number stands in its NOTICE. No sign of it was found in the library for Windows, though Skia's list of parts has it for all; so it is named there too.",
+  "texts": [
+    {
+      "file": "dng_sdk-NOTICE.txt"
+    }
+  ],
+  "copyright": [
+    "No copyright line: made by Adobe Systems Incorporated, with changes by Google Inc."
+  ],
+  "note": "This product includes DNG technology under license by Adobe Systems Incorporated."
+}

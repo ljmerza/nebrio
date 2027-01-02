@@ -1,0 +1,20 @@
+{
+  "type": "session.start",
+  "requestId": "r-c1-3",
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "less",
+    "readFolders": [
+      "/home/priya/code/shared-fonts"
+    ],
+    "less": {
+      "network": "maker_only",
+      "clean": "project_left_out_too"
+    }
+  },
+  "confirmed": [
+    "cf-less-3"
+  ]
+}

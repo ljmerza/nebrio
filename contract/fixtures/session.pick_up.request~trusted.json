@@ -1,0 +1,10 @@
+{
+  "type": "session.pick_up",
+  "requestId": "r-c4-44",
+  "sessionId": "ab12cd34",
+  "accountId": "ac-2",
+  "trust": {
+    "questionId": "tq-c4-1",
+    "digest": "9e7dcbe51760b3ebde8566521ce5c3683bd9b5bb2a66685daefc330593aa02a8"
+  }
+}

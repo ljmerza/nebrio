@@ -1,0 +1,16 @@
+{
+  "type": "session.start",
+  "requestId": "r-s9-7c1e",
+  "folder": "/home/priya/code/new-clone",
+  "agent": "claude_code",
+  "caution": "ask",
+  "firstMessage": {
+    "messageId": "msg-101",
+    "text": "Look around",
+    "attachments": []
+  },
+  "trust": {
+    "questionId": "tq-1",
+    "digest": "d7bcb7a1a7fc84cb1faab767ef57bfe19b4493f1881b57da60bdff0c30edd719"
+  }
+}

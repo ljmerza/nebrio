@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-sk-7c1e",
+  "to": "message.send",
+  "seq": 107,
+  "repeat": false,
+  "ok": {
+    "delivered": "copied",
+    "sessionId": "6b1f0e2a-choirbook",
+    "copy": "abab1212-copy",
+    "missing": []
+  }
+}

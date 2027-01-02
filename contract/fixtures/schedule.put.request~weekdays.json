@@ -1,0 +1,15 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1t8",
+  "scheduleId": "sch-weekdays",
+  "what": {
+    "kind": "message",
+    "sessionId": "6b1f0e2a-choirbook",
+    "text": "Count the voices that have said they come tonight, and say which part is too thin to sing.",
+    "attachments": []
+  },
+  "when": {
+    "kind": "weekdays",
+    "time": "08:20"
+  }
+}

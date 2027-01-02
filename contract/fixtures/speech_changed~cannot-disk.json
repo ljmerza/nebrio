@@ -1,0 +1,13 @@
+{
+  "type": "speech_changed",
+  "seq": 2525,
+  "speech": {
+    "state": {
+      "kind": "cannot",
+      "why": "too_little_disk",
+      "says": "2.6 GB are needed and 1.1 GB are free."
+    },
+    "languages": [],
+    "checkedAt": 1797238800000
+  }
+}

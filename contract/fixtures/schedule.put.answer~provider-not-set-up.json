@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-f5-3051",
+  "to": "schedule.put",
+  "seq": 3051,
+  "repeat": false,
+  "refused": {
+    "cause": "feature_off",
+    "says": "attic-box has no key for OpenRouter now. Add the provider again, or choose another for this.",
+    "retry": "no",
+    "field": "what.providerId"
+  }
+}

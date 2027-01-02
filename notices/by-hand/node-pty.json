@@ -1,0 +1,16 @@
+{
+  "for": "npm:node-pty@1.1.0",
+  "why": "Its compiled files say nothing of what is in them: node-pty's own src/unix, the headers of node-addon-api (named by the lockfile), and a piece of tmux (an entry of its own).",
+  "covers": [
+    {
+      "paths": [
+        "**/node_modules/node-pty/{build/Release,prebuilds/darwin-arm64,prebuilds/darwin-x64,prebuilds/linux-arm64,prebuilds/linux-x64}/{pty.node,spawn-helper}"
+      ]
+    },
+    {
+      "paths": [
+        "**/node_modules/node-pty/build/Release/{obj.target/pty.node,obj.target/pty/**/pty.o}"
+      ]
+    }
+  ]
+}

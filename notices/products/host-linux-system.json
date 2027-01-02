@@ -1,0 +1,28 @@
+{
+  "ids": [
+    "nebrio-host-linux-system"
+  ],
+  "title": "the server as a Debian package for a system that has its own Node",
+  "madeOf": [
+    {
+      "product": "host",
+      "at": "usr/lib/nebrio-host/program"
+    }
+  ],
+  "notices": "usr/lib/nebrio-host/program",
+  "own": [
+    {
+      "paths": [
+        "usr/share/doc/nebrio-host/README.Debian"
+      ],
+      "why": "Tells its user what to do first. Two more things are links: the commands in usr/bin, and `copyright` next to this file."
+    },
+    {
+      "paths": [
+        "usr/lib/nebrio-host/node/bin/node"
+      ],
+      "why": "Three lines that start the system's Node."
+    }
+  ],
+  "byHand": []
+}

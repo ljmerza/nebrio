@@ -1,0 +1,8 @@
+{
+  "type": "changes.follow",
+  "requestId": "r-cf-2",
+  "target": {
+    "kind": "folder",
+    "folder": "/home/priya/code/monorepo"
+  }
+}

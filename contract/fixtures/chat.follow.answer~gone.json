@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1rg",
+  "to": "chat.follow",
+  "seq": 2285,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "This conversation's file was deleted.",
+    "retry": "no"
+  }
+}

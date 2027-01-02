@@ -1,0 +1,33 @@
+{
+  "name": "Public Suffix List",
+  "version": {
+    "in": "**/{public_suffix_list.dat,server/box/src/door/endings.txt}",
+    "matches": "(?:^|\\n)// VERSION: (\\S+)"
+  },
+  "from": "https://publicsuffix.org/list/",
+  "licence": "MPL-2.0",
+  "why": "A file of data and no package. The contract asks for it whole and unchanged (LISTS 10), as it is on the day of a release, so its sum isn't noted here. The server reads it as endings.txt; the short list that lies there until then is written by hand and ours, and is told from this one by the line with the version.",
+  "covers": [
+    {
+      "paths": [
+        "**/public_suffix_list.dat"
+      ]
+    },
+    {
+      "paths": [
+        "**/server/box/src/door/endings.txt"
+      ],
+      "holds": "// VERSION: "
+    }
+  ],
+  "texts": [
+    {
+      "file": "MPL-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Made by Mozilla and those who add to the list (publicsuffix.org)"
+  ],
+  "note": "The list is shipped as it is published, so what is here is its source.",
+  "expected": "release"
+}

@@ -1,0 +1,89 @@
+{
+  "type": "session_changed",
+  "seq": 2006,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Fetch the score list",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "menu"
+    },
+    "asks": [],
+    "queue": [
+      {
+        "messageId": "m-sch-7",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": [],
+        "writtenAt": 1797237600000,
+        "where": "kept_by_server",
+        "heldBecause": "menu_open",
+        "changeable": true,
+        "scheduleId": "sch-backup-1"
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "menu": {
+      "kind": "allow_blocked",
+      "showingId": "show-90",
+      "what": "curl -sS https://scores.example.org/list.json",
+      "cleaned": false,
+      "blockedBy": "network_rule",
+      "choices": [
+        "once",
+        "this_session",
+        "always",
+        "leave"
+      ],
+      "digest": "e8146031d314ba1cd7816f1b8045859c94cd0dec51af39805d87cc7a0fcbf09b"
+    },
+    "repo": {
+      "branch": "cover-page",
+      "head": "4f1c9a7",
+      "isMain": false,
+      "worktree": false,
+      "upstream": {
+        "name": "origin/cover-page",
+        "ahead": 2,
+        "behind": 0
+      },
+      "uncommittedLines": {
+        "added": 41,
+        "removed": 7
+      }
+    }
+  }
+}

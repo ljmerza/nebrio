@@ -1,0 +1,19 @@
+{
+  "type": "server_update_changed",
+  "seq": 2454,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797237600000,
+    "failure": {
+      "release": "1.1.0",
+      "why": "no_room",
+      "says": "240 MB are needed and 90 MB are free.",
+      "at": 1797237600000,
+      "nextTryAt": 1797267600000
+    }
+  }
+}

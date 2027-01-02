@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1o7",
+  "to": "signin.code",
+  "seq": 2168,
+  "repeat": false,
+  "ok": {
+    "kind": "refused",
+    "says": "Login failed: invalid code"
+  }
+}

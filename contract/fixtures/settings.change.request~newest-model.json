@@ -1,0 +1,6 @@
+{
+  "type": "settings.change",
+  "requestId": "r-3-26",
+  "setting": "newest_model",
+  "on": true
+}

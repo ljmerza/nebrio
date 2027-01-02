@@ -1,0 +1,25 @@
+{
+  "name": "Part of tmux in node-pty",
+  "version": "as in node-pty 1.1.0",
+  "from": "https://github.com/tmux/tmux",
+  "licence": "ISC",
+  "why": "node-pty took the function that names a terminal's program from tmux; its licence stands only in a comment of that file, and node-pty's own text doesn't have it.",
+  "covers": [
+    {
+      "paths": [
+        "**/node_modules/node-pty/src/unix/pty.cc"
+      ],
+      "sha256": [
+        "5e1005d6bdcfbe97b486ee415419fe7adae99035047f07340fbad36419e0bae6"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "in": "**/node_modules/node-pty/src/unix/pty.cc",
+      "from": "// Copyright (c) 2009 Nicholas Marriott",
+      "to": "USE OR PERFORMANCE OF THIS SOFTWARE."
+    }
+  ],
+  "expected": true
+}

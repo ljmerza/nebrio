@@ -1,0 +1,23 @@
+{
+  "type": "answer",
+  "requestId": "r-ut-7c1e",
+  "to": "session.tool_servers",
+  "seq": 151,
+  "repeat": false,
+  "ok": {
+    "servers": [
+      {
+        "name": "github",
+        "state": "connected",
+        "tools": 31,
+        "from": "user"
+      },
+      {
+        "name": "db",
+        "state": "needs_sign_in",
+        "tools": 0,
+        "from": "project"
+      }
+    ]
+  }
+}

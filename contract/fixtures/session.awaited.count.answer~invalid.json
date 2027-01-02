@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-19",
+  "to": "session.awaited.count",
+  "seq": 2619,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "This can only be said for this one: nothing else could be told to be like it.",
+    "retry": "no",
+    "field": "alike"
+  }
+}

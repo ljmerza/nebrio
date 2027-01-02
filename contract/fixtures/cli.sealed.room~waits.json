@@ -1,0 +1,44 @@
+{
+  "internet": true,
+  "disk": {
+    "kind": "no_limit"
+  },
+  "memory": {
+    "kind": "up_to",
+    "gb": 2
+  },
+  "now": {
+    "readAt": 1797238800000,
+    "disk": {
+      "freeBytes": 227633266688,
+      "keptFreeBytes": 10737418240,
+      "takenBytes": 24696061952
+    },
+    "memory": {
+      "totalBytes": 17179869184,
+      "freeBytes": 2576980377,
+      "takenBytes": 644245094,
+      "ownMachine": false,
+      "sizes": [
+        {
+          "gb": 2,
+          "fits": 7
+        },
+        {
+          "gb": 4,
+          "fits": 3
+        },
+        {
+          "gb": 8,
+          "fits": 1
+        },
+        {
+          "gb": 16,
+          "fits": 0
+        }
+      ]
+    },
+    "roomForOne": false,
+    "says": "Too little memory is free for one more now: 2.4 GB. One that starts now waits for it."
+  }
+}

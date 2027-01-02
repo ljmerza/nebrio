@@ -1,0 +1,9 @@
+{
+  "for": "maven:com.squareup.okhttp3:*",
+  "why": "Its jar names nobody. The lines stood in the sources of 4.12.0, the last that were read; those of 5.5.1 weren't at hand: some files came from Android, and its table for HTTP/2 from Twitter, all under the same licence.",
+  "copyright": [
+    "Copyright (C) 2012-2020 Square, Inc.",
+    "Copyright (C) 2010-2012 The Android Open Source Project",
+    "Copyright 2013 Twitter, Inc."
+  ]
+}

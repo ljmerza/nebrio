@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-4",
+  "to": "session.start",
+  "seq": 500,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-places-5",
+      "kind": "sealed_places",
+      "says": "docs.python.org is on none of your lists. This session, and only this one, may reach it.",
+      "warning": "What the session can read it can send there. The server can't see what is sent.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

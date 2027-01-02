@@ -1,0 +1,75 @@
+{
+  "type": "session_changed",
+  "seq": 2015,
+  "session": {
+    "id": "5e02b7aa-loft",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Count the songbooks",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "5e02",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [
+      {
+        "messageId": "m-sch-7",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": [],
+        "writtenAt": 1797237600000,
+        "where": "kept_by_server",
+        "heldBecause": "words_in_terminal",
+        "changeable": true,
+        "scheduleId": "sch-backup-1"
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "startedBy": {
+      "kind": "computer"
+    },
+    "repo": {
+      "branch": "cover-page",
+      "head": "4f1c9a7",
+      "isMain": false,
+      "worktree": false,
+      "upstream": {
+        "name": "origin/cover-page",
+        "ahead": 2,
+        "behind": 0
+      },
+      "uncommittedLines": {
+        "added": 41,
+        "removed": 7
+      }
+    },
+    "startedAt": 1797228000000,
+    "agentSeconds": 1740
+  }
+}

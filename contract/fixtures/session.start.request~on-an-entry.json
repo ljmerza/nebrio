@@ -1,0 +1,8 @@
+{
+  "type": "session.start",
+  "requestId": "r-ro-30",
+  "folder": "/home/priya/code/orchard",
+  "agent": "claude_code",
+  "caution": "ask",
+  "runsOn": "pv-direct"
+}

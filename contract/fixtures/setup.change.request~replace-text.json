@@ -1,0 +1,11 @@
+{
+  "type": "setup.change",
+  "requestId": "r-y5-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "replace_text",
+    "text": "{\n  \"model\": \"sonnet\",\n  \"env\": { \"ANTHROPIC_AUTH_TOKEN\": \"⟦hidden:1⟧\" }\n}\n"
+  }
+}

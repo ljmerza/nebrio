@@ -1,0 +1,20 @@
+{
+  "type": "answer",
+  "requestId": "r-vy-7c1e",
+  "to": "folders.suggest",
+  "seq": 177,
+  "repeat": false,
+  "ok": {
+    "recent": [],
+    "projects": [],
+    "elsewhere": [
+      {
+        "path": "/Users/priya/Documents/notes",
+        "name": "notes",
+        "hidden": false,
+        "computerMayAsk": true
+      }
+    ],
+    "computerAsking": "/Users/priya/Documents"
+  }
+}

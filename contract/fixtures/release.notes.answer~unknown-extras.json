@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-rn-1",
+  "to": "release.notes",
+  "seq": 170,
+  "repeat": false,
+  "ok": {
+    "notes": [
+      {
+        "version": "9.0.0",
+        "markdown": "- Big",
+        "cut": false,
+        "channel": "beta"
+      }
+    ],
+    "readAt": 1797238800000
+  }
+}

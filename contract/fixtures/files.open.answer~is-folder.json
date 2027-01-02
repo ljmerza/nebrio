@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1sm",
+  "to": "files.open",
+  "seq": 2327,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "This is a folder now. Open it from the folder it lies in.",
+    "retry": "no",
+    "file": {
+      "why": "in_words"
+    }
+  }
+}

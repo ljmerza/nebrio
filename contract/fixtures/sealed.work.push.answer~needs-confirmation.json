@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-53",
+  "to": "sealed.work.push",
+  "seq": 551,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-push-1",
+      "kind": "push_work",
+      "says": "Push 3 files to github.com, priya/choirbook, as the new branch nebrio/Cut-the-rehearsal-recordings, and open a pull request into main. It goes out with your own sign-in and under your name.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

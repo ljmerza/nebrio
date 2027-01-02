@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-21",
+  "to": "session.start",
+  "seq": 3121,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This session won't ask before acting.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-less-21",
+      "kind": "sealed_start",
+      "says": "The session runs in a container on a copy of /home/priya/code/choirbook. It will not ask before acting. It has no internet: it reaches nothing but OpenAI.",
+      "warning": "Codex with a ChatGPT plan: Nebrio holds it to OpenAI's addresses, but can't read what it says there. Its own web search is off. What runs inside can use the isolated sessions' sign-in.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

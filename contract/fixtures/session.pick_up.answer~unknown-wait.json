@@ -1,0 +1,14 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-19",
+  "to": "session.pick_up",
+  "seq": 3119,
+  "repeat": false,
+  "ok": {
+    "sessionId": "d4e5f6a7-lists",
+    "waits": {
+      "waitId": "wait-14",
+      "for": "high_water"
+    }
+  }
+}

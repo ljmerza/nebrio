@@ -1,0 +1,6 @@
+{
+  "type": "settings.change",
+  "requestId": "r-sc-s1",
+  "setting": "sealed",
+  "on": true
+}

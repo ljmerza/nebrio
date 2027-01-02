@@ -1,0 +1,12 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xk-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "set_everyday",
+    "key": "default_model",
+    "value": "sonnet"
+  }
+}

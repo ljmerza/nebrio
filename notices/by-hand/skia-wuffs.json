@@ -1,0 +1,15 @@
+{
+  "name": "Wuffs in Skia",
+  "version": "0.3 (e3f919ccfe3e)",
+  "from": "https://github.com/google/wuffs",
+  "licence": "Apache-2.0",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; the number stands in third_party/wuffs/BUILD.gn. The holder is taken from its README, which has no copyright line.",
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "No copyright line: \"code that happens to be owned by Google\", says its README"
+  ]
+}

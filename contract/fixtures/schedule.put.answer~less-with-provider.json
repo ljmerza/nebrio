@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1tt",
+  "to": "schedule.put",
+  "seq": 2370,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "Without internet a session reaches only Claude Code's own maker, so it can't use Basalt relay.",
+    "retry": "no",
+    "field": "what.providerId"
+  }
+}

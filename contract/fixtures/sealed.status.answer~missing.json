@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-ss-1",
+  "to": "sealed.status",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "missing",
+      "says": "Docker isn't installed."
+    },
+    "signIn": {
+      "state": "expired",
+      "endsAt": 1797152400000
+    },
+    "canStart": false,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "missing",
+        "says": "Not made yet."
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The build to try stands beside the app in use: its own name under its icon and in Android's settings. -->
+<resources>
+    <string name="app_name" translatable="false">Nebrio trial</string>
+    <string name="widget_name" translatable="false">Nebrio trial</string>
+</resources>

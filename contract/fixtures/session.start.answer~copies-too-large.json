@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-1x0",
+  "to": "session.start",
+  "seq": 2485,
+  "repeat": false,
+  "refused": {
+    "cause": "too_large",
+    "says": "The repository takes 14.2 GB, and a copy holds at most 10 GB.",
+    "retry": "no",
+    "field": "sealed.onCopy",
+    "limit": 10737418240,
+    "limitUnit": "bytes",
+    "size": 15247133901
+  }
+}

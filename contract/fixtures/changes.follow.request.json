@@ -1,0 +1,8 @@
+{
+  "type": "changes.follow",
+  "requestId": "r-cf-1",
+  "target": {
+    "kind": "session",
+    "sessionId": "6b1f0e2a-choirbook"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "at": 1797238800000,
+  "system": "linux",
+  "processor": "x86_64",
+  "version": "1.0.0",
+  "would": "install",
+  "says": "Nebrio 1.0.0 will be installed for your user.",
+  "older": false,
+  "missing": [
+    {
+      "what": "node",
+      "comes": "with_nebrio"
+    },
+    {
+      "what": "compiler",
+      "comes": "by_command",
+      "command": "sudo apt-get update && sudo apt-get install -y build-essential python3"
+    }
+  ],
+  "needsAdmin": [
+    {
+      "command": "sudo apt-get update && sudo apt-get install -y build-essential python3",
+      "why": "So that the part that runs terminals can be built here."
+    },
+    {
+      "command": "sudo loginctl enable-linger priya",
+      "why": "So that Nebrio goes on when you sign out."
+    }
+  ],
+  "puts": [
+    {
+      "path": "/home/priya/.local/lib/nebrio-host/1.0.0",
+      "what": "the program"
+    },
+    {
+      "path": "/home/priya/.local/bin/nebrio",
+      "what": "the command"
+    },
+    {
+      "path": "/home/priya/.config/systemd/user/nebrio-host.service",
+      "what": "the service"
+    }
+  ]
+}

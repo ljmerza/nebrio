@@ -1,0 +1,13 @@
+{
+  "type": "speech_changed",
+  "seq": 2526,
+  "speech": {
+    "state": {
+      "kind": "cannot",
+      "why": "too_little_memory",
+      "says": "It needs 4 GB of memory; attic-box has 2 GB."
+    },
+    "languages": [],
+    "checkedAt": 1797238800000
+  }
+}

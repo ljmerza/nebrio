@@ -1,0 +1,41 @@
+{
+  "type": "changes_changed",
+  "seq": 122,
+  "target": {
+    "kind": "session",
+    "sessionId": "77aa01c4-spokes"
+  },
+  "view": {
+    "target": {
+      "kind": "session",
+      "sessionId": "77aa01c4-spokes"
+    },
+    "readAt": 1797238800000,
+    "places": [
+      {
+        "folder": "/home/priya/notes",
+        "access": "open",
+        "repo": null,
+        "whoChanged": [
+          {
+            "path": "todo.md",
+            "how": "changed",
+            "added": 2,
+            "removed": 1,
+            "closed": false,
+            "certain": true
+          }
+        ],
+        "bySessionTotal": 1
+      },
+      {
+        "folder": "/home/priya/code/gone-project",
+        "access": "gone"
+      },
+      {
+        "folder": "/home/priya/.ssh",
+        "access": "closed"
+      }
+    ]
+  }
+}

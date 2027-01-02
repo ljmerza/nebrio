@@ -1,0 +1,9 @@
+{
+  "for": "npm:@xterm/addon-serialize@0.14.0",
+  "why": "The package names the MIT licence and doesn't bring its text. This is the file LICENSE of github.com/xtermjs/xterm.js at the commit its package.json names, f447274f430fd22513f6adbf9862d19524471c04.",
+  "texts": [
+    {
+      "file": "xterm.js-LICENSE.txt"
+    }
+  ]
+}

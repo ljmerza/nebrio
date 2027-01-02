@@ -1,0 +1,16 @@
+{
+  "type": "toolserver_signin_changed",
+  "seq": 2517,
+  "signIn": {
+    "attemptId": "ts-4",
+    "agent": "claude_code",
+    "name": "village-calendar",
+    "startedAt": 1797238740000,
+    "endsAt": 1797239640000,
+    "step": {
+      "kind": "open_page",
+      "url": "https://calendar.example/authorize?client_id=made-up&redirect_uri=http%3A%2F%2F127.0.0.1%3A53771%2Fcallback&state=zz81",
+      "catchPrefix": "http://127.0.0.1:53771/callback"
+    }
+  }
+}

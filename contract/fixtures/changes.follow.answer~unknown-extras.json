@@ -1,0 +1,44 @@
+{
+  "type": "answer",
+  "requestId": "r-1xc",
+  "to": "changes.follow",
+  "seq": 2497,
+  "repeat": false,
+  "ok": {
+    "target": {
+      "kind": "folder",
+      "folder": "/home/priya/code/choirbook"
+    },
+    "readAt": 1797238800000,
+    "places": [
+      {
+        "folder": "/home/priya/code/choirbook",
+        "access": "open",
+        "repo": {
+          "branch": "cover-page",
+          "head": "4f1c9a7",
+          "isMain": false,
+          "worktree": false,
+          "upstream": {
+            "name": "origin/cover-page",
+            "ahead": 2,
+            "behind": 0
+          },
+          "uncommittedLines": {
+            "added": 41,
+            "removed": 7
+          }
+        },
+        "uncommitted": [],
+        "uncommittedTotal": 0,
+        "incomplete": {
+          "why": "time",
+          "says": "Stopped after 2 seconds; 12,406 files not compared.",
+          "leftOut": 12406
+        },
+        "shade": "half"
+      }
+    ],
+    "season": "winter"
+  }
+}

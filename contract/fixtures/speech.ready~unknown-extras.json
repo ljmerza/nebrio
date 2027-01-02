@@ -1,0 +1,5 @@
+{
+  "type": "speech.ready",
+  "takeId": "take-1",
+  "ears": 2
+}

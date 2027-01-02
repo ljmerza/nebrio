@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-1s6",
+  "to": "files.open",
+  "seq": 2311,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "At the Mac, switch Nebrio on under System Settings › Privacy & Security › Files and Folders › nebrio-host › Documents Folder. Until somebody does, macOS keeps the Documents folder shut to it, and this file with it.",
+    "retry": "no",
+    "file": {
+      "why": "in_words",
+      "allowIn": "files_and_folders"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "setup.change",
+  "requestId": "r-su-t1",
+  "agent": "claude_code",
+  "level": "project",
+  "basedOn": "rev-p-3",
+  "folder": "/home/priya/code/choirbook",
+  "change": {
+    "kind": "tool_server_add",
+    "name": "linear",
+    "scope": "project",
+    "form": {
+      "kind": "address",
+      "url": "https://mcp.linear.app/sse",
+      "transport": "sse",
+      "headers": [
+        {
+          "name": "X-Team",
+          "value": "CHO"
+        }
+      ]
+    }
+  }
+}

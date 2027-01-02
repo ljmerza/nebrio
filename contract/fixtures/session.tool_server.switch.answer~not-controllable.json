@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-sts-1",
+  "to": "session.tool_server.switch",
+  "seq": 165,
+  "repeat": false,
+  "refused": {
+    "cause": "not_controllable",
+    "retry": "no",
+    "says": "This session is only watched.",
+    "howAtTerminal": "Type /mcp disable linear in its terminal."
+  }
+}

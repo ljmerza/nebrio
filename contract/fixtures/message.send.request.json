@@ -1,0 +1,21 @@
+{
+  "type": "message.send",
+  "requestId": "r-sf-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b7",
+  "text": "use the large-print layout instead",
+  "attachments": [
+    {
+      "kind": "upload",
+      "uploadId": "up-0c4f8e",
+      "name": "IMG_2041.jpg",
+      "size": 812044,
+      "picture": true
+    },
+    {
+      "kind": "server_file",
+      "path": "/home/priya/code/choirbook/NOTES.md",
+      "name": "NOTES.md"
+    }
+  ]
+}

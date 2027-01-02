@@ -1,0 +1,82 @@
+{
+  "type": "session_changed",
+  "seq": 2051,
+  "session": {
+    "id": "b2c3d4e5-quiet",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Check the transposition",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "b2c3",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "main"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "less",
+      "setAside": [],
+      "less": {
+        "network": "only_on_sundays",
+        "clean": "no",
+        "quieter": true
+      },
+      "tried": {
+        "times": 1,
+        "places": [
+          {
+            "kind": "pigeon",
+            "name": {
+              "text": "coop 4",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 1
+          }
+        ]
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    },
+    "turn": {
+      "startedAt": 1797238440000,
+      "waitedSeconds": 0
+    },
+    "workingWord": "Humming"
+  }
+}

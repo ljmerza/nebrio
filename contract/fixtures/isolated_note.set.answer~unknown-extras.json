@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-67",
+  "to": "isolated_note.set",
+  "seq": 468,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "tookMs": 4
+  }
+}

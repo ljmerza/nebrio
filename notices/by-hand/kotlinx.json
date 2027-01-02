@@ -1,0 +1,7 @@
+{
+  "for": "maven:org.jetbrains.kotlinx:{atomicfu,kotlinx-serialization}*",
+  "why": "Its jar names nobody. The line stands in the sources of atomicfu-jvm 0.28.0 and kotlinx-serialization-core-jvm 1.7.3.",
+  "copyright": [
+    "Copyright 2016-2024 JetBrains s.r.o."
+  ]
+}

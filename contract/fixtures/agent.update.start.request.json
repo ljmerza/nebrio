@@ -1,0 +1,8 @@
+{
+  "type": "agent.update.start",
+  "requestId": "r-yh-7c1e",
+  "confirmed": [
+    "cf-au-1"
+  ],
+  "agent": "claude_code"
+}

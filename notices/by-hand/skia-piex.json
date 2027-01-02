@@ -1,0 +1,15 @@
+{
+  "name": "piex in Skia",
+  "version": "bb217acdca1c",
+  "from": "https://android.googlesource.com/platform/external/piex",
+  "licence": "Apache-2.0",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; the holder is named in src/piex.h. For Windows it is as with the DNG SDK.",
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright 2015 Google Inc."
+  ]
+}

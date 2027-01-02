@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-3-12",
+  "to": "sealed.line.remove",
+  "seq": 415,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "It is being started at this moment.",
+    "retry": "now",
+    "retryAfterSeconds": 5
+  }
+}

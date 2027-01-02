@@ -1,0 +1,22 @@
+{
+  "name": "Java Concurrency in Practice, annotations in jsr305",
+  "version": "as in jsr305 3.0.2",
+  "from": "http://www.jcip.net",
+  "licence": "CC-BY-2.5",
+  "why": "Four files of jsr305 are Brian Goetz's under a licence of their own, as their sources say.",
+  "covers": [
+    {
+      "paths": [
+        "**/javax/annotation/concurrent/*.class"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "CC-BY-2.5.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright (c) 2005 Brian Goetz"
+  ]
+}

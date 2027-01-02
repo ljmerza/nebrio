@@ -1,0 +1,50 @@
+{
+  "type": "answer",
+  "requestId": "r-v0-7c1e",
+  "to": "session.background_commands",
+  "seq": 155,
+  "repeat": false,
+  "ok": {
+    "commands": [
+      {
+        "id": "bg-1",
+        "command": {
+          "text": "make listen-again",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797231600000,
+        "state": {
+          "kind": "running"
+        }
+      },
+      {
+        "id": "bg-2",
+        "command": {
+          "text": "pytest -x",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797228000000,
+        "state": {
+          "kind": "ended",
+          "exitCode": 0
+        }
+      },
+      {
+        "id": "bg-3",
+        "command": {
+          "text": "tail -f build.log",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": {
+          "kind": "cant_tell"
+        }
+      }
+    ]
+  }
+}

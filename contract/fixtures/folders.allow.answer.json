@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1zm",
+  "to": "folders.allow",
+  "seq": 2511,
+  "repeat": false,
+  "ok": {
+    "folder": "/home/priya/songs",
+    "already": false
+  }
+}

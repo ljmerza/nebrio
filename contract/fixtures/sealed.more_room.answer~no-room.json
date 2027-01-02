@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-11",
+  "to": "sealed.more_room",
+  "seq": 3111,
+  "repeat": false,
+  "refused": {
+    "cause": "no_room",
+    "says": "The disk has 8.4 GB free, and 10 GB are kept free for the computer. Remove copies whose work is in your folders first: 31 GB.",
+    "retry": "later"
+  }
+}

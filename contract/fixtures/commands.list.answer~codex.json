@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-v8-7c1e",
+  "to": "commands.list",
+  "seq": 160,
+  "repeat": false,
+  "ok": {
+    "supported": false,
+    "commands": []
+  }
+}

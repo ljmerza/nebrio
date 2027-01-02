@@ -1,0 +1,19 @@
+{
+  "type": "session.start",
+  "requestId": "r-sa-w1",
+  "confirmed": [
+    "cf-sealed-2",
+    "cf-write-a"
+  ],
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "internet_only",
+    "readFolders": [],
+    "writeFolders": [
+      "/home/priya/code/choirbook-cache",
+      "/home/priya/code/choirbook-docs"
+    ]
+  }
+}

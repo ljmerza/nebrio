@@ -1,0 +1,5 @@
+{
+  "cause": "ticket_lapsed",
+  "says": "This ticket is no longer good: it wasn't used within 15 minutes. Nothing was started. Ask for the sub-agent again.",
+  "exitCode": 75
+}

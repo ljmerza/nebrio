@@ -1,0 +1,41 @@
+{
+  "type": "answer",
+  "requestId": "r-1r8",
+  "to": "activity.report",
+  "seq": 2277,
+  "repeat": false,
+  "ok": {
+    "period": "year",
+    "readAt": 1797238800000,
+    "timeZone": "Europe/London",
+    "from": "2025-12-16",
+    "to": "2026-12-14",
+    "countedFrom": "2026-12-14",
+    "worked": {
+      "sessions": 0,
+      "seconds": 0
+    },
+    "when": [
+      {
+        "from": "2026-12-14",
+        "seconds": 0
+      }
+    ],
+    "weeksBefore": [],
+    "where": {
+      "projects": [],
+      "kinds": [],
+      "helperSteps": 0
+    },
+    "agents": [],
+    "tokens": {
+      "read": 0,
+      "written": 0
+    },
+    "you": {
+      "messages": 0,
+      "waits": 0,
+      "waitedSeconds": 0
+    }
+  }
+}

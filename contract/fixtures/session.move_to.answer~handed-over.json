@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-20",
+  "to": "session.move_to",
+  "seq": 2319,
+  "repeat": false,
+  "ok": {
+    "sessionId": "8b8b8b8b-key",
+    "handedOver": true
+  }
+}

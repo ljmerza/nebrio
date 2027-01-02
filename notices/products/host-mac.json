@@ -1,0 +1,43 @@
+{
+  "ids": [
+    "nebrio-host-mac"
+  ],
+  "title": "the server as a Mac package",
+  "madeOf": [
+    {
+      "product": "host",
+      "at": "nebrio-host.pkg/Payload/nebrio-host/program"
+    }
+  ],
+  "notices": "nebrio-host.pkg/Payload/nebrio-host/program",
+  "own": [
+    {
+      "paths": [
+        "nebrio-host.pkg/Payload/nebrio-host/{finish.mts,setup.command}"
+      ],
+      "why": "Puts the program in its place and sets it up."
+    },
+    {
+      "paths": [
+        "Distribution",
+        "Resources/**/*.{html,txt}",
+        "nebrio-host.pkg/PackageInfo",
+        "nebrio-host.pkg/Scripts/{postinstall,preinstall}"
+      ],
+      "why": "What Apple's installer is told, and what it shows."
+    },
+    {
+      "paths": [
+        "nebrio-host.pkg/Bom"
+      ],
+      "kinds": [
+        "data"
+      ],
+      "made": true,
+      "why": "The list of files that pkgbuild makes."
+    }
+  ],
+  "byHand": [
+    "nodejs"
+  ]
+}

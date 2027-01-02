@@ -1,0 +1,7 @@
+{
+  "for": "maven:com.google.dagger:dagger@*",
+  "why": "Its jar names nobody. The line stands in its sources (2.59).",
+  "copyright": [
+    "Copyright (C) 2007-2025 The Dagger Authors."
+  ]
+}

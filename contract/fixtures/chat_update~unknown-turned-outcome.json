@@ -1,0 +1,33 @@
+{
+  "type": "chat_update",
+  "seq": 2303,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 21,
+  "removed": [],
+  "appends": [],
+  "upserts": [
+    {
+      "id": "t5",
+      "order": 17001,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t5",
+      "purpose": {
+        "text": "Repair the tuner",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "ended_unknown",
+      "startedAt": 1797235620000,
+      "endedAt": 1797235990000,
+      "turnedInto": {
+        "sessionId": "c41e77a0-turned",
+        "outcome": "half_done"
+      }
+    }
+  ]
+}

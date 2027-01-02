@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1ry",
+  "to": "files.open",
+  "seq": 2303,
+  "repeat": false,
+  "ok": {
+    "kind": "cant_show",
+    "size": 64424509440,
+    "mime": "application/x-raw-disk-image",
+    "downloadable": false,
+    "downloadLimit": 2147483648,
+    "etag": "\"b7c1-9f3e\""
+  }
+}

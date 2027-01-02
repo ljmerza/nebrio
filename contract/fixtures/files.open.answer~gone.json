@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1si",
+  "to": "files.open",
+  "seq": 2323,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "This file isn't there any more.",
+    "retry": "no",
+    "file": {
+      "why": "in_words"
+    }
+  }
+}

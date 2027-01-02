@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-20",
+  "to": "session.tool_call.stop",
+  "seq": 721,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "Answer what this session asks: until then nothing is typed into its terminal.",
+    "retry": "later"
+  }
+}

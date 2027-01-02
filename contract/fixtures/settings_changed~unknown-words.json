@@ -1,0 +1,13 @@
+{
+  "type": "settings_changed",
+  "seq": 2462,
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealedLimit": {
+      "kind": "until_dusk"
+    },
+    "isolatedNote": "whispered"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "at": 1797238800000,
+  "system": "linux",
+  "processor": "x86_64",
+  "version": "1.0.0",
+  "would": "nothing",
+  "says": "Nebrio 1.0.0 is installed already.",
+  "older": false,
+  "missing": [],
+  "needsAdmin": [],
+  "puts": [],
+  "installed": {
+    "version": "1.0.0",
+    "running": true
+  }
+}

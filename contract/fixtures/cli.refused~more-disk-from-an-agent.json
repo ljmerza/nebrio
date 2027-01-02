@@ -1,0 +1,5 @@
+{
+  "cause": "not_yours_to_choose",
+  "says": "An agent may ask for less disk than 10 GB, not for more. Nothing was started.",
+  "exitCode": 69
+}

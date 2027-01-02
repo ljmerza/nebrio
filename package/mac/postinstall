@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run by Apple's installer once the files are laid down, as the person whose folder they are in. Setup shows a code and may have to ask, so it goes on in
+# a Terminal window. Installed by command, or where no window opens, it goes on right here and takes what holds without a question.
+set -u
+stop() { printf 'Nebrio: %s\n' "$1" >&2; exit 1; }
+
+[ "$(id -u)" != 0 ] || stop "Install this from your own account: root would get a server of its own, with rights over the whole computer."
+goes_on="$HOME/Library/Application Support/nebrio-host/.package/nebrio-host/setup.command"
+[ -x "$goes_on" ] || stop "The files aren't where they should be: $goes_on"
+
+# Apple's `installer` sets this one.
+if [ -z "${COMMAND_LINE_INSTALL:-}" ] && /usr/bin/open -a Terminal "$goes_on"; then exit 0; fi
+exec "$goes_on" --yes

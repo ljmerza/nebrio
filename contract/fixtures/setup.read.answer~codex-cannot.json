@@ -1,0 +1,85 @@
+{
+  "type": "answer",
+  "requestId": "r-sr-c",
+  "to": "setup.read",
+  "seq": 183,
+  "repeat": false,
+  "ok": {
+    "agent": "codex",
+    "version": "0.171.2",
+    "account": "ChatGPT plan",
+    "files": [
+      {
+        "level": "codex_config",
+        "path": "/home/priya/.codex/config.toml",
+        "revision": "rev-c-1",
+        "state": "ok"
+      }
+    ],
+    "everyday": [
+      {
+        "key": "web_search",
+        "value": "cached",
+        "choices": [
+          "cached",
+          "disabled",
+          "indexed",
+          "live"
+        ],
+        "off": "disabled",
+        "level": "codex_config",
+        "counts": "new_sessions"
+      }
+    ],
+    "settings": [],
+    "rules": [],
+    "env": [],
+    "toolServers": [
+      {
+        "name": "linear",
+        "definedAt": "/home/priya/.codex/config.toml",
+        "state": "needs_sign_in",
+        "tools": [],
+        "definition": {
+          "url": "https://mcp.linear.app/sse"
+        },
+        "canUndo": false,
+        "signedIn": false
+      }
+    ],
+    "plugins": [],
+    "skills": [
+      {
+        "name": "tune-check",
+        "state": "on",
+        "contextTokens": 310
+      }
+    ],
+    "leftOut": 0,
+    "undo": {
+      "possible": false
+    },
+    "cannot": [
+      {
+        "change": "tool_server_approve",
+        "says": "Codex doesn't ask to approve a project's MCP servers."
+      },
+      {
+        "change": "approvals_forget",
+        "says": "Codex keeps no approvals to forget."
+      },
+      {
+        "change": "plugin_update",
+        "says": "A plugin of Codex's can't be updated from here; remove it and put it in again."
+      },
+      {
+        "change": "plugin_switch",
+        "says": "A plugin of Codex's can't be switched off from here; remove it instead."
+      },
+      {
+        "change": "plugin_option",
+        "says": "The options of Codex's plugins can't be changed from here."
+      }
+    ]
+  }
+}

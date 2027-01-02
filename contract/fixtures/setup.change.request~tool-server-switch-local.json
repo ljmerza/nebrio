@@ -1,0 +1,14 @@
+{
+  "type": "setup.change",
+  "requestId": "r-su-ts",
+  "agent": "claude_code",
+  "level": "local",
+  "basedOn": "rev-l-2",
+  "folder": "/home/priya/code/choirbook",
+  "change": {
+    "kind": "tool_server_switch",
+    "name": "linear",
+    "on": false,
+    "scope": "local"
+  }
+}

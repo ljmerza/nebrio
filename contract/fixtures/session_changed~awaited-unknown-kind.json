@@ -1,0 +1,67 @@
+{
+  "type": "session_changed",
+  "seq": 2607,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "The summer book",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "tuning_up"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "callsOut": {
+      "running": 0,
+      "background": 0
+    },
+    "awaited": {
+      "counted": [
+        {
+          "kind": "agent_program",
+          "count": 1
+        },
+        {
+          "kind": "descant",
+          "count": 2
+        }
+      ],
+      "alsoRuns": [],
+      "ended": 0,
+      "endedBadly": 0
+    }
+  }
+}

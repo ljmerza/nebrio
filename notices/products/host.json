@@ -1,0 +1,53 @@
+{
+  "ids": [
+    "nebrio-host"
+  ],
+  "title": "the server",
+  "lists": [
+    "npm"
+  ],
+  "own": [
+    {
+      "paths": [
+        "package.json",
+        "package-lock.json",
+        "version.json",
+        "server/upkeep/releases.json"
+      ],
+      "why": "The program's own books."
+    },
+    {
+      "paths": [
+        "nb",
+        "nebrio",
+        "server/*/src/**/*.{css,html,json,py,sh,ts}",
+        "server/box/src/image/Dockerfile*",
+        "contract/package.json",
+        "contract/ts/*.ts"
+      ],
+      "why": "What we wrote; it is shipped as it is, since nothing is built."
+    },
+    {
+      "paths": [
+        "server/box/src/door/endings.txt"
+      ],
+      "why": "Written by hand. It makes room for the whole Public Suffix List before a release (LISTS 10), and then its entry in by-hand/ has to name this place."
+    }
+  ],
+  "leaveOut": [
+    {
+      "paths": [
+        "node_modules/node-pty/{deps,prebuilds/win32-*,third_party}/**"
+      ],
+      "why": "These parts of node-pty are only for Windows, where the server runs inside WSL, as on Linux (DESIGN §11.1); they are megabytes of others' programs that nobody would use."
+    }
+  ],
+  "byHand": [
+    "gitleaks",
+    "node-pty",
+    "node-pty-tmux",
+    "public-suffix-list",
+    "xterm-addon-serialize",
+    "xterm-headless"
+  ]
+}

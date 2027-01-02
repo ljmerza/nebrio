@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1q3",
+  "to": "provider.check",
+  "seq": 2236,
+  "repeat": false,
+  "ok": {
+    "result": "key_refused",
+    "says": "No such key."
+  }
+}

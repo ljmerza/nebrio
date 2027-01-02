@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-51",
+  "to": "accounts.remove",
+  "seq": 658,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "This is the folder Claude Code uses by itself. Sign out of it instead.",
+    "retry": "no"
+  }
+}

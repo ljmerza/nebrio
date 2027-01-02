@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1u3",
+  "to": "schedule.put",
+  "seq": 2380,
+  "repeat": false,
+  "refused": {
+    "cause": "would_ask",
+    "says": "Claude Code would ask whether to trust this folder. Start a session there once from the app, then set the schedule.",
+    "retry": "no",
+    "wouldAsk": "trust"
+  }
+}

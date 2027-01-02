@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "at": 1797238800000,
+  "serverRunning": true,
+  "exitCode": 2,
+  "checks": [
+    {
+      "id": "service",
+      "state": "fine",
+      "says": "nebrio-host is running, since 11 December."
+    },
+    {
+      "id": "ports",
+      "state": "fine",
+      "says": "6327, 6328 and 6329 are open."
+    },
+    {
+      "id": "clock",
+      "state": "warning",
+      "says": "The clock is 41 seconds ahead.",
+      "why": "Certificates may look not yet valid.",
+      "fix": "timedatectl set-ntp true"
+    },
+    {
+      "id": "key_permissions",
+      "state": "wrong",
+      "says": "identity/server.key can be read by others.",
+      "why": "Whoever reads it can pass for attic-box.",
+      "fix": "chmod 600 ~/.local/state/nebrio-host/identity/server.key"
+    },
+    {
+      "id": "docker",
+      "state": "not_checked",
+      "says": "Docker didn't answer within 5 seconds."
+    }
+  ]
+}

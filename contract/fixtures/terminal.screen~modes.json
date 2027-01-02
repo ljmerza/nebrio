@@ -1,0 +1,24 @@
+{
+  "type": "terminal.screen",
+  "cols": 120,
+  "rows": 40,
+  "lines": [
+    "$ npm test",
+    "",
+    "34 passed, 2 failed"
+  ],
+  "cursor": {
+    "row": 3,
+    "col": 0
+  },
+  "sizeFrom": "this_device",
+  "modes": {
+    "bracketedPaste": true,
+    "mouse": "press",
+    "mouseSgr": true,
+    "cursorKeysApp": false,
+    "otherScreen": true,
+    "cursorShown": true
+  },
+  "before": []
+}

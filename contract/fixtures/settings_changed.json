@@ -1,0 +1,16 @@
+{
+  "type": "settings_changed",
+  "seq": 2457,
+  "settings": {
+    "allowedFolders": [
+      {
+        "folder": "/home/priya/songs",
+        "since": 1797238500000,
+        "deviceName": "Priya's phone"
+      }
+    ],
+    "continueAfterSignIn": true,
+    "withCodex": true
+  },
+  "changedBy": "Priya's phone"
+}

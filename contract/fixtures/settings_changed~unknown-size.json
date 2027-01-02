@@ -1,0 +1,30 @@
+{
+  "type": "settings_changed",
+  "seq": 3133,
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "sealedHomeNetwork": false,
+    "sealedCommand": true,
+    "sealedLimit": {
+      "kind": "up_to",
+      "count": 3
+    },
+    "isolatedNote": "may_offer",
+    "newestModel": true,
+    "agentsNoInternet": false,
+    "isolatedInternet": true,
+    "isolatedRoom": {
+      "disk": {
+        "kind": "by_the_bushel"
+      },
+      "memory": {
+        "kind": "up_to",
+        "gb": 2
+      }
+    }
+  },
+  "changedBy": "the computer"
+}

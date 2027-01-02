@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-tss-1",
+  "to": "toolserver.signin.start",
+  "seq": 161,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "retry": "no",
+    "says": "There's no MCP server called linear here any more."
+  }
+}

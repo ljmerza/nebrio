@@ -1,0 +1,6 @@
+{
+  "cause": "too_many_codes",
+  "says": "That was a wrong code too many. Have the computer show a new code, then scan that.",
+  "retry": "later",
+  "retryAfterSeconds": 401
+}

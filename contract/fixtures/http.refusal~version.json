@@ -1,0 +1,6 @@
+{
+  "cause": "version_mismatch",
+  "says": "This app is newer than attic-box can talk to. Update the server.",
+  "retry": "no",
+  "update": "server"
+}

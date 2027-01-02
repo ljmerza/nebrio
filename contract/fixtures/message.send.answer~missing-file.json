@@ -1,0 +1,14 @@
+{
+  "type": "answer",
+  "requestId": "r-sj-7c1e",
+  "to": "message.send",
+  "seq": 106,
+  "repeat": false,
+  "ok": {
+    "delivered": "typed",
+    "sessionId": "f00dfeed-cleared",
+    "missing": [
+      "IMG_2041.jpg"
+    ]
+  }
+}

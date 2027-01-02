@@ -1,0 +1,6 @@
+{
+  "outcome": "nobody_waited",
+  "over": true,
+  "says": "NEBRIO ISOLATED SESSION c41e: ENDED after 9 minutes, because nothing waited for it any more. The work isn't done.\nIts changes are on a copy: 3 files. They aren't in this folder until the person brings them back in Nebrio.",
+  "sessionId": "c41e77a0-turned"
+}

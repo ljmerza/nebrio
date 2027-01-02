@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1ny",
+  "to": "signin.start",
+  "seq": 2159,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "The computer's keychain is locked, so Claude Code can't keep a sign-in. Unlock it at the computer first.",
+    "retry": "no"
+  }
+}

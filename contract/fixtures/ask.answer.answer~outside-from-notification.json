@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-out-2",
+  "to": "ask.answer",
+  "seq": 182,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "retry": "no",
+    "says": "Letting a sub-agent run on your computer takes the opened app: read there what it would do."
+  }
+}

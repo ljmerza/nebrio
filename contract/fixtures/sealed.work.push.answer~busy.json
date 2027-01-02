@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-56",
+  "to": "sealed.work.push",
+  "seq": 554,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "It is being pushed at this moment.",
+    "retry": "no"
+  }
+}

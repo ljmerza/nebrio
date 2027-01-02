@@ -1,0 +1,72 @@
+{
+  "type": "answer",
+  "requestId": "r-s5-7c1e",
+  "to": "history.page",
+  "seq": 99,
+  "repeat": false,
+  "ok": {
+    "days": [
+      {
+        "day": "2026-12-13",
+        "items": [
+          {
+            "sessionId": "ab12cd35",
+            "agent": "codex",
+            "name": {
+              "text": "Scanner service",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "project": {
+              "folder": "/home/priya/code/bookbus",
+              "name": "bookbus"
+            },
+            "endedAt": 1797166800000,
+            "lastWords": {
+              "text": "Done; token was ⟦hidden⟧",
+              "cut": false,
+              "covered": true,
+              "cleaned": false
+            },
+            "outcome": "taken_off",
+            "folderAway": true
+          },
+          {
+            "sessionId": "c0a81e55",
+            "agent": "claude_code",
+            "name": {
+              "text": "Sort the scans by shelf",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "project": {
+              "folder": "/home/priya/code/bookbus",
+              "name": "bookbus"
+            },
+            "endedAt": 1797163200000,
+            "lastWords": {
+              "text": "All 214 scans lie in the folder of their shelf.",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "outcome": "done",
+            "folderAway": false,
+            "starter": {
+              "sessionId": "ab12cd35",
+              "name": {
+                "text": "Scanner service",
+                "cut": false,
+                "covered": false,
+                "cleaned": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "reachedStart": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1qb",
+  "to": "provider.check",
+  "seq": 2244,
+  "repeat": false,
+  "ok": {
+    "result": "not_tried",
+    "why": "no_answer"
+  }
+}

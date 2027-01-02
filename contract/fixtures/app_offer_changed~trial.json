@@ -1,0 +1,11 @@
+{
+  "type": "app_offer_changed",
+  "seq": 47,
+  "appOffer": {
+    "version": "1.1.0",
+    "versionCode": 1001000,
+    "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "source": "placed_by_owner",
+    "trial": true
+  }
+}

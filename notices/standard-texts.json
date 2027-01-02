@@ -1,0 +1,14 @@
+{
+  "texts": [
+    {
+      "name": "Apache-2.0",
+      "file": "Apache-2.0.txt",
+      "means": [
+        "Apache-2.0",
+        "apache.org/licenses/LICENSE-2.0",
+        "Apache License, Version 2.0",
+        "Apache Software License, Version 2.0"
+      ]
+    }
+  ]
+}

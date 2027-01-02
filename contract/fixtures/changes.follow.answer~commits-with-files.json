@@ -1,0 +1,163 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-50",
+  "to": "changes.follow",
+  "seq": 762,
+  "repeat": false,
+  "ok": {
+    "target": {
+      "kind": "session",
+      "sessionId": "6b1f0e2a-choirbook"
+    },
+    "readAt": 1797238800000,
+    "places": [
+      {
+        "folder": "/home/priya/code/choirbook-wt-page-breaks",
+        "access": "open",
+        "repo": {
+          "branch": "fix-page-breaks",
+          "head": "a1b2c3d",
+          "isMain": false,
+          "worktree": true,
+          "upstream": {
+            "name": "origin/fix-page-breaks",
+            "ahead": 3,
+            "behind": 1
+          },
+          "uncommittedLines": {
+            "added": 42,
+            "removed": 7
+          }
+        },
+        "whoChanged": [
+          {
+            "path": "src/pages.ts",
+            "how": "changed",
+            "added": 30,
+            "removed": 6,
+            "closed": false,
+            "certain": true
+          },
+          {
+            "path": "src/staves/measure.ts",
+            "how": "made",
+            "added": 12,
+            "removed": 0,
+            "closed": false,
+            "certain": true
+          },
+          {
+            "path": "src/legacy/old-breaks.ts",
+            "how": "removed",
+            "closed": false,
+            "certain": false
+          },
+          {
+            "path": "docs/printing.md",
+            "how": "moved",
+            "from": "docs/printer.md",
+            "added": 1,
+            "removed": 1,
+            "closed": false,
+            "certain": true
+          },
+          {
+            "path": ".env",
+            "how": "changed",
+            "closed": true,
+            "certain": true
+          }
+        ],
+        "bySessionTotal": 5,
+        "uncommitted": [
+          {
+            "path": "src/pages.ts",
+            "how": "changed",
+            "added": 30,
+            "removed": 6,
+            "binary": false,
+            "closed": false
+          },
+          {
+            "path": "src/staves/measure.ts",
+            "how": "made",
+            "added": 12,
+            "removed": 0,
+            "binary": false,
+            "closed": false
+          },
+          {
+            "path": "assets/cover.png",
+            "how": "changed",
+            "binary": true,
+            "closed": false
+          },
+          {
+            "path": ".env",
+            "how": "changed",
+            "binary": false,
+            "closed": true
+          }
+        ],
+        "uncommittedTotal": 4,
+        "commits": [
+          {
+            "id": "9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f",
+            "short": "9f9f9f9",
+            "firstLine": {
+              "text": "Keep a system of staves on one page",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "at": 1797237000000,
+            "files": 3,
+            "added": 120,
+            "removed": 40,
+            "paths": [
+              "src/staves/measure.ts",
+              "src/pages.ts",
+              "docs/printing.md"
+            ]
+          },
+          {
+            "id": "7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e",
+            "short": "7e7e7e7",
+            "firstLine": {
+              "text": "Drop the old page breaks",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "at": 1797235200000,
+            "files": 1,
+            "added": 0,
+            "removed": 88,
+            "paths": [
+              "src/legacy/old-breaks.ts"
+            ]
+          }
+        ]
+      },
+      {
+        "folder": "/home/priya/code/shared-fonts",
+        "access": "open",
+        "repo": {
+          "branch": "main",
+          "head": "0c0c0c0",
+          "isMain": true,
+          "worktree": false,
+          "uncommittedLines": {
+            "added": 0,
+            "removed": 0
+          }
+        },
+        "whoChanged": [],
+        "bySessionTotal": 0,
+        "uncommitted": [],
+        "uncommittedTotal": 0,
+        "commits": []
+      }
+    ]
+  }
+}

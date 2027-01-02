@@ -1,0 +1,23 @@
+# What the build may see of the tree: nothing but what is named here. So no key, setting or state that lies about gets near the image.
+*
+!.npmrc
+!container/address.ts
+!container/first.sh
+!container/healthy.ts
+!container/own.ts
+!container/prepare.ts
+!contract/package.json
+!contract/ts
+!nb
+!nebrio
+!notices/by-hand
+!notices/own-licence.json
+!notices/package.json
+!notices/products
+!notices/src
+!notices/standard-texts.json
+!package-lock.json
+!package.json
+!server
+!version.json
+server/*/test

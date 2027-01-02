@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-tsc-1",
+  "to": "toolserver.signin.cancel",
+  "seq": 163,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "at": 1797238800000
+  }
+}

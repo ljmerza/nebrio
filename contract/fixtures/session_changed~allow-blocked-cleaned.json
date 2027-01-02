@@ -1,0 +1,72 @@
+{
+  "type": "session_changed",
+  "seq": 2007,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Empty the build folder",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "menu"
+    },
+    "asks": [],
+    "queue": [
+      {
+        "messageId": "m-sch-7",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": [],
+        "writtenAt": 1797237600000,
+        "where": "kept_by_server",
+        "heldBecause": "menu_open",
+        "changeable": true,
+        "scheduleId": "sch-backup-1"
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "menu": {
+      "kind": "allow_blocked",
+      "showingId": "show-90",
+      "what": "rm -r build ⟨U+202E⟩tiforp/",
+      "cleaned": true,
+      "blockedBy": "own_judgement",
+      "choices": [
+        "once",
+        "leave"
+      ],
+      "digest": "75063f4da1922f0d9b40425e59dcc1f6844685a6376af86c391660d768a1c0af"
+    }
+  }
+}

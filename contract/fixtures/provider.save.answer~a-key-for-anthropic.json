@@ -1,0 +1,28 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-39",
+  "to": "provider.save",
+  "seq": 2331,
+  "repeat": false,
+  "ok": {
+    "provider": {
+      "hasKey": true,
+      "models": {},
+      "name": "Orchard key",
+      "kind": "anthropic_key",
+      "sessionsUsing": 0,
+      "id": "pv-direct",
+      "revision": "pr-1",
+      "serviceId": "anthropic"
+    },
+    "check": {
+      "result": "works",
+      "models": [
+        {
+          "id": "claude-pear-5",
+          "label": "Claude Pear 5"
+        }
+      ]
+    }
+  }
+}

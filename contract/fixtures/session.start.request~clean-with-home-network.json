@@ -1,0 +1,19 @@
+{
+  "type": "session.start",
+  "requestId": "r-c1-4",
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "skip_asking",
+  "sealed": {
+    "network": "less",
+    "readFolders": [],
+    "less": {
+      "network": "home_network",
+      "clean": "own_left_out"
+    }
+  },
+  "confirmed": [
+    "cf-less-4",
+    "cf-home-4"
+  ]
+}

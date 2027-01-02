@@ -1,0 +1,11 @@
+{
+  "type": "setup.change",
+  "requestId": "r-y3-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "marketplace_remove",
+    "name": "community"
+  }
+}

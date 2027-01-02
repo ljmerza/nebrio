@@ -1,0 +1,58 @@
+{
+  "type": "agent_changed",
+  "seq": 2094,
+  "agent": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "fine",
+      "via": "plan",
+      "plan": "Max"
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "read",
+      "windows": [
+        {
+          "which": "short",
+          "lengthMinutes": 300,
+          "usedPercent": 27,
+          "resetsAt": 1797246000000,
+          "atLimit": false
+        },
+        {
+          "which": "week",
+          "lengthMinutes": 10080,
+          "usedPercent": 43,
+          "resetsAt": 1797584400000,
+          "atLimit": false
+        }
+      ],
+      "readAt": 1797238680000,
+      "trust": "fresh",
+      "perModel": {
+        "state": "missing"
+      }
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "cannot_tell",
+      "fromPhone": {
+        "possible": false,
+        "says": "Rebuild the container: its image brings the agents."
+      },
+      "switch": {
+        "possible": false,
+        "why": "container",
+        "says": "In a container a rebuild brings the new version.",
+        "command": "docker compose build --pull --no-cache && docker compose up -d"
+      },
+      "itself": "no",
+      "history": []
+    },
+    "jobsBehind": 0
+  }
+}

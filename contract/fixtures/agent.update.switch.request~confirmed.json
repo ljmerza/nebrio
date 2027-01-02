@@ -1,0 +1,9 @@
+{
+  "type": "agent.update.switch",
+  "requestId": "r-1mk",
+  "confirmed": [
+    "cf-agent-upkeep-on-1"
+  ],
+  "agent": "copilot",
+  "on": true
+}

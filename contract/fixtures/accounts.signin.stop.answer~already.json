@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1p6",
+  "to": "accounts.signin.stop",
+  "seq": 2203,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": true
+  }
+}

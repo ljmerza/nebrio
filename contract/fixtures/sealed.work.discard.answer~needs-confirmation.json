@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-3-61",
+  "to": "sealed.work.discard",
+  "seq": 465,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-disc-1",
+      "kind": "discard_work",
+      "says": "Delete the copy of /home/priya/code/choirbook that \"Cut the rehearsal recordings into songs\" worked on, with 1 commit and 6 changed files that were not brought back. This can't be undone.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

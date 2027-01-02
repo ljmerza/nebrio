@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-54",
+  "to": "sealed.work.push",
+  "seq": 552,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-push-2",
+      "kind": "push_work",
+      "says": "Push 4 files to github.com, priya/choirbook, as the new branch nebrio/Cut-the-rehearsal-recordings. Among them .github/workflows/test.yml.",
+      "warning": "github.com runs .github/workflows/test.yml by itself as soon as it is there, perhaps with the project's secrets.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

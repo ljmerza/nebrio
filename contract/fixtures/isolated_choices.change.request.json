@@ -1,0 +1,40 @@
+{
+  "type": "isolated_choices.change",
+  "requestId": "r-c2-15",
+  "basedOn": "ch-7",
+  "change": {
+    "kind": "put_preset",
+    "presetId": "ps-choirbook-fix",
+    "name": "Choirbook fix",
+    "forFolder": "/home/priya/code/choirbook",
+    "what": {
+      "network": "less",
+      "readFolders": [
+        "/home/priya/code/shared-fonts"
+      ],
+      "onCopy": true,
+      "less": {
+        "network": "places",
+        "clean": "no",
+        "places": {
+          "lists": [
+            "packages",
+            "project_code"
+          ],
+          "names": [
+            "docs.python.org"
+          ]
+        }
+      },
+      "minutes": 30,
+      "finish": {
+        "kind": "after",
+        "minutes": 10
+      }
+    },
+    "agentsMay": true
+  },
+  "confirmed": [
+    "cf-wider-1"
+  ]
+}

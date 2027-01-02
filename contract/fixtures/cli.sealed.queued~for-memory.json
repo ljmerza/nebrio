@@ -1,0 +1,7 @@
+{
+  "waitId": "wait-12",
+  "place": 1,
+  "running": 2,
+  "limit": 3,
+  "for": "memory"
+}

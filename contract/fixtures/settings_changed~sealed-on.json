@@ -1,0 +1,12 @@
+{
+  "type": "settings_changed",
+  "seq": 2461,
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "sealedHomeNetwork": true,
+    "sealedCommand": false
+  }
+}

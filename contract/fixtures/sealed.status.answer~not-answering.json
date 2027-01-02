@@ -1,0 +1,21 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-21",
+  "to": "sealed.status",
+  "seq": 3121,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "not_answering",
+      "says": "Docker hasn't answered for 4 minutes. What ran goes on as far as is known.",
+      "since": 1797238560000
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": false,
+    "checkedAt": 1797238800000,
+    "images": []
+  }
+}

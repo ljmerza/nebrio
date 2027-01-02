@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1wo",
+  "to": "sealed.kept.discard",
+  "seq": 2473,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-discard-copies-11",
+      "kind": "discard_copies",
+      "says": "The copies of \"Read MusicXML files\", \"Retire the old scripts\" and \"Check the transposition\" are deleted. All their work is back in the project. That frees 3.1 GB.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "type": "isolated_choices_changed",
+  "seq": 519,
+  "choices": {
+    "revision": "ch-0",
+    "presets": [],
+    "lists": [
+      {
+        "listId": "packages",
+        "name": "Packages",
+        "kind": "packages",
+        "places": [
+          {
+            "name": "files.pythonhosted.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "index.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "proxy.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "pypi.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "registry.npmjs.org",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "static.crates.io",
+            "how": "fetch_only",
+            "warns": []
+          },
+          {
+            "name": "sum.golang.org",
+            "how": "fetch_only",
+            "warns": []
+          }
+        ],
+        "agentsMay": false
+      },
+      {
+        "listId": "project_code",
+        "name": "The project's code",
+        "kind": "project_code",
+        "places": [
+          {
+            "name": "codeberg.org",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "github.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          },
+          {
+            "name": "gitlab.com",
+            "how": "fetch_only",
+            "warns": [
+              "anybody_can_put"
+            ]
+          }
+        ],
+        "agentsMay": false
+      }
+    ],
+    "agentsMostMinutes": 240
+  }
+}

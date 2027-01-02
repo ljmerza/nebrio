@@ -1,0 +1,19 @@
+{
+  "name": "libyuv in CameraX",
+  "version": "as in androidx.camera:camera-core 1.6.2",
+  "from": "https://chromium.googlesource.com/libyuv/libyuv/",
+  "licence": "BSD-3-Clause",
+  "why": "CameraX's library for turning and converting pictures is linked with libyuv (camera/camera-core/src/main/cpp/CMakeLists.txt in AndroidX) and says nothing of it.",
+  "covers": [
+    {
+      "paths": [
+        "**/libimage_processing_util_jni.so"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "libyuv-LICENSE.txt"
+    }
+  ]
+}

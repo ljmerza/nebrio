@@ -1,0 +1,7 @@
+{
+  "type": "queue.hold",
+  "requestId": "r-sn-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b7",
+  "takeOver": false
+}

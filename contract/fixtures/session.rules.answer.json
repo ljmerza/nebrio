@@ -1,0 +1,39 @@
+{
+  "type": "answer",
+  "requestId": "r-ur-7c1e",
+  "to": "session.rules",
+  "seq": 150,
+  "repeat": false,
+  "ok": {
+    "rules": [
+      {
+        "list": "allow",
+        "rule": {
+          "text": "Bash(npm test *)",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "from": "project",
+        "path": "/home/priya/code/choirbook/.claude/settings.json",
+        "ignored": "managed_only"
+      },
+      {
+        "list": "deny",
+        "rule": {
+          "text": "Bash(curl * -H 'Authorization: Bearer ⟦hidden⟧' *)",
+          "cut": false,
+          "covered": true,
+          "cleaned": false
+        },
+        "from": "user",
+        "path": "/home/priya/.claude/settings.json",
+        "ignored": "managed_only"
+      }
+    ],
+    "managedOnly": true,
+    "looksAllowedIn": [
+      "/srv/shared"
+    ]
+  }
+}

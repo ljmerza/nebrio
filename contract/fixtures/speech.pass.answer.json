@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-3-129",
+  "to": "speech.pass",
+  "seq": 541,
+  "repeat": false,
+  "ok": {
+    "pass": "sp3-d74ff0ee8da3b9806b18c877dbf29bbde50b5bd8e4da",
+    "expiresAt": 1797238830000
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-te-7c1e",
+  "to": "menu.choose",
+  "seq": 120,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

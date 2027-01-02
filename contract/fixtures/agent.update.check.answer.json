@@ -1,0 +1,29 @@
+{
+  "type": "answer",
+  "requestId": "r-1me",
+  "to": "agent.update.check",
+  "seq": 2103,
+  "repeat": false,
+  "ok": {
+    "standing": "behind",
+    "newest": "2.1.342",
+    "checkedAt": 1797220800000,
+    "fromPhone": {
+      "possible": true
+    },
+    "switch": {
+      "possible": true,
+      "on": false
+    },
+    "itself": "yes",
+    "history": [
+      {
+        "from": "2.1.338",
+        "to": "2.1.340",
+        "at": 1796720400000,
+        "how": "itself",
+        "result": "changed"
+      }
+    ]
+  }
+}

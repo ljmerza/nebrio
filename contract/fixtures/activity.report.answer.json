@@ -1,0 +1,154 @@
+{
+  "type": "answer",
+  "requestId": "r-1r6",
+  "to": "activity.report",
+  "seq": 2275,
+  "repeat": false,
+  "ok": {
+    "period": "fortnight",
+    "readAt": 1797238800000,
+    "timeZone": "Europe/London",
+    "from": "2026-12-01",
+    "to": "2026-12-14",
+    "countedFrom": "2026-09-02",
+    "worked": {
+      "sessions": 43,
+      "seconds": 158880
+    },
+    "when": [
+      {
+        "from": "2026-12-01",
+        "seconds": 9240
+      },
+      {
+        "from": "2026-12-02",
+        "seconds": 15300
+      },
+      {
+        "from": "2026-12-03",
+        "seconds": 0
+      },
+      {
+        "from": "2026-12-04",
+        "seconds": 21960
+      },
+      {
+        "from": "2026-12-05",
+        "seconds": 4380
+      },
+      {
+        "from": "2026-12-06",
+        "seconds": 0
+      },
+      {
+        "from": "2026-12-07",
+        "seconds": 0
+      },
+      {
+        "from": "2026-12-08",
+        "seconds": 11160
+      },
+      {
+        "from": "2026-12-09",
+        "seconds": 0
+      },
+      {
+        "from": "2026-12-10",
+        "seconds": 20160
+      },
+      {
+        "from": "2026-12-11",
+        "seconds": 8640
+      },
+      {
+        "from": "2026-12-12",
+        "seconds": 28440
+      },
+      {
+        "from": "2026-12-13",
+        "seconds": 26700
+      },
+      {
+        "from": "2026-12-14",
+        "seconds": 12900
+      }
+    ],
+    "weeksBefore": [
+      61380,
+      48900,
+      70260,
+      55140,
+      52020,
+      12480,
+      66300,
+      59700,
+      50520,
+      47340,
+      57960
+    ],
+    "where": {
+      "projects": [
+        {
+          "name": "choirbook",
+          "folder": "/home/priya/code/choirbook",
+          "seconds": 88200
+        },
+        {
+          "name": "jamlabels",
+          "folder": "/home/priya/code/jamlabels",
+          "seconds": 47100
+        }
+      ],
+      "otherProjects": {
+        "count": 3,
+        "seconds": 23580
+      },
+      "kinds": [
+        {
+          "kind": "changes",
+          "steps": 412
+        },
+        {
+          "kind": "commands",
+          "steps": 655
+        },
+        {
+          "kind": "reading",
+          "steps": 1893
+        },
+        {
+          "kind": "web",
+          "steps": 57
+        },
+        {
+          "kind": "other",
+          "steps": 31
+        }
+      ],
+      "helperSteps": 804
+    },
+    "agents": [
+      {
+        "agent": "claude_code",
+        "seconds": 131400,
+        "limitTimes": 2,
+        "limitSeconds": 9720
+      },
+      {
+        "agent": "codex",
+        "seconds": 27480,
+        "limitTimes": 0,
+        "limitSeconds": 0
+      }
+    ],
+    "tokens": {
+      "read": 1834500000,
+      "written": 6120000
+    },
+    "you": {
+      "messages": 118,
+      "waits": 37,
+      "waitedSeconds": 14280
+    }
+  }
+}

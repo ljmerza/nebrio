@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-ss-1",
+  "to": "sealed.status",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "no_permission",
+      "says": "Your user can't use Docker: add it to the docker group, then sign in again."
+    },
+    "signIn": {
+      "state": "expired",
+      "endsAt": 1797152400000
+    },
+    "canStart": false,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "missing",
+        "says": "Not made yet."
+      }
+    ]
+  }
+}

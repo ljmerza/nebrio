@@ -1,0 +1,73 @@
+{
+  "type": "session_changed",
+  "seq": 2042,
+  "session": {
+    "id": "f6a7b8c9-left",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Retire the old scripts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "f6a7",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "done"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main",
+        "keptUntil": 1797843600000
+      },
+      "look": {
+        "kind": "nothing_found",
+        "at": 1797237060000
+      },
+      "leftWork": {
+        "kind": "not_kept",
+        "why": "too_large",
+        "says": "What it didn't commit is 1.4 GB, more than the 200 MB a patch may have. It is still in the copy, until you delete it."
+      },
+      "overBecause": "finished"
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    }
+  }
+}

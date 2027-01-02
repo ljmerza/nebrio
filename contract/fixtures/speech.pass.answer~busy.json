@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-132",
+  "to": "speech.pass",
+  "seq": 544,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "Four people are speaking to this server already.",
+    "retry": "later"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-3-47",
+  "to": "sealed.work.bring",
+  "seq": 452,
+  "repeat": false,
+  "ok": {
+    "how": "branch",
+    "branch": "isolated/cut-recordings",
+    "files": 5,
+    "commits": 2,
+    "notBrought": [
+      ".env"
+    ],
+    "at": 1797238800000
+  }
+}

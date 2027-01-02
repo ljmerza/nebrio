@@ -1,0 +1,28 @@
+{
+  "type": "chat_update",
+  "seq": 87,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 2,
+  "upserts": [
+    {
+      "kind": "reply",
+      "id": "ln-19",
+      "order": 19000,
+      "markdown": "I'll look at **booklets.ts** first.\n\n| file | lines |\n|---|---:|\n| booklets.ts | 148 |",
+      "writing": true
+    }
+  ],
+  "removed": [
+    "ln-2"
+  ],
+  "appends": [
+    {
+      "id": "ln-19",
+      "from": 86,
+      "text": " Then I'll rerun the tests."
+    }
+  ]
+}

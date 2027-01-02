@@ -1,0 +1,16 @@
+{
+  "type": "accounts_changed",
+  "seq": 616,
+  "accounts": [
+    {
+      "agent": "codex",
+      "revision": "ac-c0",
+      "accounts": [],
+      "canAdd": {
+        "possible": false,
+        "why": "not_installed",
+        "says": "Codex isn't installed here."
+      }
+    }
+  ]
+}

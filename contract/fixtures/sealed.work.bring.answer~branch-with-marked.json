@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-1ws",
+  "to": "sealed.work.bring",
+  "seq": 2477,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-bring-work-12",
+      "kind": "bring_work",
+      "says": "A new branch nebrio/Read-MusicXML-files is made in /home/priya/code/choirbook at the commit the copy began at, with 3 commits and one more for what wasn't committed. Nothing is checked out, and your own changes stay as they are.",
+      "warning": "Among the files is .husky/pre-commit, which git would run on your next commit once you check the branch out.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

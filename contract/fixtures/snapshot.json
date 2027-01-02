@@ -1,0 +1,921 @@
+{
+  "type": "snapshot",
+  "seq": 1,
+  "serverTime": 1797238800000,
+  "bootId": "boot-31",
+  "deviceId": "dev-91c4e2",
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "search",
+      "go_back",
+      "edit_queued",
+      "codex",
+      "providers",
+      "agent_update",
+      "agent_upkeep",
+      "continue_after_signin",
+      "self_update",
+      "server_log",
+      "copilot"
+    ],
+    "can": {
+      "signInOnScreen": false
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000
+  },
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true
+  },
+  "devices": [
+    {
+      "deviceId": "dev-91c4e2",
+      "name": "Priya's phone",
+      "model": "Larkspur L2",
+      "platform": "android",
+      "pairedAt": 1789462800000,
+      "lastConnectedAt": 1797238800000,
+      "connectedNow": true,
+      "thisDevice": true
+    },
+    {
+      "deviceId": "dev-3e0a77",
+      "name": "Priya's phone",
+      "model": "Larkspur L1",
+      "platform": "android",
+      "pairedAt": 1762678800000,
+      "lastConnectedAt": 1792054800000,
+      "connectedNow": false,
+      "thisDevice": false
+    },
+    {
+      "deviceId": "dev-d4f102",
+      "name": "work-laptop",
+      "model": "Linux desktop",
+      "platform": "desktop",
+      "pairedAt": 1795510800000,
+      "connectedNow": false,
+      "thisDevice": false
+    }
+  ],
+  "appOffer": {
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "size": 41822208,
+    "sha256": "5d4eec0dd5d43814732ce0be8e8f65de7012a509581e5720f4c52c278311113e",
+    "source": "release"
+  },
+  "sessions": [
+    {
+      "id": "6b1f0e2a-choirbook",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Print the alto parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "6b1f",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "asks_you",
+        "by": "ask"
+      },
+      "asks": [
+        {
+          "id": "asked-7b",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "3cc5b779a48c63b56a5c180c7c5223c8591f4c01f7d29a1c9e06ef28a18e6f90",
+          "kind": "tool",
+          "tool": "Bash",
+          "action": {
+            "kind": "run",
+            "command": "npm run release -- --token made-up-russet",
+            "folder": "/home/priya/code/choirbook"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [
+            {
+              "rule": "Bash(npm run release *)",
+              "wider": [
+                "Bash(npm run *)"
+              ],
+              "narrower": [
+                "Bash(npm run release)"
+              ],
+              "scopes": [
+                "session",
+                "project",
+                "everywhere"
+              ]
+            }
+          ],
+          "short": {
+            "text": "npm run release -- --token ⟦hidden⟧",
+            "cut": false,
+            "covered": true,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_always",
+            "allow_once",
+            "refuse"
+          ],
+          "why": {
+            "text": "Commands that publish always ask.",
+            "source": "agent"
+          }
+        },
+        {
+          "id": "ask-2",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238793000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "7d1d224534978e135879f6fb09b89e7996c7e91e2982bf12915818c8c4a692ab",
+          "kind": "tool",
+          "tool": "WebFetch",
+          "action": {
+            "kind": "fetch",
+            "url": "https://scores.example.org/altos"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [],
+          "short": {
+            "text": "Fetch scores.example.org/altos",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_once",
+            "refuse"
+          ],
+          "helper": {
+            "id": "agent-b11",
+            "purpose": {
+              "text": "Count the descants",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            }
+          }
+        },
+        {
+          "id": "ask-3",
+          "sessionId": "6b1f0e2a-choirbook",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "fd0d3d58eb69d18d2dc3f6d46af1e629441322b3ee700194fa055e6e3bfe9c85",
+          "kind": "tool",
+          "tool": "Read",
+          "action": {
+            "kind": "read",
+            "path": "/srv/shared/singers.csv"
+          },
+          "whole": true,
+          "cleaned": false,
+          "ruleOffers": [],
+          "short": {
+            "text": "Read /srv/shared/singers.csv",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "allow_lookups",
+            "allow_once",
+            "refuse"
+          ],
+          "looksIn": "/srv/shared"
+        }
+      ],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "waitsSince": 1797238760000,
+      "canStop": true,
+      "agentBehind": false,
+      "turn": {
+        "startedAt": 1797238260000,
+        "waitedSeconds": 12,
+        "waitingSince": 1797238760000
+      }
+    },
+    {
+      "id": "77aa01c4-spokes",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Night rides",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/srv/spokes",
+        "name": "spokes",
+        "folderAccess": "open"
+      },
+      "shortId": "77aa",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "under_way",
+        "because": "main"
+      },
+      "asks": [],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "canStop": true,
+      "agentBehind": false,
+      "turn": {
+        "startedAt": 1797238440000,
+        "waitedSeconds": 0
+      },
+      "workingWord": "Humming"
+    },
+    {
+      "id": "cx-41d0",
+      "agent": "codex",
+      "name": {
+        "text": {
+          "text": "Scanner service",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "cx-4",
+      "place": "server",
+      "control": "runs",
+      "caution": "ask",
+      "model": {
+        "id": "gpt-5.6-luna",
+        "label": "gpt-5.6-luna"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "ChatGPT subscription"
+      },
+      "state": {
+        "kind": "asks_you",
+        "by": "ask"
+      },
+      "asks": [
+        {
+          "id": "ask-4",
+          "sessionId": "cx-41d0",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "657048f7c634fcf5eba43087b5c7146fffe3e512f4a9cb0deb054086b63d3943",
+          "kind": "tool",
+          "tool": "shell",
+          "action": {
+            "kind": "run",
+            "command": "lilypond --pdf alto.ly"
+          },
+          "whole": false,
+          "cleaned": false,
+          "ruleOffers": [],
+          "short": {
+            "text": "lilypond --pdf alto.ly",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "refuse"
+          ]
+        }
+      ],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "waitsSince": 1797238760000,
+      "canStop": true,
+      "agentBehind": false
+    },
+    {
+      "id": "91de77c0-rehearsal",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Rehearsal guide",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "91de",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "asks_you",
+        "by": "ask"
+      },
+      "asks": [
+        {
+          "id": "ask-5",
+          "sessionId": "91de77c0-rehearsal",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "497a8fda70a4af0892d4c8e3e2ac7a62d7fe4ee0d86cbffe0f121318a8345dd3",
+          "kind": "question",
+          "short": {
+            "text": "Which clef?",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "answer",
+            "decline"
+          ],
+          "questions": [
+            {
+              "id": "q1",
+              "header": "Clef",
+              "text": "Which clef shall the guide use?",
+              "multiple": false,
+              "options": [
+                {
+                  "label": "Treble clef",
+                  "description": "Easy to read"
+                },
+                {
+                  "label": "Alto clef"
+                }
+              ],
+              "freeWords": true
+            }
+          ]
+        }
+      ],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "waitsSince": 1797238760000,
+      "canStop": true,
+      "agentBehind": false
+    },
+    {
+      "id": "5e02b7aa-loft",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Count the songbooks",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "5e02",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "asks_you",
+        "by": "ask"
+      },
+      "asks": [
+        {
+          "id": "ask-6",
+          "sessionId": "5e02b7aa-loft",
+          "openedAt": 1797238760000,
+          "announceAt": 1797238760000,
+          "silence": {
+            "then": "waits"
+          },
+          "leftStack": false,
+          "digest": "368fe27f2dacb31a7da502ba2d4b6dd8e0e011be3ec0d66391c9cb1cafdb2130",
+          "kind": "plan",
+          "short": {
+            "text": "First in the plan: Collect",
+            "cut": true,
+            "covered": false,
+            "cleaned": false
+          },
+          "answers": [
+            "approve_plan",
+            "keep_planning"
+          ],
+          "markdown": "## Plan\n1. Collect\n2. Number\n3. Bind\n4. Report"
+        }
+      ],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "waitsSince": 1797238760000,
+      "canStop": true,
+      "agentBehind": false
+    },
+    {
+      "id": "0c9d3a51-seating",
+      "agent": "claude_code",
+      "name": {
+        "text": {
+          "text": "Seating plan",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "0c9d",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "claude-opus-5-5",
+        "label": "Opus 5.5"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "Claude subscription"
+      },
+      "state": {
+        "kind": "at_rest",
+        "outcome": "computer_went_down"
+      },
+      "asks": [],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "canStop": true,
+      "agentBehind": false,
+      "lastWords": {
+        "text": "Measured 14 of 20 metres",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      }
+    },
+    {
+      "id": "ab12cd35",
+      "agent": "codex",
+      "name": {
+        "text": {
+          "text": "Old layout",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "source": "given"
+      },
+      "project": {
+        "folder": "/home/priya/code/choirbook",
+        "name": "choirbook",
+        "folderAccess": "open"
+      },
+      "shortId": "ab12",
+      "place": "own_terminal",
+      "control": "types",
+      "caution": "ask",
+      "model": {
+        "id": "gpt-5.6-luna",
+        "label": "gpt-5.6-luna"
+      },
+      "provider": {
+        "id": "subscription",
+        "name": "ChatGPT subscription"
+      },
+      "state": {
+        "kind": "at_rest",
+        "outcome": "stopped_unanswered"
+      },
+      "asks": [],
+      "queue": [],
+      "refusedCalls": 0,
+      "backgroundCommands": {
+        "running": 0,
+        "cantTell": 0
+      },
+      "stirredAt": 1797238620000,
+      "canStop": true,
+      "agentBehind": false
+    }
+  ],
+  "activity": {
+    "77aa01c4-spokes": {
+      "doing": {
+        "text": "Reading src/rides/lamps.ts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "todo": {
+        "now": {
+          "text": "Write the lamp list",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "next": [
+          {
+            "text": "Show dusk in the preview",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          {
+            "text": "Try it with last winter's rides",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          }
+        ],
+        "later": 0
+      },
+      "stepStartedAt": 1797238780000,
+      "tokensWritten": 18400,
+      "helpers": [
+        {
+          "helperId": "agent-b11",
+          "purpose": {
+            "text": "Check the dusk rule",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "doing": {
+            "text": "Searching for 'duskOf'",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "startedAt": 1797238620000,
+          "state": "running",
+          "tokens": 12031
+        },
+        {
+          "helperId": "agent-b12",
+          "purpose": {
+            "text": "Read the old gear list",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "startedAt": 1797238620000,
+          "state": "succeeded",
+          "tokens": 4210,
+          "parent": "agent-b11"
+        }
+      ],
+      "workflows": [
+        {
+          "runId": "wf-31",
+          "name": "migrate-tests",
+          "stage": "Verify",
+          "running": 1,
+          "done": 4,
+          "failed": 1
+        }
+      ]
+    }
+  },
+  "agents": [
+    {
+      "agent": "claude_code",
+      "version": "2.1.340",
+      "readiness": {
+        "ready": true
+      },
+      "account": {
+        "state": "fine",
+        "via": "plan",
+        "plan": "Max"
+      },
+      "modelsOut": [],
+      "allowance": {
+        "state": "read",
+        "windows": [
+          {
+            "which": "short",
+            "lengthMinutes": 300,
+            "usedPercent": 27,
+            "resetsAt": 1797246000000,
+            "atLimit": false
+          },
+          {
+            "which": "week",
+            "lengthMinutes": 10080,
+            "usedPercent": 43,
+            "resetsAt": 1797584400000,
+            "atLimit": false
+          }
+        ],
+        "readAt": 1797238680000,
+        "trust": "fresh",
+        "perModel": {
+          "state": "missing"
+        }
+      },
+      "usualCaution": "ask",
+      "update": {
+        "standing": "behind",
+        "newest": "2.1.342",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "yes",
+        "history": [
+          {
+            "from": "2.1.338",
+            "to": "2.1.340",
+            "at": 1796720400000,
+            "how": "itself",
+            "result": "changed"
+          }
+        ]
+      },
+      "jobsBehind": 0
+    },
+    {
+      "agent": "codex",
+      "version": "0.144.0",
+      "readiness": {
+        "ready": true
+      },
+      "account": {
+        "state": "unknown"
+      },
+      "modelsOut": [],
+      "allowance": {
+        "state": "nothing_yet"
+      },
+      "usualCaution": "ask",
+      "update": {
+        "standing": "behind",
+        "newest": "0.145.0",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "no",
+        "history": []
+      },
+      "jobsBehind": 0
+    }
+  ],
+  "signIn": {
+    "attemptId": "at-7",
+    "kind": "plan",
+    "startedAt": 1797238620000,
+    "endsAt": 1797239520000,
+    "replacing": false,
+    "step": {
+      "at": "page",
+      "address": "https://claude.example/oauth/authorize?code=true&client_id=made-up&state=kJ3vQ",
+      "windowPossible": false
+    }
+  },
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://models.basalt.example",
+      "hasKey": true,
+      "models": {
+        "main": "basalt/large",
+        "small": "basalt/small"
+      },
+      "name": "Basalt relay",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 2,
+      "trouble": {
+        "kind": "empty",
+        "since": 1797237600000,
+        "sessionsWaiting": 2,
+        "occurrence": "oc-pv-empty",
+        "says": "Insufficient balance."
+      },
+      "id": "pv-basalt",
+      "revision": "pr-4"
+    },
+    {
+      "address": "https://openrouter.ai/api",
+      "hasKey": true,
+      "models": {},
+      "name": "OpenRouter",
+      "kind": "openrouter",
+      "credit": {
+        "readAt": 1797238260000,
+        "freeRequestsLeftToday": 41,
+        "keyRemaining": {
+          "microUsd": 7420000
+        },
+        "spentToday": {
+          "microUsd": 311250
+        }
+      },
+      "sessionsUsing": 0,
+      "id": "pv-or",
+      "revision": "pr-2"
+    },
+    {
+      "address": "http://192.168.44.9:8080",
+      "hasKey": false,
+      "models": {},
+      "name": "Loft computer",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 0,
+      "id": "pv-loft",
+      "revision": "pr-1"
+    }
+  ],
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797235200000
+  },
+  "serverLog": {
+    "on": true,
+    "endsAt": 1797310800000,
+    "size": 88120
+  },
+  "companions": [
+    {
+      "program": "copilot",
+      "version": "1.1.4",
+      "update": {
+        "standing": "behind",
+        "newest": "1.2.0",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "yes",
+        "history": [
+          {
+            "from": "1.1.2",
+            "to": "1.1.4",
+            "at": 1796288400000,
+            "how": "itself",
+            "result": "changed"
+          }
+        ]
+      }
+    }
+  ]
+}

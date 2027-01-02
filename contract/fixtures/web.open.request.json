@@ -1,0 +1,8 @@
+{
+  "type": "web.open",
+  "requestId": "r-w2-7c1e",
+  "target": {
+    "kind": "site",
+    "port": 5173
+  }
+}

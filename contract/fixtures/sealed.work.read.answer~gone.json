@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-35",
+  "to": "sealed.work.read",
+  "seq": 445,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "The copy was deleted on 26 December.",
+    "retry": "no"
+  }
+}

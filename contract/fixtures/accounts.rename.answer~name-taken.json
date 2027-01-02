@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-40",
+  "to": "accounts.rename",
+  "seq": 649,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "There is an account called \"Home\" already.",
+    "retry": "no",
+    "field": "name"
+  }
+}

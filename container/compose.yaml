@@ -1,0 +1,37 @@
+# The Nebrio server by Docker Compose, in this folder:
+#
+#   docker compose build --pull --no-cache && docker compose up -d
+#
+# What is yours to choose goes into a file `.env` beside this one (README.md); this file stays as it is.
+name: ${NEBRIO_CONTAINER:-nebrio-host}
+
+services:
+  nebrio-host:
+    image: nebrio-host
+    container_name: ${NEBRIO_CONTAINER:-nebrio-host}
+    # What phones show as the computer's name.
+    hostname: ${NEBRIO_NAME:-nebrio-host}
+    build:
+      context: ..
+      dockerfile: container/Dockerfile
+      args:
+        AGENTS: ${AGENTS:-both}
+        PACKAGES: ${PACKAGES:-}
+        USER_ID: ${USER_ID:-1000}
+    environment:
+      # Schedules go by it.
+      TZ: ${TZ:-UTC}
+      # The ports for apps and web links, for a second container on one computer; empty: those it has, at first 6327 and 6328.
+      NEBRIO_PORTS: ${NEBRIO_PORTS:-}
+    volumes:
+      - nebrio-host-data:/data
+    restart: unless-stopped
+    # The server first, then up to 10 s for the sessions in it; Docker's usual 10 s would cut them off.
+    stop_grace_period: 30s
+    # Nothing in it needs any of root's rights.
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+volumes:
+  nebrio-host-data:
+    name: ${NEBRIO_CONTAINER:-nebrio-host}-data

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1x2",
+  "to": "session.start",
+  "seq": 2487,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "This folder is inside a larger repository's submodule, and that can't be copied. Start it in the folder itself.",
+    "retry": "no",
+    "field": "sealed.onCopy"
+  }
+}

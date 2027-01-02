@@ -1,0 +1,10 @@
+{
+  "mostMinutes": 30,
+  "noInternetOnly": true,
+  "presets": [],
+  "lists": [],
+  "mostDisk": {
+    "kind": "up_to",
+    "gb": 10
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-y8-7c1e",
+  "to": "setup.change",
+  "seq": 216,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "bypassPermissions can't be switched on from a device.",
+    "retry": "no",
+    "field": "permissions.defaultMode"
+  }
+}

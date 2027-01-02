@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-rt-7c1e",
+  "to": "server.forget_me",
+  "seq": 90,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

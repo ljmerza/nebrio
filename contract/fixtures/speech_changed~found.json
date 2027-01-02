@@ -1,0 +1,12 @@
+{
+  "type": "speech_changed",
+  "seq": 515,
+  "speech": {
+    "state": {
+      "kind": "ready",
+      "by": "found"
+    },
+    "languages": [],
+    "checkedAt": 1797238800000
+  }
+}

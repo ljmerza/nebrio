@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-ss9",
+  "to": "accounts.signin.stop",
+  "seq": 811,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "mood": "relieved"
+  }
+}

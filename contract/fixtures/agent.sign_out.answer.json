@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-wm-7c1e",
+  "to": "agent.sign_out",
+  "seq": 193,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-64",
+  "to": "sealed.kept.read",
+  "seq": 561,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "revision": "kr-12",
+    "copies": [
+      {
+        "sessionId": "e7e7e7e7-copy",
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 734003200,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "back",
+          "how": "committed"
+        }
+      },
+      {
+        "sessionId": "a1a1a1a1-tidy",
+        "name": {
+          "text": "Tidy the page breaks",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 482344960,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "back",
+          "how": "in_files"
+        }
+      },
+      {
+        "sessionId": "a2a2a2a2-look",
+        "name": {
+          "text": "Find what slows the start",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 471859200,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "nothing_changed"
+        }
+      },
+      {
+        "sessionId": "a3a3a3a3-glance",
+        "name": {
+          "text": "Recordings at a glance",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 419430400,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "not_back",
+          "files": 6,
+          "commits": 2,
+          "pushed": true
+        }
+      },
+      {
+        "sessionId": "a4a4a4a4-gone",
+        "name": {
+          "text": "First try at tuning",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 104857600,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "cannot_tell",
+          "says": "The project's folder is gone, so it can't be compared."
+        }
+      },
+      {
+        "sessionId": "a5a5a5a5-runs",
+        "name": {
+          "text": "Restore drill",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 94371840,
+        "work": {
+          "kind": "running"
+        }
+      }
+    ],
+    "copiesTotal": 6,
+    "copiesBytes": 2306867200,
+    "packages": {
+      "count": 1312,
+      "bytes": 1288490188,
+      "mostBytes": 10737418240
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "HarfBuzz in Skia",
+  "version": "13.1.0",
+  "from": "https://github.com/harfbuzz/harfbuzz",
+  "licence": "\"Old MIT\", as its text calls it",
+  "why": "It is built into Skiko's library, which says nothing of it. The version stands in the library for Linux.",
+  "texts": [
+    {
+      "file": "harfbuzz-COPYING.txt"
+    }
+  ]
+}

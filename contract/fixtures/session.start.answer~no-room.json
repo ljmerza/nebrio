@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-15",
+  "to": "session.start",
+  "seq": 3115,
+  "repeat": false,
+  "refused": {
+    "cause": "no_room",
+    "says": "Nothing was started: the disk has 8.4 GB free, and 10 GB are kept free for the computer. 31 GB of copies could go: their work is in your folders.",
+    "retry": "later"
+  }
+}

@@ -1,0 +1,318 @@
+# Makes, signs, tries and publishes a release: everything of DESIGN §11.2 under the number in version.json, or nothing. How to use it: release/README.md.
+#
+# Which job waits for which: a look whether there may be a release; the checks; what is made; what is signed; each file installed on a computer it is for; all of it
+# put together and tried once more with the list that people will get; published. What a person can do without may fail on the way: its job is red then, those after
+# it run all the same, and the release says what is missing. What it can't do without ends it.
+#
+# Two actions of others are used, each fixed to a commit, since files go from one job to another in no other way. Both are the build service's own. Before the first
+# run compare the commits with what their maker published (release/README.md).
+name: Release
+
+on:
+  workflow_dispatch:
+
+# Two at once could both find the number free.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+# On Windows too, so that there is one kind of script.
+defaults:
+  run:
+    shell: bash
+
+env:
+  # Brings the commit the run was begun with, and nothing newer, into the job's folder. The repository is public, so it takes no key.
+  FETCH: |
+    git init -q .
+    git config core.autocrlf false
+    git fetch -q $HISTORY "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+    git checkout -q --detach FETCH_HEAD
+  HISTORY: "--depth=1"
+
+# How long each job may take: about three times what it is thought to need, so that one that hangs doesn't hold the rest for the service's six hours.
+jobs:
+  begin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # The whole history: every commit's address is looked at.
+      - run: eval "$FETCH"
+        env: { HISTORY: "" }
+      - run: sh release/steps/node.sh
+      - run: node release/src/main.ts begin
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+  # ---- The checks: the two of checks.yml, once more on what is released
+
+  check-server:
+    needs: begin
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: sh release/steps/check-server.sh
+
+  check-app:
+    needs: begin
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: sh release/steps/check-app.sh
+
+  # ---- What is made
+
+  # The part of node-pty that opens terminals, in a container with the oldest Linux it runs on.
+  terminals:
+    needs: [check-app, check-server]
+    strategy:
+      matrix:
+        include:
+          - { processor: arm64, node: linux-arm64, computer: ubuntu-24.04-arm }
+          - { processor: x86_64, node: linux-x64, computer: ubuntu-24.04 }
+    runs-on: ${{ matrix.computer }}
+    timeout-minutes: 30
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: node package/src/node-copy.ts fetch ${{ matrix.node }} --out nodes
+      - run: sh package/service/build-pty.sh . nodes/node-v*-${{ matrix.node }}.tar.gz terminals/${{ matrix.processor }}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: "terminals-${{ matrix.processor }}", path: terminals, if-no-files-found: error }
+
+  # The server for every system. The checks have built what npm brings; here nothing of it is run.
+  archive:
+    needs: terminals
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: terminals-*, path: terminals, merge-multiple: true }
+      - run: |
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          node release/src/main.ts archive --pty-x86_64 terminals/x86_64/pty.node --pty-arm64 terminals/arm64/pty.node --out made
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: made-server, path: made, if-no-files-found: error }
+
+  # Out of that very archive, so that a package and the archive hold the same program.
+  server-packages:
+    needs: archive
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: deb, processor: arm64, handed: made-server-linux-arm64 }
+          - { kind: deb, processor: x86_64, handed: made-server-linux-x86_64 }
+          - { kind: mac, processor: both, handed: unsigned-mac-server }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: made-server, path: parts, merge-multiple: true }
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: terminals-*, path: parts, merge-multiple: true }
+      - run: sh release/steps/server-packages.sh ${{ matrix.kind }} ${{ matrix.processor }} parts made
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: "${{ matrix.handed }}", path: made, if-no-files-found: error }
+
+  phone:
+    needs: [check-app, check-server]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: ./gradlew --no-daemon :phone:assembleRelease :phone:resolvedParts
+        working-directory: app
+      - run: node release/src/main.ts phone-notices --apk app/phone/build/outputs/apk/release/phone-release-unsigned.apk --gradle app/phone/build/notices/resolved.json --out made
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: unsigned-phone, path: made, if-no-files-found: error }
+
+  # Each package is made on the system and processor it is for. Whatever came out is handed on, also when one beside it failed.
+  desktop:
+    needs: [check-app, check-server]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { computer: macos-15, kinds: dmg, handed: unsigned-mac-arm64 }
+          - { computer: macos-15-intel, kinds: dmg, handed: unsigned-mac-x86_64 }
+          - { computer: ubuntu-24.04, kinds: AppImage deb rpm, handed: made-desktop-linux-x86_64 }
+          - { computer: ubuntu-24.04-arm, kinds: AppImage deb rpm, handed: made-desktop-linux-arm64 }
+          - { computer: windows-2025, kinds: msi, handed: unsigned-windows }
+    runs-on: ${{ matrix.computer }}
+    timeout-minutes: 60
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: sh release/steps/make-desktop.sh made ${{ matrix.kinds }}
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: "${{ matrix.handed }}", path: made }
+
+  # ---- What is signed. These three alone see keys, and run nothing of the project's but the one script that signs.
+
+  sign-phone:
+    needs: phone
+    runs-on: ubuntu-24.04
+    environment: release
+    timeout-minutes: 10
+    steps:
+      - run: eval "$FETCH"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: unsigned-phone, path: unsigned, merge-multiple: true }
+      - run: sh release/steps/sign-phone.sh unsigned/nebrio-phone-*-unsigned.apk made
+        env:
+          NEBRIO_SIGNING_KEY_ALIAS: ${{ secrets.NEBRIO_SIGNING_KEY_ALIAS }}
+          NEBRIO_SIGNING_KEY_PASSWORD: ${{ secrets.NEBRIO_SIGNING_KEY_PASSWORD }}
+          NEBRIO_SIGNING_STORE: ${{ secrets.NEBRIO_SIGNING_STORE }}
+          NEBRIO_SIGNING_STORE_PASSWORD: ${{ secrets.NEBRIO_SIGNING_STORE_PASSWORD }}
+      - run: cp -R unsigned/notices made/
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: made-phone, path: made, if-no-files-found: error }
+
+  sign-mac:
+    needs: [desktop, server-packages]
+    if: ${{ !cancelled() && needs.desktop.result != 'skipped' && needs.server-packages.result != 'skipped' }}
+    runs-on: macos-15
+    environment: release
+    # Apple looks at each file, which takes from a minute to half an hour.
+    timeout-minutes: 120
+    steps:
+      - run: eval "$FETCH"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: unsigned-mac-*, path: unsigned, merge-multiple: true }
+      - run: mkdir -p unsigned && sh release/steps/sign-mac.sh unsigned made
+        env:
+          NEBRIO_MAC_INSTALLER_KEY: ${{ secrets.NEBRIO_MAC_INSTALLER_KEY }}
+          NEBRIO_MAC_KEYS: ${{ secrets.NEBRIO_MAC_KEYS }}
+          NEBRIO_MAC_KEYS_PASSWORD: ${{ secrets.NEBRIO_MAC_KEYS_PASSWORD }}
+          NEBRIO_MAC_NOTARY_ID: ${{ secrets.NEBRIO_MAC_NOTARY_ID }}
+          NEBRIO_MAC_NOTARY_PASSWORD: ${{ secrets.NEBRIO_MAC_NOTARY_PASSWORD }}
+          NEBRIO_MAC_NOTARY_TEAM: ${{ secrets.NEBRIO_MAC_NOTARY_TEAM }}
+          NEBRIO_MAC_PROGRAM_KEY: ${{ secrets.NEBRIO_MAC_PROGRAM_KEY }}
+      # What passed goes on, whatever became of the one beside it.
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: made-mac, path: made }
+
+  sign-windows:
+    needs: desktop
+    if: ${{ !cancelled() && needs.desktop.result != 'skipped' }}
+    runs-on: windows-2025
+    environment: release
+    timeout-minutes: 20
+    steps:
+      - run: eval "$FETCH"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: unsigned-windows, path: unsigned, merge-multiple: true }
+      - run: mkdir -p unsigned && sh release/steps/sign-windows.sh unsigned made
+        env:
+          NEBRIO_WINDOWS_KEY: ${{ secrets.NEBRIO_WINDOWS_KEY }}
+          NEBRIO_WINDOWS_KEY_PASSWORD: ${{ secrets.NEBRIO_WINDOWS_KEY_PASSWORD }}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: made-windows, path: made }
+
+  # ---- What is tried: every file on a computer it is for, and a mark for each that passes. Nothing goes out without its mark.
+
+  try-phone:
+    needs: sign-phone
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: made-phone, path: made, merge-multiple: true }
+      - run: node release/src/main.ts before --out before
+      # Before the first release there is no older one, and then the third word is missing.
+      - run: sh release/steps/try-phone.sh made/nebrio-phone-*.apk tried $(find before -name 'nebrio-phone-*.apk' 2>/dev/null)
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: tried-phone, path: tried, if-no-files-found: error }
+
+  try-packages:
+    needs: [desktop, server-packages, sign-mac, sign-windows]
+    if: ${{ !cancelled() && needs.desktop.result != 'skipped' && needs.server-packages.result != 'skipped' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { on: linux-arm64, computer: ubuntu-24.04-arm }
+          - { on: linux-x86_64, computer: ubuntu-24.04 }
+          - { on: mac-arm64, computer: macos-15 }
+          - { on: mac-x86_64, computer: macos-15-intel }
+          - { on: windows-x86_64, computer: windows-2025 }
+    runs-on: ${{ matrix.computer }}
+    timeout-minutes: 90
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: made-*, path: made, merge-multiple: true }
+      - run: sh release/steps/try-packages.sh ${{ matrix.on }} made tried
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: "tried-${{ matrix.on }}", path: tried }
+
+  # ---- Put together, tried as people will get it, and published
+
+  whole:
+    needs: [archive, try-packages, try-phone]
+    if: ${{ !cancelled() && needs.archive.result == 'success' && needs.try-phone.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: made-*, path: made, merge-multiple: true }
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: tried-*, path: out/tried, merge-multiple: true }
+      # With the list that says what is left out so far, the two one-line installers and an update are tried; then the list is written with what came of that.
+      - run: node release/src/main.ts gather --made made --tried out/tried --out out
+      - run: sh release/steps/try-host.sh out out/tried
+      - run: sh release/steps/try-desktop-line.sh out out/tried
+        continue-on-error: true
+      - run: node release/src/main.ts before --out before
+      - run: |
+          before=$(find before -name 'nebrio-host-*.tar.gz' 2>/dev/null || :)
+          node release/src/main.ts try-update --release out --scratch "$RUNNER_TEMP/update" ${before:+--before "$before"}
+      - run: node release/src/main.ts gather --final --made made --tried out/tried --out out
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with: { name: whole, path: out, if-no-files-found: error }
+
+  # The only job that may write, and it holds nothing but this.
+  publish:
+    needs: whole
+    if: ${{ !cancelled() && needs.whole.result == 'success' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    timeout-minutes: 30
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with: { pattern: whole, path: whole, merge-multiple: true }
+      - run: node release/src/main.ts publish --release whole
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -1,0 +1,11 @@
+{
+  "type": "isolated_room.set",
+  "requestId": "r-c7-6",
+  "change": {
+    "kind": "memory",
+    "size": {
+      "kind": "up_to",
+      "gb": 2
+    }
+  }
+}

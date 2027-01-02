@@ -1,0 +1,81 @@
+{
+  "type": "schedules_changed",
+  "seq": 3170,
+  "schedules": [
+    {
+      "id": "sch-fetch-fonts",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "skip_asking",
+        "firstMessage": {
+          "text": "Fetch the newest scores of the three composers and list what changed.",
+          "attachments": []
+        },
+        "sealed": {
+          "network": "internet_only",
+          "readFolders": [],
+          "onCopy": true
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "23:40"
+      },
+      "paused": false,
+      "state": {
+        "kind": "stopped",
+        "why": "internet_off",
+        "at": 1797238740000,
+        "says": "It needs the internet, and isolated sessions have none on attic-box. It is set again as soon as that is turned on."
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    },
+    {
+      "id": "sch-print-parts",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "skip_asking",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        },
+        "sealed": {
+          "network": "less",
+          "readFolders": [],
+          "onCopy": true,
+          "less": {
+            "network": "maker_only",
+            "clean": "project_left_out_too"
+          }
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "23:40"
+      },
+      "paused": false,
+      "state": {
+        "kind": "due",
+        "since": 1797238500000,
+        "waitingFor": "memory"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000
+    }
+  ]
+}

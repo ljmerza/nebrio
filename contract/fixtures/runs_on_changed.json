@@ -1,0 +1,87 @@
+{
+  "type": "runs_on_changed",
+  "seq": 2301,
+  "runsOn": {
+    "revision": "ro-r7",
+    "entries": [
+      {
+        "entryId": "ac-usual",
+        "name": "Home",
+        "kind": "subscription",
+        "paid": "Paid by your Claude subscription.",
+        "forNew": true,
+        "state": "ready",
+        "running": 3,
+        "isolated": {
+          "possible": false,
+          "says": "Isolated sessions have a sign-in of their own."
+        }
+      },
+      {
+        "entryId": "ac-choir",
+        "name": "Choir committee",
+        "kind": "subscription",
+        "paid": "Paid by your Claude subscription.",
+        "forNew": false,
+        "state": "ready",
+        "running": 1,
+        "isolated": {
+          "possible": false,
+          "says": "Isolated sessions have a sign-in of their own."
+        }
+      },
+      {
+        "entryId": "pv-direct",
+        "name": "Orchard key",
+        "kind": "anthropic_key",
+        "paid": "You pay Anthropic for what is used, apart from any subscription.",
+        "forNew": false,
+        "state": "ready",
+        "running": 0,
+        "isolated": {
+          "possible": true
+        }
+      },
+      {
+        "entryId": "pv-basalt",
+        "name": "Basalt relay",
+        "kind": "own_address",
+        "paid": "You pay whoever runs models.basalt.example.",
+        "forNew": false,
+        "state": "trouble",
+        "says": "Insufficient balance.",
+        "running": 2,
+        "isolated": {
+          "possible": true
+        }
+      },
+      {
+        "entryId": "pv-loft",
+        "name": "Loft computer",
+        "kind": "service",
+        "serviceId": "ollama",
+        "paid": "Nobody is paid for a model that runs on your own computer.",
+        "forNew": false,
+        "state": "not_known",
+        "says": "It hasn't been tried yet.",
+        "running": 0,
+        "isolated": {
+          "possible": false,
+          "says": "An isolated session needs an address that begins with https."
+        }
+      },
+      {
+        "entryId": "pv-or",
+        "name": "OpenRouter",
+        "kind": "openrouter",
+        "paid": "You pay OpenRouter from your credit there.",
+        "forNew": false,
+        "state": "ready",
+        "running": 0,
+        "isolated": {
+          "possible": true
+        }
+      }
+    ]
+  }
+}

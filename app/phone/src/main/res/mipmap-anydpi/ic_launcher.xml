@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The spiral in Android's layers, each made from the look's drawing (build.gradle.kts, iconFromLook); the one colour is for themed icons (Android 13+). -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/nebrio_icon_ground" />
+    <foreground android:drawable="@drawable/nebrio_icon_spiral" />
+    <monochrome android:drawable="@drawable/nebrio_icon_one_colour" />
+</adaptive-icon>

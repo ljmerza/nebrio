@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-61",
+  "to": "sealed.work.push",
+  "seq": 559,
+  "repeat": false,
+  "refused": {
+    "cause": "not_pushed",
+    "says": "The connection broke while it was pushed, and github.com can't be asked now whether the branch is there. Look there before you try again.",
+    "retry": "later"
+  }
+}

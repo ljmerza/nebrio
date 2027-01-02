@@ -1,0 +1,12 @@
+{
+  "type": "chat.follow",
+  "requestId": "r-1ra",
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "cursor": {
+    "epoch": "ep-4",
+    "revision": 812,
+    "lastOrder": 96001
+  }
+}

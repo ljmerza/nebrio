@@ -1,0 +1,22 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1ta",
+  "scheduleId": "sch-start",
+  "what": {
+    "kind": "start",
+    "folder": "/home/priya/code/choirbook",
+    "agent": "claude_code",
+    "caution": "ask",
+    "firstMessage": {
+      "text": "Print every part once and mend what doesn't fit its page.",
+      "attachments": []
+    },
+    "model": "opus",
+    "effort": "high",
+    "providerId": "subscription"
+  },
+  "when": {
+    "kind": "limit_lifts",
+    "agent": "claude_code"
+  }
+}

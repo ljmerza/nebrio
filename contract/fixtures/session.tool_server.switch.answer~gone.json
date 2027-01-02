@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-sts-1",
+  "to": "session.tool_server.switch",
+  "seq": 165,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "retry": "no",
+    "says": "This session has no MCP server called linear."
+  }
+}

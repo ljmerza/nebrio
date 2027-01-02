@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-ye-7c1e",
+  "to": "setup.find_plugins",
+  "seq": 220,
+  "repeat": false,
+  "ok": {
+    "plugins": [
+      {
+        "id": "lint-helper",
+        "name": "Lint sub-agent",
+        "marketplace": "community",
+        "description": "Runs your linter after edits"
+      }
+    ]
+  }
+}

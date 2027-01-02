@@ -1,0 +1,5 @@
+{
+  "type": "schedule.remove",
+  "requestId": "r-1ud",
+  "scheduleId": "sch-backup-1"
+}

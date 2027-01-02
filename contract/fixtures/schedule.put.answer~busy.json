@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3054",
+  "to": "schedule.put",
+  "seq": 3054,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "Docker doesn't answer now, so an isolated start can't be looked at. Try again.",
+    "retry": "later",
+    "retryAfterSeconds": 10
+  }
+}

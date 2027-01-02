@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-50",
+  "to": "accounts.remove",
+  "seq": 657,
+  "repeat": false,
+  "refused": {
+    "cause": "busy",
+    "says": "\"Work\" is in use, or a session runs with it. Use another first.",
+    "retry": "no"
+  }
+}

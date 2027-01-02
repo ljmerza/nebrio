@@ -1,0 +1,28 @@
+{
+  "name": "Atkinson Hyperlegible Next",
+  "version": "2.001",
+  "from": "https://github.com/googlefonts/atkinson-hyperlegible-next",
+  "licence": "OFL-1.1",
+  "why": "A font is in no list. DESIGN §10.28 has it come with the app. The file is the one github.com/google/fonts publishes in ofl/atkinsonhyperlegiblenext, to the byte.",
+  "covers": [
+    {
+      "paths": [
+        "**/{AtkinsonHyperlegibleNext,atkinson_hyperlegible_next}{,-*,_*,[*}.{otf,ttf}"
+      ],
+      "sha256": [
+        "5a455d1cfa099b601ab70751bb9673e8fe1854dc4500c80e1a220d0d75e31745"
+      ]
+    },
+    {
+      "paths": [
+        "**/atlas/fonts/OFL-AtkinsonHyperlegibleNext.txt"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "OFL-AtkinsonHyperlegibleNext.txt"
+    }
+  ],
+  "expected": true
+}

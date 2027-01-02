@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1vj",
+  "to": "session.go_on",
+  "seq": 2432,
+  "repeat": false,
+  "ok": {
+    "whatNext": {
+      "kind": "once_it_takes"
+    }
+  }
+}

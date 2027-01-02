@@ -1,0 +1,39 @@
+{
+  "type": "accounts_changed",
+  "seq": 613,
+  "accounts": [
+    {
+      "agent": "claude_code",
+      "revision": "ac-r12",
+      "accounts": [
+        {
+          "accountId": "ac-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "signed_in",
+          "whose": "p…a@quaver.example",
+          "plan": "Max",
+          "endsAt": 1799485200000,
+          "askedAt": 1797238560000,
+          "running": 3,
+          "folder": "/home/priya/.claude",
+          "shares": [],
+          "latestUseAt": 1797238800000
+        }
+      ],
+      "isolated": {
+        "state": "signed_in",
+        "whose": "p…a@quaver.example",
+        "plan": "Max",
+        "askedAt": 1797238560000
+      },
+      "canAdd": {
+        "possible": false,
+        "why": "managed",
+        "says": "Your organisation decides which account Claude Code uses here."
+      }
+    }
+  ]
+}

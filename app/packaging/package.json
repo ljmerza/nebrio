@@ -1,0 +1,11 @@
+{
+  "name": "nebrio-desktop-packages",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "sh test.sh",
+    "types": "tsc -p ."
+  }
+}

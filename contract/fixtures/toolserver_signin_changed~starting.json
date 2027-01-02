@@ -1,0 +1,14 @@
+{
+  "type": "toolserver_signin_changed",
+  "seq": 2519,
+  "signIn": {
+    "attemptId": "ts-4",
+    "agent": "claude_code",
+    "name": "village-calendar",
+    "startedAt": 1797238740000,
+    "endsAt": 1797239640000,
+    "step": {
+      "kind": "starting"
+    }
+  }
+}

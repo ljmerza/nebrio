@@ -1,0 +1,12 @@
+{
+  "type": "session_gone",
+  "seq": 68,
+  "sessionId": "6b1f0e2a-choirbook",
+  "why": "moved",
+  "moved": {
+    "to": "f00dfeed-choirbook2",
+    "how": "went_back",
+    "old": "gone",
+    "at": 1797238800000
+  }
+}

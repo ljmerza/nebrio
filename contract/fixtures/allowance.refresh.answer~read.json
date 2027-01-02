@@ -1,0 +1,24 @@
+{
+  "type": "answer",
+  "requestId": "r-1mc",
+  "to": "allowance.refresh",
+  "seq": 2101,
+  "repeat": false,
+  "ok": {
+    "state": "read",
+    "windows": [
+      {
+        "which": "short",
+        "lengthMinutes": 300,
+        "usedPercent": 27,
+        "resetsAt": 1797246000000,
+        "atLimit": false
+      }
+    ],
+    "readAt": 1797238680000,
+    "trust": "fresh",
+    "perModel": {
+      "state": "missing"
+    }
+  }
+}

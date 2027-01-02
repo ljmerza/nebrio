@@ -1,0 +1,78 @@
+{
+  "type": "session_changed",
+  "seq": 2117,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Lend out the scores",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "first_message"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "ask"
+    },
+    "asks": [
+      {
+        "kind": "outside",
+        "id": "ask-out-2117",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238795000,
+        "announceAt": 1797238795000,
+        "silence": {
+          "then": "waits"
+        },
+        "leftStack": false,
+        "short": {
+          "text": "Wants to run something on your computer, not isolated",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "answers": [
+          "allow_once",
+          "refuse"
+        ],
+        "digest": "399d657485570f7c0308cfd0f153c081f6ced749909e515e79067cd883040021",
+        "what": "whole_team",
+        "task": "Paint the stage.",
+        "whole": true,
+        "cleaned": false,
+        "need": "crane",
+        "reason": "the stage is grey"
+      }
+    ],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238795000,
+    "waitsSince": 1797238795000,
+    "canStop": true,
+    "agentBehind": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "accounts_changed",
+  "seq": 2220,
+  "accounts": [
+    {
+      "agent": "claude_code",
+      "revision": "ac-r14",
+      "accounts": [
+        {
+          "accountId": "ac-usual",
+          "name": "Home",
+          "usual": true,
+          "main": true,
+          "inUse": true,
+          "state": "signed_in",
+          "whose": "p…a@quaver.example",
+          "plan": "Max",
+          "endsAt": 1799485200000,
+          "askedAt": 1797238560000,
+          "running": 3,
+          "folder": "/home/priya/.claude",
+          "shares": [],
+          "latestUseAt": 1797238800000
+        }
+      ],
+      "isolated": {
+        "state": "not_made",
+        "signingIn": {
+          "attemptId": "as-2",
+          "startedAt": 1797238740000,
+          "endsAt": 1797239640000,
+          "step": {
+            "kind": "in_terminal"
+          }
+        }
+      },
+      "canAdd": {
+        "possible": true
+      }
+    }
+  ]
+}

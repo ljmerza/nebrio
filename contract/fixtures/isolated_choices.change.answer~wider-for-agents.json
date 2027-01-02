@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-24",
+  "to": "isolated_choices.change",
+  "seq": 523,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-wider-2",
+      "kind": "isolated_wider",
+      "says": "Agents may then start sessions by themselves that reach docs.python.org and everything ending in readthedocs.example.org. The preset \"Choirbook fix\" uses this list too.",
+      "warning": "Anybody can put things on readthedocs.example.org, and be sent what a session can read.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

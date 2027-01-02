@@ -1,0 +1,36 @@
+{
+  "type": "companions_changed",
+  "seq": 2134,
+  "companions": [
+    {
+      "program": "copilot",
+      "version": "1.1.4",
+      "update": {
+        "standing": "behind",
+        "newest": "1.2.0",
+        "checkedAt": 1797220800000,
+        "fromPhone": {
+          "possible": true
+        },
+        "switch": {
+          "possible": true,
+          "on": false
+        },
+        "itself": "yes",
+        "history": [
+          {
+            "from": "1.1.2",
+            "to": "1.1.4",
+            "at": 1796288400000,
+            "how": "itself",
+            "result": "changed"
+          }
+        ],
+        "running": {
+          "from": "1.1.4",
+          "startedAt": 1797238780000
+        }
+      }
+    }
+  ]
+}

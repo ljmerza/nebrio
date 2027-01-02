@@ -1,0 +1,84 @@
+{
+  "type": "session_changed",
+  "seq": 2049,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Print the alto parts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asleep",
+      "until": 1797242400000
+    },
+    "asks": [
+      {
+        "id": "ask-new-1",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238760000,
+        "announceAt": 1797238760000,
+        "silence": {
+          "then": "waits"
+        },
+        "leftStack": false,
+        "digest": "42438a1fa8051a4c179469c0d8876f8264db0458fd62fd00e973725fd9f1050c",
+        "kind": "auction",
+        "bids": 3,
+        "short": {
+          "text": "python tickets.py --token ⟦hidden⟧…",
+          "cut": true,
+          "covered": true,
+          "cleaned": false
+        },
+        "answers": [
+          "raise",
+          "refuse"
+        ]
+      }
+    ],
+    "queue": [
+      {
+        "messageId": "m-sch-7",
+        "text": "Compare last night's backup with the scores folder and list what is missing.",
+        "attachments": [],
+        "writtenAt": 1797237600000,
+        "where": "kept_by_server",
+        "heldBecause": "ask_open",
+        "changeable": true,
+        "scheduleId": "sch-backup-1"
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "mood": "calm"
+  }
+}

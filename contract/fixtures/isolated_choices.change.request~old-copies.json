@@ -1,0 +1,12 @@
+{
+  "type": "isolated_choices.change",
+  "requestId": "r-c2-20",
+  "basedOn": "ch-7",
+  "change": {
+    "kind": "old_copies",
+    "days": 14
+  },
+  "confirmed": [
+    "cf-old-1"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "chat_update",
+  "seq": 2302,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 20,
+  "removed": [],
+  "appends": [],
+  "upserts": [
+    {
+      "id": "o1",
+      "order": 17000,
+      "at": 1797238795000,
+      "kind": "ask",
+      "askId": "ask-out-2110",
+      "askKind": "outside",
+      "short": {
+        "text": "Wants to run a sub-agent on your computer, not isolated: it says it needs Docker",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "stillOpen": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Java runtime (OpenJDK, built by Eclipse Temurin)",
+  "version": {
+    "in": "{runtime,lib/runtime,opt/nebrio-desktop/lib/runtime,usr/lib/runtime,Nebrio.app/Contents/runtime}/**/lib/modules",
+    "matches": "Temurin-(\\d[\\d.]*\\+\\d+)"
+  },
+  "from": "https://github.com/adoptium/jdk21u",
+  "licence": "GPL-2.0-only WITH Classpath-exception-2.0, and those of its parts",
+  "why": "The desktop app brings a runtime cut to what it uses, and jpackage's starter. Its makers put the texts of every module into legal/. Which build it is stands only in the runtime itself; another maker's has no such words, and somebody has to look at it.",
+  "covers": [
+    {
+      "paths": [
+        "{runtime,lib/runtime,opt/nebrio-desktop/lib/runtime,usr/lib/runtime,Nebrio.app/Contents/runtime}/**"
+      ]
+    },
+    {
+      "paths": [
+        "{,opt/nebrio-desktop/,usr/}bin/nebrio-desktop",
+        "{,opt/nebrio-desktop/,usr/}lib/libapplauncher.so",
+        "Nebrio.app/Contents/MacOS/*",
+        "{Nebrio,nebrio-desktop}.exe"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "in": "{runtime,lib/runtime,opt/nebrio-desktop/lib/runtime,usr/lib/runtime,Nebrio.app/Contents/runtime}/**/legal/**"
+    }
+  ],
+  "note": "Its source, for just this version, is at https://github.com/adoptium/jdk21u under the tag jdk-<the version above>, as its licence asks (GPL 2, section 3).",
+  "expected": true
+}

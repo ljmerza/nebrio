@@ -1,0 +1,67 @@
+{
+  "type": "session_changed",
+  "seq": 2056,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Print the alto parts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "outside_terminal",
+    "control": "watches",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "stopped"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": false,
+    "agentBehind": false,
+    "stop": {
+      "wall": {
+        "kind": "account",
+        "agent": "claude_code",
+        "trouble": {
+          "kind": "wait",
+          "window": "short",
+          "endsAt": 1797246000000
+        }
+      },
+      "since": 1797238200000,
+      "whatNext": {
+        "kind": "by_itself",
+        "after": "limit",
+        "at": 1797246000000
+      }
+    },
+    "goOnSwitch": true,
+    "howToStop": "In that terminal, press Ctrl+C once."
+  }
+}

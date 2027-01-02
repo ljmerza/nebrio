@@ -1,0 +1,6 @@
+{
+  "type": "session.pick_up",
+  "requestId": "r-ro-32",
+  "sessionId": "77aa01c4-spokes",
+  "runsOn": "pv-direct"
+}

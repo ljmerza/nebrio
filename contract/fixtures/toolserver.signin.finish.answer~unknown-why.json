@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1xp",
+  "to": "toolserver.signin.finish",
+  "seq": 2510,
+  "repeat": false,
+  "ok": {
+    "attemptId": "ts-4",
+    "agent": "claude_code",
+    "name": "village-calendar",
+    "startedAt": 1797238740000,
+    "endsAt": 1797239640000,
+    "step": {
+      "kind": "failed",
+      "why": "fog"
+    }
+  }
+}

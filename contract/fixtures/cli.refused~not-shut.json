@@ -1,0 +1,5 @@
+{
+  "cause": "not_shut",
+  "says": "The internet couldn't be made sure to be shut, so nothing was started. Tell the owner; `nebrio doctor` says more. Don't start it again without --no-internet in its place.",
+  "exitCode": 71
+}

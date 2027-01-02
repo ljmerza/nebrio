@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-42",
+  "to": "sealed.work.diff",
+  "seq": 450,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "The copy was deleted.",
+    "retry": "no"
+  }
+}

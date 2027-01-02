@@ -1,0 +1,55 @@
+{
+  "type": "session_changed",
+  "seq": 2016,
+  "session": {
+    "id": "77aa01c4-spokes",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Night rides",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/srv/spokes",
+      "name": "spokes",
+      "folderAccess": "ask_first"
+    },
+    "shortId": "77aa",
+    "place": "outside_terminal",
+    "control": "watches",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "menu"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": false,
+    "agentBehind": false,
+    "howToStop": "In that terminal, press Ctrl+C once.",
+    "pendingName": "Spokes, nights that cross midnight",
+    "menu": {
+      "kind": "unreadable",
+      "showingId": "unreadable-77aa"
+    }
+  }
+}

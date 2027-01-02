@@ -1,0 +1,9 @@
+{
+  "type": "accounts.signin",
+  "requestId": "r-1on",
+  "agent": "claude_code",
+  "where": {
+    "kind": "account",
+    "accountId": "ac-choir"
+  }
+}

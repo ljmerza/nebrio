@@ -1,0 +1,33 @@
+{
+  "type": "answer",
+  "requestId": "r-yn-7c1e",
+  "to": "health.read",
+  "seq": 225,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "version": "2.1.340",
+    "canReport": true,
+    "problems": [
+      {
+        "file": "/home/priya/.claude/skills/pdf/SKILL.md",
+        "says": "Invalid frontmatter: missing name"
+      }
+    ],
+    "moreProblems": 0,
+    "signIn": "Claude Max account",
+    "model": "opus",
+    "settingsInForce": [
+      {
+        "level": "user",
+        "path": "/home/priya/.claude/settings.json"
+      }
+    ],
+    "toolServers": [
+      {
+        "name": "github",
+        "state": "connected"
+      }
+    ]
+  }
+}

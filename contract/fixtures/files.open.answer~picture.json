@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1s2",
+  "to": "files.open",
+  "seq": 2307,
+  "repeat": false,
+  "ok": {
+    "kind": "picture",
+    "size": 204800,
+    "mime": "image/png",
+    "etag": "\"b7c1-9f3e\""
+  }
+}

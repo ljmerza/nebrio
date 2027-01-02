@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-39",
+  "to": "accounts.rename",
+  "seq": 648,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "That account was removed.",
+    "retry": "no"
+  }
+}

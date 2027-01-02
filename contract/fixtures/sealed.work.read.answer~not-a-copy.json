@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-3-36",
+  "to": "sealed.work.read",
+  "seq": 446,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "This session works in the folder itself; see what changed there.",
+    "retry": "no",
+    "field": "sessionId"
+  }
+}

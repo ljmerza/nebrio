@@ -1,0 +1,7 @@
+{
+  "for": "maven:org.jetbrains:annotations@*",
+  "why": "Its jar names nobody. The line stands in its sources (23.0.0).",
+  "copyright": [
+    "Copyright 2000-2021 JetBrains s.r.o."
+  ]
+}

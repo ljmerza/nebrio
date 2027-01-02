@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-1qv",
+  "to": "provider.save",
+  "seq": 2264,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "\"Basalt relay\" is in the list already. Choose another name.",
+    "retry": "no",
+    "field": "name"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "changes_changed",
+  "seq": 123,
+  "target": {
+    "kind": "folder",
+    "folder": "/home/priya/code/monorepo"
+  },
+  "view": {
+    "target": {
+      "kind": "folder",
+      "folder": "/home/priya/code/monorepo"
+    },
+    "readAt": 1797238800000,
+    "places": [
+      {
+        "folder": "/home/priya/code/monorepo",
+        "access": "archived",
+        "repo": {
+          "head": "5d5d5d5",
+          "isMain": false,
+          "worktree": false,
+          "signed": true
+        },
+        "uncommitted": [
+          {
+            "path": "a",
+            "how": "copied",
+            "binary": false,
+            "closed": false
+          }
+        ],
+        "uncommittedTotal": 1,
+        "incomplete": {
+          "why": "power_cut",
+          "says": "Stopped."
+        }
+      }
+    ]
+  }
+}

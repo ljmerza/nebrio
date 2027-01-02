@@ -1,0 +1,12 @@
+{
+  "type": "server_update_changed",
+  "seq": 3011,
+  "serverUpdate": {
+    "switch": {
+      "available": false,
+      "why": "system_package",
+      "howToUpdate": "Fetch the package for this computer from the newest release (nebrio-host-…-linux-x86_64.deb), install it with sudo apt install ./ and its name, then run nebrio setup. Until then this server goes on as it is."
+    },
+    "now": "idle"
+  }
+}

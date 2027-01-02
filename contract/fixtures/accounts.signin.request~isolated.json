@@ -1,0 +1,11 @@
+{
+  "type": "accounts.signin",
+  "requestId": "r-1oo",
+  "confirmed": [
+    "cf-isolated-signin-2"
+  ],
+  "agent": "claude_code",
+  "where": {
+    "kind": "isolated"
+  }
+}

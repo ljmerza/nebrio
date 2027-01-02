@@ -1,0 +1,9 @@
+{
+  "type": "provider.check",
+  "requestId": "r-ro-35",
+  "kind": "anthropic_key",
+  "key": {
+    "kind": "set",
+    "key": "orchard-gate-key"
+  }
+}

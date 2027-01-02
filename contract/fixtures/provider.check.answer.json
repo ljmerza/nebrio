@@ -1,0 +1,20 @@
+{
+  "type": "answer",
+  "requestId": "r-1q1",
+  "to": "provider.check",
+  "seq": 2234,
+  "repeat": false,
+  "ok": {
+    "result": "works",
+    "credit": {
+      "readAt": 1797238800000,
+      "freeRequestsLeftToday": 41,
+      "keyRemaining": {
+        "microUsd": 7420000
+      },
+      "spentToday": {
+        "microUsd": 311250
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1wq",
+  "to": "sealed.more_time",
+  "seq": 2475,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "It has had 240 minutes, the most there is. Tell it to commit what it has, and start another.",
+    "retry": "no"
+  }
+}

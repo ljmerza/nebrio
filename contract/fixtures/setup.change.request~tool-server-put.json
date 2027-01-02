@@ -1,0 +1,17 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xr-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "tool_server_put",
+    "name": "github",
+    "definition": {
+      "command": "github-mcp",
+      "env": {
+        "GITHUB_TOKEN": "⟦hidden:1⟧"
+      }
+    }
+  }
+}

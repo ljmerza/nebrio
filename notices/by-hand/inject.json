@@ -1,0 +1,7 @@
+{
+  "for": "maven:{javax,jakarta}.inject:*",
+  "why": "Its jar names nobody. The line stands in the sources of javax.inject 1 and jakarta.inject-api 2.0.1.",
+  "copyright": [
+    "Copyright (C) 2009 The JSR-330 Expert Group"
+  ]
+}

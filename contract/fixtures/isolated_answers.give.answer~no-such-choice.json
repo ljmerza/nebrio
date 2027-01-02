@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-27",
+  "to": "isolated_answers.give",
+  "seq": 731,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "There is no such look to choose.",
+    "retry": "no",
+    "field": "choice"
+  }
+}

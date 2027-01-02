@@ -1,0 +1,7 @@
+{
+  "type": "accounts.rename",
+  "requestId": "r-c3-36",
+  "agent": "claude_code",
+  "accountId": "ac-2",
+  "name": "Press"
+}

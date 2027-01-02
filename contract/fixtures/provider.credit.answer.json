@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-1qk",
+  "to": "provider.credit",
+  "seq": 2253,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "freeRequestsLeftToday": 41,
+    "keyRemaining": {
+      "microUsd": 7420113
+    },
+    "spentToday": {
+      "microUsd": 311287
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "type": "chat_update",
+  "seq": 2301,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 19,
+  "removed": [],
+  "appends": [],
+  "upserts": [
+    {
+      "id": "t1",
+      "order": 16001,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t1",
+      "purpose": {
+        "text": "Repair the tuner",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "running",
+      "startedAt": 1797235620000,
+      "turnedInto": {
+        "sessionId": "c41e77a0-turned"
+      }
+    },
+    {
+      "id": "t2",
+      "order": 16002,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t2",
+      "purpose": {
+        "text": "Check the breath marks",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "running",
+      "startedAt": 1797235620000,
+      "turnedInto": {}
+    },
+    {
+      "id": "t3",
+      "order": 16003,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t3",
+      "purpose": {
+        "text": "Sort the cue notes",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "failed",
+      "startedAt": 1797235620000,
+      "endedAt": 1797235630000,
+      "turnedInto": {
+        "outcome": "refused"
+      }
+    },
+    {
+      "id": "t4",
+      "order": 16004,
+      "at": 1797235620000,
+      "kind": "helper",
+      "helperId": "agent-t4",
+      "purpose": {
+        "text": "Split the lyrics",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "state": "succeeded",
+      "startedAt": 1797235620000,
+      "endedAt": 1797235990000,
+      "turnedInto": {
+        "sessionId": "d02b11aa-turned",
+        "outcome": "finished"
+      }
+    }
+  ]
+}

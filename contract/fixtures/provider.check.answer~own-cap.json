@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-1q9",
+  "to": "provider.check",
+  "seq": 2242,
+  "repeat": false,
+  "ok": {
+    "result": "cap_reached",
+    "credit": {
+      "readAt": 1797238800000,
+      "keyRemaining": {
+        "microUsd": 0
+      },
+      "spentToday": {
+        "microUsd": 5000000
+      }
+    }
+  }
+}

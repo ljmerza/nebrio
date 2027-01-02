@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-45",
+  "to": "session.restart",
+  "seq": 747,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "sessionId": "5d5d5d5d-spokes",
+    "handedOver": true
+  }
+}

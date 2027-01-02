@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-51",
+  "to": "sealed.work.bring",
+  "seq": 456,
+  "repeat": false,
+  "refused": {
+    "cause": "stale",
+    "says": "The work has changed since you looked. Read it again.",
+    "retry": "no"
+  }
+}

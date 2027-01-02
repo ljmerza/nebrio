@@ -1,0 +1,7 @@
+{
+  "type": "queue.change",
+  "requestId": "r-sq-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b7",
+  "text": "use the large-print layout, not the small one"
+}

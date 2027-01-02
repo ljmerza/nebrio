@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-td-1",
+  "to": "toolserver.details",
+  "seq": 160,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "retry": "no",
+    "says": "There's no MCP server called linear here any more."
+  }
+}

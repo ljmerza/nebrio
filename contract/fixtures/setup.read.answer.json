@@ -1,0 +1,213 @@
+{
+  "type": "answer",
+  "requestId": "r-xe-7c1e",
+  "to": "setup.read",
+  "seq": 211,
+  "repeat": false,
+  "ok": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "account": "Claude Max plan",
+    "folder": "/home/priya/code/choirbook",
+    "files": [
+      {
+        "level": "user",
+        "path": "/home/priya/.claude/settings.json",
+        "revision": "sha-91ab",
+        "state": "ok"
+      },
+      {
+        "level": "project",
+        "path": "/home/priya/code/choirbook/.claude/settings.json",
+        "revision": "sha-02cd",
+        "state": "link"
+      },
+      {
+        "level": "local",
+        "path": "/home/priya/code/choirbook/.claude/settings.local.json",
+        "revision": "none",
+        "state": "missing"
+      }
+    ],
+    "everyday": [
+      {
+        "key": "default_model",
+        "value": "opus",
+        "choices": [
+          "default",
+          "opus",
+          "sonnet",
+          "haiku"
+        ],
+        "level": "user",
+        "counts": "new_sessions"
+      },
+      {
+        "key": "effort_for_model",
+        "model": "opus",
+        "choices": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "level": "user",
+        "counts": "new_sessions"
+      }
+    ],
+    "settings": [
+      {
+        "key": "theme",
+        "value": "dark",
+        "hidden": false,
+        "description": "Colour theme",
+        "level": "user",
+        "counts": "now",
+        "risk": "harmless"
+      },
+      {
+        "key": "hooks",
+        "hidden": true,
+        "level": "user",
+        "counts": "new_sessions",
+        "risk": "asks"
+      },
+      {
+        "key": "quantumMode",
+        "value": true,
+        "hidden": false,
+        "level": "user",
+        "counts": "restart",
+        "risk": "asks",
+        "unknownToApp": true
+      }
+    ],
+    "rules": [
+      {
+        "id": "rl-1",
+        "list": "allow",
+        "rule": {
+          "text": "Bash(npm test *)",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "level": "user",
+        "wouldBeIgnored": false
+      },
+      {
+        "id": "rl-2",
+        "list": "deny",
+        "rule": {
+          "text": "Bash(rm -rf /*",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "level": "user",
+        "wouldBeIgnored": true
+      }
+    ],
+    "env": [
+      {
+        "name": "ANTHROPIC_AUTH_TOKEN",
+        "level": "user",
+        "wins": true,
+        "value": {
+          "kind": "hidden"
+        },
+        "risk": "asks"
+      },
+      {
+        "name": "DISABLE_TELEMETRY",
+        "level": "project",
+        "wins": true,
+        "value": {
+          "kind": "switch",
+          "on": true
+        },
+        "risk": "harmless"
+      },
+      {
+        "name": "EXTRA_FLAGS",
+        "level": "local",
+        "wins": false,
+        "value": {
+          "kind": "empty"
+        },
+        "risk": "asks"
+      }
+    ],
+    "toolServers": [
+      {
+        "name": "github",
+        "definedAt": "/home/priya/.claude.json",
+        "state": "connected",
+        "tools": [
+          {
+            "name": "create_issue",
+            "takes": "title, body"
+          }
+        ],
+        "definition": {
+          "command": "github-mcp",
+          "env": {
+            "GITHUB_TOKEN": "⟦hidden:1⟧"
+          }
+        },
+        "canUndo": true
+      },
+      {
+        "name": "db",
+        "definedAt": "/home/priya/code/choirbook/.mcp.json",
+        "state": "not_approved",
+        "tools": [],
+        "approval": "waiting",
+        "definition": {
+          "command": "⟦hidden:2⟧"
+        },
+        "canUndo": false
+      }
+    ],
+    "plugins": [
+      {
+        "id": "lint-helper",
+        "name": "Lint sub-agent",
+        "marketplace": "community",
+        "version": "1.2.0",
+        "on": true,
+        "builtin": false,
+        "brings": {
+          "commands": 2,
+          "skills": 1,
+          "helpers": 0,
+          "toolServers": 0
+        },
+        "contextTokens": 1200,
+        "updateAvailable": true,
+        "options": [
+          {
+            "key": "apiKey",
+            "sensitive": true
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "name": "pdf",
+        "state": "on"
+      },
+      {
+        "name": "deploy",
+        "state": "user_only",
+        "fixedBy": "organisation"
+      }
+    ],
+    "leftOut": 1,
+    "undo": {
+      "possible": true,
+      "says": "Undo: the default model"
+    }
+  }
+}

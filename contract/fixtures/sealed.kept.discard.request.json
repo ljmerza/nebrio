@@ -1,0 +1,16 @@
+{
+  "type": "sealed.kept.discard",
+  "requestId": "r-c2-67",
+  "basedOn": "kr-12",
+  "what": {
+    "kind": "copies",
+    "sessionIds": [
+      "e7e7e7e7-copy",
+      "a1a1a1a1-tidy",
+      "a2a2a2a2-look"
+    ]
+  },
+  "confirmed": [
+    "cf-kept-1"
+  ]
+}

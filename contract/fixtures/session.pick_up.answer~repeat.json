@@ -1,0 +1,10 @@
+{
+  "type": "answer",
+  "requestId": "r-pickup-7c1e",
+  "to": "session.pick_up",
+  "seq": 133,
+  "repeat": true,
+  "ok": {
+    "sessionId": "ab12cd34"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "sealed.limit.set",
+  "requestId": "r-1wl",
+  "confirmed": [
+    "cf-sealed-no-limit-1"
+  ],
+  "limit": {
+    "kind": "no_limit"
+  }
+}

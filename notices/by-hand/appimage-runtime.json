@@ -1,0 +1,12 @@
+{
+  "name": "AppImage runtime",
+  "version": "20251108",
+  "from": "https://github.com/AppImage/type2-runtime",
+  "licence": "MIT",
+  "why": "The first bytes of an AppImage are a program that opens the rest. It isn't among the files one sees when it is unpacked, so nothing but this entry speaks of it. What is linked into it has entries of its own (runtime-*.json).",
+  "texts": [
+    {
+      "file": "appimage-runtime-LICENSE.txt"
+    }
+  ]
+}

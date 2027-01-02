@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1tz",
+  "to": "schedule.put",
+  "seq": 2376,
+  "repeat": false,
+  "refused": {
+    "cause": "too_large",
+    "says": "There are 30 schedules, the most this computer keeps. Remove one that you no longer need.",
+    "retry": "no",
+    "limit": 30,
+    "limitUnit": "schedules",
+    "size": 30
+  }
+}

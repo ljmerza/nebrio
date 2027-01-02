@@ -1,0 +1,46 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-10",
+  "to": "session.awaited",
+  "seq": 2610,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-91",
+        "kind": "descant",
+        "name": {
+          "text": "Something new",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "resting_a_little",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238740000
+      },
+      {
+        "thingId": "th-92",
+        "kind": "agent_program",
+        "name": {
+          "text": "Build the bells part",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": false,
+        "canSay": true,
+        "startedAt": 1797238680000,
+        "whyNot": "page_turn",
+        "program": "new_agent"
+      }
+    ],
+    "total": 2,
+    "readAt": 1797238800000,
+    "cantSee": [
+      "elsewhere"
+    ]
+  }
+}

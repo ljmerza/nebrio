@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1rw",
+  "to": "files.open",
+  "seq": 2301,
+  "repeat": false,
+  "ok": {
+    "kind": "text",
+    "size": 1840,
+    "text": "# Choirbook\n\nOne booklet for each voice.\n",
+    "cut": false,
+    "markdown": true,
+    "etag": "\"b7c1-9f3e\""
+  }
+}

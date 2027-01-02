@@ -1,0 +1,46 @@
+{
+ "product": "the phone app",
+ "version": "4.2.0",
+ "notTheirs": "Nebrio isn't made by, or connected with, Anthropic or OpenAI. Claude Code and Codex are their programs, and your account with them is yours.",
+ "ownLicence": {
+  "name": "Basalt-1.0",
+  "text": "licences/nebrio.txt"
+ },
+ "parts": [
+  {
+   "name": "otters",
+   "version": "2.6.1",
+   "licence": "MIT",
+   "copyright": [
+    "Copyright 2021 Priya and the otters",
+    "Copyright 2024 The holt"
+   ],
+   "texts": [
+    {
+     "path": "licences/otters-2.6.1.txt"
+    }
+   ]
+  },
+  {
+   "name": "reed-warbler",
+   "version": "0.7.2",
+   "from": "npm:reed-warbler@0.7.2",
+   "licence": "BSD-3-Clause AND MIT",
+   "copyright": [],
+   "note": "It holds a part of the marsh, unchanged.",
+   "texts": [
+    {
+     "path": "licences/reed-warbler-0.7.2.txt"
+    },
+    {
+     "path": "licences/reed-warbler-0.7.2-2.txt",
+     "of": "nest"
+    },
+    {
+     "path": "licences/otters-2.6.1.txt",
+     "of": "burrow"
+    }
+   ]
+  }
+ ]
+}

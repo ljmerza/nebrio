@@ -1,0 +1,12 @@
+{
+  "type": "message.send",
+  "requestId": "r-sh-7c1e",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "msg-0b9",
+  "text": "carry on with April",
+  "attachments": [],
+  "later": {
+    "kind": "limit_lifts"
+  },
+  "allowCopy": true
+}

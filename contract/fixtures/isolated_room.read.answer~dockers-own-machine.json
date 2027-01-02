@@ -1,0 +1,40 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-3",
+  "to": "isolated_room.read",
+  "seq": 3103,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "disk": {
+      "freeBytes": 227633266688,
+      "keptFreeBytes": 10737418240
+    },
+    "memory": {
+      "totalBytes": 8589934592,
+      "freeBytes": 2576980377,
+      "takenBytes": 644245094,
+      "ownMachine": true,
+      "sizes": [
+        {
+          "gb": 2,
+          "fits": 3
+        },
+        {
+          "gb": 4,
+          "fits": 1
+        },
+        {
+          "gb": 8,
+          "fits": 0
+        },
+        {
+          "gb": 16,
+          "fits": 0
+        }
+      ]
+    },
+    "roomForOne": false,
+    "says": "Docker's own machine has too little memory free for one more now: 2.4 GB of 8 GB. One that starts now waits for it. How much Docker gets is set in Docker."
+  }
+}

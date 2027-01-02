@@ -1,0 +1,51 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-66",
+  "to": "sealed.kept.read",
+  "seq": 563,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "revision": "kr-12",
+    "copies": [
+      {
+        "sessionId": "e7e7e7e7-copy",
+        "name": {
+          "text": "Cut",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 1,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "half_back"
+        }
+      },
+      {
+        "sessionId": "a1a1a1a1-tidy",
+        "name": {
+          "text": "Tidy",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "real": "/home/priya/code/choirbook",
+        "bytes": 1,
+        "endedAt": 1796698800000,
+        "work": {
+          "kind": "back",
+          "how": "in_the_cloud"
+        }
+      }
+    ],
+    "copiesTotal": 2,
+    "copiesBytes": 2,
+    "packages": {
+      "count": 1312,
+      "bytes": 1288490188,
+      "mostBytes": 10737418240
+    }
+  }
+}

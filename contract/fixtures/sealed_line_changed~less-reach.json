@@ -1,0 +1,109 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 488,
+  "line": {
+    "running": 3,
+    "waiting": [
+      {
+        "waitId": "wait-1",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        },
+        "less": {
+          "network": "maker_only",
+          "clean": "no"
+        }
+      },
+      {
+        "waitId": "wait-2",
+        "place": 2,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting"
+        },
+        "less": {
+          "network": "internet_only",
+          "clean": "own_left_out"
+        }
+      },
+      {
+        "waitId": "wait-8",
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "internet_off",
+          "says": "Since it was asked for, you have said that isolated sessions agents start have no internet. It asked for one that has it.",
+          "at": 1797238800000
+        }
+      },
+      {
+        "waitId": "wait-9",
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "not_shut",
+          "says": "The server couldn't make sure that its internet is shut.",
+          "at": 1797238800000
+        },
+        "less": {
+          "network": "maker_only",
+          "clean": "project_left_out_too"
+        }
+      }
+    ]
+  }
+}

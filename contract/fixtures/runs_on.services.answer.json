@@ -1,0 +1,159 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-2",
+  "to": "runs_on.services",
+  "seq": 2306,
+  "repeat": false,
+  "ok": {
+    "services": [
+      {
+        "serviceId": "anthropic",
+        "name": "Anthropic, by API key",
+        "addresses": [],
+        "key": "needed",
+        "sees": "Anthropic sees what you and Claude Code write.",
+        "paid": "You pay Anthropic for what is used, apart from any subscription.",
+        "notes": []
+      },
+      {
+        "serviceId": "deepseek",
+        "name": "DeepSeek",
+        "addresses": [
+          {
+            "address": "https://api.deepseek.com/anthropic"
+          }
+        ],
+        "key": "needed",
+        "sees": "DeepSeek sees what you and Claude Code write, not Anthropic.",
+        "paid": "You pay DeepSeek, by its own terms.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models.",
+          "Names beginning claude-opus mean its large model, other claude names its fast one.",
+          "Its large model can't read pictures."
+        ]
+      },
+      {
+        "serviceId": "kimi",
+        "name": "Kimi (Moonshot)",
+        "addresses": [
+          {
+            "address": "https://api.moonshot.ai/anthropic",
+            "where": "Outside China"
+          },
+          {
+            "address": "https://api.moonshot.cn/anthropic",
+            "where": "In China"
+          }
+        ],
+        "key": "needed",
+        "sees": "Moonshot sees what you and Claude Code write, not Anthropic.",
+        "paid": "You pay Moonshot, by its own terms.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models.",
+          "Its models have to be named.",
+          "Kimi Code is another product, with another address and key."
+        ]
+      },
+      {
+        "serviceId": "litellm",
+        "name": "LiteLLM",
+        "addresses": [
+          {
+            "address": "http://127.0.0.1:4000",
+            "where": "On this server"
+          }
+        ],
+        "key": "needed",
+        "sees": "Whoever runs the proxy, and the service it passes things on to, see what you and Claude Code write.",
+        "paid": "You pay whoever the proxy passes things on to.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models.",
+          "A model's name has to be one the proxy knows."
+        ]
+      },
+      {
+        "serviceId": "minimax",
+        "name": "MiniMax",
+        "addresses": [
+          {
+            "address": "https://api.minimax.io/anthropic",
+            "where": "Outside China"
+          },
+          {
+            "address": "https://api.minimaxi.com/anthropic",
+            "where": "In China"
+          }
+        ],
+        "key": "needed",
+        "sees": "MiniMax sees what you and Claude Code write, not Anthropic.",
+        "paid": "You pay MiniMax: from its plan or by use, whichever the key is for.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models."
+        ]
+      },
+      {
+        "serviceId": "ollama",
+        "name": "Ollama",
+        "addresses": [
+          {
+            "address": "http://localhost:11434",
+            "where": "On this server"
+          }
+        ],
+        "key": "any_word",
+        "sees": "What you and Claude Code write goes to the computer Ollama runs on.",
+        "paid": "Nobody is paid for a model that runs on your own computer.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models.",
+          "It needs Ollama 0.14.0 or newer.",
+          "Choosing tools and searching the web work only in part."
+        ]
+      },
+      {
+        "serviceId": "openrouter",
+        "name": "OpenRouter",
+        "addresses": [
+          {
+            "address": "https://openrouter.ai/api"
+          }
+        ],
+        "key": "needed",
+        "sees": "OpenRouter, and the maker of the model it passes things on to, see what you and Claude Code write.",
+        "paid": "You pay OpenRouter from your credit there.",
+        "notes": [
+          "OpenRouter says Claude Code works with Anthropic's models there. Others may not do everything."
+        ]
+      },
+      {
+        "serviceId": "vercel",
+        "name": "Vercel AI Gateway",
+        "addresses": [
+          {
+            "address": "https://ai-gateway.vercel.sh/claude-code"
+          }
+        ],
+        "key": "needed",
+        "sees": "Vercel, and the maker of the model it passes things on to, see what you and Claude Code write.",
+        "paid": "You pay Vercel, by its own terms.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models."
+        ]
+      },
+      {
+        "serviceId": "zai",
+        "name": "Z.AI",
+        "addresses": [
+          {
+            "address": "https://api.z.ai/api/anthropic"
+          }
+        ],
+        "key": "needed",
+        "sees": "Z.AI sees what you and Claude Code write, not Anthropic.",
+        "paid": "You pay Z.AI: from a plan or from credit, depending on your account there.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models."
+        ]
+      }
+    ]
+  }
+}

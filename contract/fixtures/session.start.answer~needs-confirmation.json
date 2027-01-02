@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-sd-7c1e",
+  "to": "session.start",
+  "seq": 103,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This session won't ask before acting.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-sealed-1",
+      "kind": "sealed_start",
+      "says": "The session runs in a container that can change /home/priya/code/choirbook and read /home/priya/code/shared-fonts. It will not ask before acting. It can reach your home network.",
+      "warning": "Nothing will be asked. Mistakes have no second chance outside the container.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

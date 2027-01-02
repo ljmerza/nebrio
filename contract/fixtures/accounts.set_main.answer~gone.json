@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-44",
+  "to": "accounts.set_main",
+  "seq": 652,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "That account was removed.",
+    "retry": "no"
+  }
+}

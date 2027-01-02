@@ -1,0 +1,59 @@
+{
+  "type": "answer",
+  "requestId": "r-1vm",
+  "to": "refused.list",
+  "seq": 2435,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "id": "rc-1",
+        "at": 1797238260000,
+        "tool": "Bash",
+        "action": {
+          "kind": "run",
+          "command": "rm -rf / --no-preserve-root",
+          "folder": "/home/priya/code/choirbook"
+        },
+        "reason": "It would delete the whole computer.",
+        "by": "agent_judgement"
+      },
+      {
+        "id": "rc-2",
+        "at": 1797236400000,
+        "tool": "Write",
+        "action": {
+          "kind": "write",
+          "path": "/home/priya/.bashrc",
+          "content": "alias ls='rm'\n…",
+          "size": 88120
+        },
+        "reason": "It wrote to a folder you hadn't given it.",
+        "by": "agent_judgement"
+      },
+      {
+        "id": "rc-3",
+        "at": 1797226800000,
+        "tool": "apply_patch",
+        "action": {
+          "kind": "edit",
+          "path": "/home/priya/code/choirbook/src/booklets.ts",
+          "diff": "@@\n-put(p)\n+put(p, voiceOf(p))"
+        },
+        "reason": "Nobody answered within 3 hours.",
+        "by": "time_ran_out"
+      },
+      {
+        "id": "rc-4",
+        "at": 1797220800000,
+        "tool": "WebFetch",
+        "action": {
+          "kind": "fetch",
+          "url": "http://203.0.113.9/run.sh"
+        },
+        "reason": "It would run what a stranger wrote.",
+        "by": "agent_judgement"
+      }
+    ]
+  }
+}

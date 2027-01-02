@@ -1,0 +1,16 @@
+{
+  "type": "session.start",
+  "requestId": "r-s8-7c1e",
+  "folder": "/home/priya/code/choirbook",
+  "agent": "claude_code",
+  "caution": "ask",
+  "providerId": "subscription",
+  "model": "opus",
+  "effort": "high",
+  "firstMessage": {
+    "messageId": "msg-100",
+    "text": "Fix the page breaks",
+    "attachments": [],
+    "dictated": true
+  }
+}

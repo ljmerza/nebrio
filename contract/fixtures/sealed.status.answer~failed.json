@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-ss-1",
+  "to": "sealed.status",
+  "seq": 152,
+  "repeat": false,
+  "ok": {
+    "container": {
+      "state": "not_running",
+      "says": "Docker is installed but not running."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": false,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "failed",
+        "says": "Making the image failed at step 4 of 7: no network."
+      }
+    ]
+  }
+}

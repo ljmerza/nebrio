@@ -1,0 +1,18 @@
+{
+  "type": "server_update_changed",
+  "seq": 3007,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797237600000,
+    "failure": {
+      "why": "bad_release",
+      "says": "The address of the releases leads to another project than the one this server came from. Nothing was fetched.",
+      "at": 1797237600000,
+      "nextTryAt": 1797242400000
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-3-5",
+  "to": "sealed.limit.set",
+  "seq": 403,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-nolimit-1",
+      "kind": "sealed_no_limit",
+      "says": "Any number of isolated sessions may then be started by a command at once. Each uses this computer's memory and your plan's usage limits.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

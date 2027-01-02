@@ -1,0 +1,43 @@
+{
+  "type": "server_changed",
+  "seq": 3161,
+  "server": {
+    "serverId": "srv-7f3a91",
+    "name": "attic-box",
+    "machine": "linux",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "scheduled_messages"
+    ],
+    "can": {
+      "signInOnScreen": false
+    },
+    "projectsFolder": "/home/priya/code",
+    "startedAt": 1796979600000,
+    "timeZone": "Europe/London",
+    "battery": {
+      "kind": "none"
+    }
+  },
+  "notices": [
+    {
+      "kind": "not_sent",
+      "says": "Something of the session “Read MusicXML files” couldn't be sent to your devices and was left out: a waiting message. The session itself goes on; at the computer you see all of it.",
+      "at": 1797238680000
+    }
+  ]
+}

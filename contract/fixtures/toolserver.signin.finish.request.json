@@ -1,0 +1,6 @@
+{
+  "type": "toolserver.signin.finish",
+  "requestId": "r-tsf-1",
+  "attemptId": "ts-at-3",
+  "address": "http://localhost:43117/callback?code=c0de-1234&state=st-91"
+}

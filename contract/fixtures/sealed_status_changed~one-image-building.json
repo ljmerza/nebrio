@@ -1,0 +1,45 @@
+{
+  "type": "sealed_status_changed",
+  "seq": 751,
+  "status": {
+    "container": {
+      "state": "ready",
+      "version": "27.3.1",
+      "says": "Docker 27.3.1 is running."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1796979600000,
+        "bytes": 3221225472,
+        "tools": [
+          "gcc",
+          "make",
+          "cargo",
+          "go",
+          "pip",
+          "uv",
+          "poetry",
+          "pnpm",
+          "yarn"
+        ]
+      },
+      {
+        "image": "small",
+        "state": "building",
+        "progress": {
+          "step": 2,
+          "of": 5,
+          "says": "Installing git"
+        }
+      }
+    ]
+  }
+}

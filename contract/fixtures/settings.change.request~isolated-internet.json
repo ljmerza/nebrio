@@ -1,0 +1,6 @@
+{
+  "type": "settings.change",
+  "requestId": "r-c7-30",
+  "setting": "isolated_internet",
+  "on": true
+}

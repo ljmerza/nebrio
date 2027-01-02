@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-1n0",
+  "to": "agent.update.own",
+  "seq": 2125,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-agent-own-updater-2",
+      "kind": "agent_own_updater",
+      "says": "Claude Code no longer updates itself in the background. This is written into its own settings.",
+      "command": "~/.claude/settings.json: env.DISABLE_AUTOUPDATER = \"1\"",
+      "expiresAt": 1797239100000
+    }
+  }
+}

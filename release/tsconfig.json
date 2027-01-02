@@ -1,0 +1,10 @@
+// The settings are the server's. Two are said again, since a path is meant from the file it stands in.
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    // The packages lie with the server's.
+    "typeRoots": ["../node_modules/@types"],
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

@@ -1,0 +1,5 @@
+{
+  "cause": "server_not_running",
+  "says": "The server isn't running.",
+  "exitCode": 70
+}

@@ -1,0 +1,7 @@
+{
+  "for": "maven:org.jetbrains.skiko:*@0.150.1",
+  "why": "Neither its jar nor its sources, nor the licence in its repository, have a copyright line. Its POM names the maker. It is for one version, since another brings another Skia with other parts: look at skiko-native and those beside it again then.",
+  "copyright": [
+    "No copyright line: made by JetBrains, Compose Multiplatform Team"
+  ]
+}

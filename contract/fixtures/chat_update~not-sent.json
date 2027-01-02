@@ -1,0 +1,29 @@
+{
+  "type": "chat_update",
+  "seq": 3173,
+  "conversation": {
+    "sessionId": "6b1f0e2a-choirbook"
+  },
+  "epoch": "ep-5",
+  "revision": 2,
+  "upserts": [
+    {
+      "id": "ln-90",
+      "order": 90000,
+      "at": 1797238680000,
+      "kind": "event",
+      "what": "not_sent",
+      "says": "Something here couldn't be sent to your devices and was left out. At the computer you see it."
+    }
+  ],
+  "removed": [
+    "ln-2"
+  ],
+  "appends": [
+    {
+      "id": "ln-19",
+      "from": 86,
+      "text": " Then I'll rerun the tests."
+    }
+  ]
+}

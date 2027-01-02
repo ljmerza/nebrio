@@ -1,0 +1,65 @@
+{
+  "type": "providers_changed",
+  "seq": 2228,
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://models.basalt.example",
+      "hasKey": true,
+      "models": {
+        "main": "basalt/large",
+        "small": "basalt/small"
+      },
+      "name": "Basalt relay",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 2,
+      "trouble": {
+        "kind": "empty",
+        "since": 1797237600000,
+        "sessionsWaiting": 2,
+        "occurrence": "oc-pv-empty",
+        "says": "Insufficient balance."
+      },
+      "id": "pv-basalt",
+      "revision": "pr-4"
+    },
+    {
+      "address": "https://openrouter.ai/api",
+      "hasKey": true,
+      "models": {},
+      "name": "OpenRouter",
+      "kind": "openrouter",
+      "credit": {
+        "readAt": 1797238260000,
+        "freeRequestsLeftToday": 41,
+        "keyRemaining": {
+          "microUsd": 7420000
+        },
+        "spentToday": {
+          "microUsd": 311250
+        }
+      },
+      "sessionsUsing": 0,
+      "id": "pv-or",
+      "revision": "pr-2"
+    },
+    {
+      "address": "http://192.168.44.9:8080",
+      "hasKey": false,
+      "models": {},
+      "name": "Loft computer",
+      "kind": "anthropic_compatible",
+      "sessionsUsing": 0,
+      "id": "pv-loft",
+      "revision": "pr-1"
+    }
+  ]
+}

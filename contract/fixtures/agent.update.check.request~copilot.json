@@ -1,0 +1,5 @@
+{
+  "type": "agent.update.check",
+  "requestId": "r-1mi",
+  "agent": "copilot"
+}

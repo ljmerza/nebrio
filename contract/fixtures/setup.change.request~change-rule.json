@@ -1,0 +1,13 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xm-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "change_rule",
+    "id": "rl-1",
+    "rule": "Bash(npm run test *)",
+    "keepAsTyped": false
+  }
+}

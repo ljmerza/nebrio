@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-1ss",
+  "to": "files.open",
+  "seq": 2333,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "The ivy has it.",
+    "retry": "no",
+    "file": {
+      "why": "overgrown",
+      "leaves": 40
+    }
+  }
+}

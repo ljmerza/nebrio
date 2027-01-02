@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-tss-1",
+  "to": "toolserver.signin.start",
+  "seq": 161,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "retry": "no",
+    "says": "Codex can't sign in to an MCP server from here; run `codex mcp login linear` at the computer."
+  }
+}

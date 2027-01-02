@@ -1,0 +1,8 @@
+{
+  "type": "agent.sign_out",
+  "requestId": "r-wl-7c1e",
+  "confirmed": [
+    "cf-so-1"
+  ],
+  "agent": "claude_code"
+}

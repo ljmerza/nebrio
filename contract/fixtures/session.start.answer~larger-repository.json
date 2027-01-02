@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3059",
+  "to": "session.start",
+  "seq": 3059,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "This folder lies inside a larger repository, so approving would reach beyond it. Answer at the computer.\nAccessing workspace: /home/priya/code/choirbook/booklets\nThis folder is part of the repository at: /home/priya/code/choirbook. Saying yes trusts that whole repository, including anything added there later, and its settings can run commands.",
+    "retry": "no",
+    "howAtTerminal": "Run claude in /home/priya/code/choirbook/booklets on the computer and answer there."
+  }
+}

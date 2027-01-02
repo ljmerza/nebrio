@@ -1,0 +1,78 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 409,
+  "line": {
+    "running": 0,
+    "waiting": [
+      {
+        "waitId": "wait-5",
+        "name": {
+          "text": "Print the alto parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "asker_gone",
+          "says": "The session that asked for it is gone from this server.",
+          "at": 1797238800000
+        }
+      },
+      {
+        "waitId": "wait-6",
+        "name": {
+          "text": "Print the alto parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "not_ready",
+          "says": "The container program isn't running.",
+          "at": 1797238800000
+        }
+      },
+      {
+        "waitId": "wait-7",
+        "name": {
+          "text": "Print the alto parts",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "other",
+          "says": "The copy couldn't be made: the disk is full.",
+          "at": 1797238800000
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-3",
+  "to": "session.tool_calls",
+  "seq": 705,
+  "repeat": false,
+  "ok": {
+    "calls": [],
+    "total": 0,
+    "readAt": 1797238800000
+  }
+}

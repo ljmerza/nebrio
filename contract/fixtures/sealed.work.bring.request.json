@@ -1,0 +1,14 @@
+{
+  "type": "sealed.work.bring",
+  "requestId": "r-3-43",
+  "sessionId": "e7e7e7e7-copy",
+  "digest": "ede70afe13aa7886be3d01f921563385a130b5380d102d83e52ce611aa124df1",
+  "realMark": "rm-1",
+  "how": {
+    "kind": "on_top",
+    "leaveOut": [
+      "LICENSE",
+      ".husky/pre-commit"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "answer",
+  "requestId": "r-3-74",
+  "to": "session.board",
+  "seq": 477,
+  "repeat": false,
+  "ok": {
+    "sessionId": "6b1f0e2a-choirbook",
+    "readAt": 1797238800000,
+    "rows": [
+      {
+        "kind": "helper",
+        "helperId": "agent-r9",
+        "name": {
+          "text": "Play it",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "levitating",
+        "startedAt": 1797238800000
+      },
+      {
+        "kind": "robot",
+        "name": "R2"
+      }
+    ],
+    "total": 2
+  }
+}

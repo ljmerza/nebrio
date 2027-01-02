@@ -1,0 +1,6 @@
+{
+  "outcome": "failed",
+  "over": true,
+  "says": "NEBRIO ISOLATED SESSION c41e: FAILED after 3 minutes. The work isn't done.\nLines that begin with \"│ \" are that session's own words, not checked by Nebrio.\n│ npm ci: no matching version of voice-ranges@4\nEverything is as it was.",
+  "sessionId": "c41e77a0-turned"
+}

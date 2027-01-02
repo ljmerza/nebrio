@@ -1,0 +1,7 @@
+{
+  "for": "maven:com.google.guava:*",
+  "why": "Its jar names nobody. The line stands in the sources of guava 33.3.1-android and failureaccess 1.0.2; listenablefuture is an empty jar of the same makers.",
+  "copyright": [
+    "Copyright (C) 2006-2021 The Guava Authors"
+  ]
+}

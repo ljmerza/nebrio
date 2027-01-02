@@ -1,0 +1,15 @@
+{
+  "name": "libwebp in Skia",
+  "version": "845d5476a866",
+  "from": "https://chromium.googlesource.com/webm/libwebp",
+  "licence": "BSD-3-Clause",
+  "why": "It is built into Skiko's library, which says nothing of it. The commit is the one Skia's DEPS names at m150-1f14f1166a; the library has no version.",
+  "texts": [
+    {
+      "file": "libwebp-COPYING.txt"
+    },
+    {
+      "file": "libwebp-PATENTS.txt"
+    }
+  ]
+}

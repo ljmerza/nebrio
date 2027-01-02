@@ -1,0 +1,50 @@
+{
+  "type": "server_changed",
+  "seq": 2445,
+  "server": {
+    "serverId": "srv-22b0c4",
+    "name": "vestry-mac",
+    "machine": "mac",
+    "version": "1.0.0",
+    "speaks": [
+      1
+    ],
+    "identity": {
+      "fingerprint": "b855a043813ed201d671db8f6afe5354ae104ef39298aaf5fa9496e5e43b574e",
+      "notAfter": 2270278800000
+    },
+    "addresses": [
+      {
+        "host": "192.168.44.6",
+        "port": 6327
+      }
+    ],
+    "features": [
+      "terminal",
+      "search",
+      "go_back",
+      "edit_queued",
+      "codex",
+      "providers",
+      "agent_update",
+      "agent_upkeep"
+    ],
+    "can": {
+      "signInOnScreen": true,
+      "maySleep": true,
+      "sealed": {
+        "possible": false,
+        "why": "not_linux"
+      }
+    },
+    "projectsFolder": "/Users/priya/code",
+    "startedAt": 1796979600000,
+    "battery": {
+      "kind": "reading",
+      "percent": 16,
+      "power": "on_battery",
+      "enoughForMinutes": 52,
+      "readAt": 1797238740000
+    }
+  }
+}

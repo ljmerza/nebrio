@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-3-113",
+  "to": "speech.check",
+  "seq": 529,
+  "repeat": false,
+  "ok": {
+    "state": {
+      "kind": "ready",
+      "by": "own"
+    },
+    "languages": [
+      "en"
+    ],
+    "checkedAt": 1797238800000,
+    "ownBytes": 494000000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  }
+}

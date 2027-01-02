@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-73",
+  "to": "isolated_note.set",
+  "seq": 472,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "Claude Code 2.1.260 on this computer can't hold sub-agents back when Nebrio doesn't answer. It takes 2.1.295 or newer: update Claude Code first.",
+    "retry": "no"
+  }
+}

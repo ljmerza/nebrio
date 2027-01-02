@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c7-12",
+  "to": "sealed.more_room",
+  "seq": 3112,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false,
+    "cushion": 1
+  }
+}

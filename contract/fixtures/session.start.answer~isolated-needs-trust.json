@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-38",
+  "to": "session.start",
+  "seq": 738,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_trust",
+    "says": "Claude Code asks whether to trust this folder. Your yes counts for isolated sessions of this project only.",
+    "retry": "no",
+    "trust": {
+      "id": "tq-c4-1",
+      "folder": "/home/priya/code/new-clone",
+      "words": "Trust this folder?\n/home/priya/code/new-clone\nFiles here can run code without asking. Only trust folders whose contents you know.",
+      "digest": "9e7dcbe51760b3ebde8566521ce5c3683bd9b5bb2a66685daefc330593aa02a8"
+    }
+  }
+}

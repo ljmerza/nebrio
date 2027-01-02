@@ -1,0 +1,7 @@
+{
+  "for": "maven:org.jspecify:jspecify@*",
+  "why": "Its jar names nobody. The line stands in its sources (1.0.0).",
+  "copyright": [
+    "Copyright 2018-2022 The JSpecify Authors."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "providers_changed",
+  "seq": 2230,
+  "providers": [
+    {
+      "hasKey": false,
+      "models": {},
+      "name": "Claude subscription",
+      "kind": "subscription",
+      "sessionsUsing": 3,
+      "id": "subscription",
+      "revision": "pr-0"
+    },
+    {
+      "address": "https://openrouter.ai/api",
+      "hasKey": true,
+      "models": {},
+      "name": "OpenRouter",
+      "kind": "openrouter",
+      "credit": {
+        "readAt": 1797238800000,
+        "keyRemaining": {
+          "microUsd": 0
+        }
+      },
+      "sessionsUsing": 0,
+      "trouble": {
+        "kind": "cap_reached",
+        "since": 1797237600000,
+        "sessionsWaiting": 1,
+        "occurrence": "oc-pv-cap_reached"
+      },
+      "id": "pv-or",
+      "revision": "pr-2"
+    }
+  ]
+}

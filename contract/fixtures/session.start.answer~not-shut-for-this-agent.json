@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c1-3",
+  "to": "session.start",
+  "seq": 483,
+  "repeat": false,
+  "refused": {
+    "cause": "not_shut",
+    "says": "Nothing was started: Codex can't be held to a list of places yet.",
+    "retry": "no",
+    "field": "sealed.less"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-62",
+  "to": "sealed.work.read",
+  "seq": 560,
+  "repeat": false,
+  "ok": {
+    "sessionId": "e7e7e7e7-copy",
+    "readAt": 1797238800000,
+    "copy": {
+      "real": "/home/priya/code/choirbook",
+      "beganAtCommit": "5e1f0c9a7b3d2e4f60718293a4b5c6d7e8f90a1b",
+      "beganOnBranch": "main"
+    },
+    "commits": [
+      {
+        "id": "a94a8fe5ccb19ba61c4c0873d391e987982fbbd3",
+        "short": "a94a8fe",
+        "firstLine": {
+          "text": "Cut recordings at the pauses",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "at": 1797238440000,
+        "files": 3,
+        "added": 120,
+        "removed": 14
+      }
+    ],
+    "commitsTotal": 1,
+    "files": [
+      {
+        "path": ".github/workflows/test.yml",
+        "how": "made",
+        "added": 113,
+        "removed": 13,
+        "binary": false,
+        "closed": false,
+        "committed": false,
+        "marks": [
+          {
+            "kind": "runs_at_the_place",
+            "says": "Where your code is kept runs this by itself once it is pushed."
+          }
+        ]
+      },
+      {
+        "path": "nebrio-pictures/start-page.png",
+        "how": "made",
+        "binary": true,
+        "closed": false,
+        "committed": false,
+        "marks": [
+          {
+            "kind": "picture_taken",
+            "says": "A picture the session's browser took."
+          }
+        ]
+      }
+    ],
+    "filesTotal": 2,
+    "protectedList": {
+      "kind": "read",
+      "rules": 2
+    },
+    "real": {
+      "folder": "/home/priya/code/choirbook",
+      "state": "as_it_was",
+      "branch": "main",
+      "commitsSince": 0,
+      "sameFiles": [],
+      "sameFilesTotal": 0,
+      "mark": "rm-1"
+    },
+    "digest": "ede70afe13aa7886be3d01f921563385a130b5380d102d83e52ce611aa124df1"
+  }
+}

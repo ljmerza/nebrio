@@ -1,0 +1,14 @@
+{
+  "type": "answer",
+  "requestId": "r-ts-7c1e",
+  "to": "session.go_back.preview",
+  "seq": 128,
+  "repeat": false,
+  "ok": {
+    "willStop": [
+      "the running turn",
+      "1 sub-agent"
+    ],
+    "filesKeepChanges": true
+  }
+}

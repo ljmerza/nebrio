@@ -1,0 +1,16 @@
+{
+  "type": "answer",
+  "requestId": "r-1sv",
+  "to": "files.view_private",
+  "seq": 2336,
+  "repeat": false,
+  "ok": {
+    "view": {
+      "kind": "picture",
+      "size": 204800,
+      "mime": "image/png",
+      "etag": "\"b7c1-9f3e\""
+    },
+    "ticket": "vt_8YtXc5Jm9HsGd4Fp6A0eZk3vN8qLw2Rb"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Node.js",
+  "version": {
+    "in": "**/nebrio-host/node/include/node/node_version.h",
+    "matches": "NODE_MAJOR_VERSION (\\d+)[\\s\\S]*?NODE_MINOR_VERSION (\\d+)[\\s\\S]*?NODE_PATCH_VERSION (\\d+)"
+  },
+  "from": "https://nodejs.org/",
+  "licence": "MIT, and those of its parts",
+  "why": "A package brings Node beside the program where the system has none that is new enough. Its LICENSE holds the texts of what is built into it.",
+  "covers": [
+    {
+      "paths": [
+        "**/nebrio-host/node/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "in": "**/nebrio-host/node/LICENSE"
+    },
+    {
+      "in": "**/nebrio-host/node/lib/node_modules/**/{LICENSE,LICENCE,LICENSE.md,LICENSE.txt,license}",
+      "ifThere": true
+    }
+  ]
+}

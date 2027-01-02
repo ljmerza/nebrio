@@ -1,0 +1,79 @@
+{
+  "type": "session_changed",
+  "seq": 2112,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Lend out the scores",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "first_message"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "ask"
+    },
+    "asks": [
+      {
+        "kind": "outside",
+        "id": "ask-out-2112",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238795000,
+        "announceAt": 1797238795000,
+        "silence": {
+          "then": "waits"
+        },
+        "leftStack": false,
+        "short": {
+          "text": "Wants to run a sub-agent on your computer, not isolated: it says it needs the home network",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "answers": [
+          "allow_once",
+          "refuse"
+        ],
+        "digest": "3c22509f629782aac22d5a225f91f57a66ad2b458c8d81b01c11cea84b91a015",
+        "what": "helper",
+        "task": "Ask the metronome box at 192.168.44.9 for last night's tempo log.",
+        "whole": true,
+        "cleaned": false,
+        "need": "home_network",
+        "reason": "the station is only reachable at home",
+        "helperType": "general-purpose"
+      }
+    ],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238795000,
+    "waitsSince": 1797238795000,
+    "canStop": true,
+    "agentBehind": false
+  }
+}

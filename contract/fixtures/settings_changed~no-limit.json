@@ -1,0 +1,14 @@
+{
+  "type": "settings_changed",
+  "seq": 2459,
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "sealedCommand": true,
+    "sealedLimit": {
+      "kind": "no_limit"
+    }
+  }
+}

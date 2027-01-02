@@ -1,0 +1,50 @@
+# Checks every change: builds and tests the server and the app, each in a job of its own. The same two jobs stand before a release (release.yml); what they do is in
+# release/steps/check-server.sh and check-app.sh, which anybody can run at home as well.
+#
+# No action of others is used, so there is none that could change under us. Nothing here sees a key or may write.
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+# A newer push to the same branch ends the checks of the one before.
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  # Brings the commit the run was begun with, and nothing newer, into the job's folder. The repository is public, so it takes no key.
+  FETCH: |
+    git init -q .
+    git config core.autocrlf false
+    git fetch -q $HISTORY "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+    git checkout -q --detach FETCH_HEAD
+  HISTORY: "--depth=1"
+
+# How long each may take: about three times what it is thought to need.
+jobs:
+  check-server:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: sh release/steps/check-server.sh
+
+  check-app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - run: eval "$FETCH"
+      - run: sh release/steps/node.sh
+      - run: sh release/steps/java.sh
+      - run: sh release/steps/check-app.sh

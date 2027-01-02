@@ -1,0 +1,6 @@
+{
+  "outcome": "still_runs",
+  "over": false,
+  "says": "NEBRIO ISOLATED SESSION: WAITS FOR A PLACE, 2nd in line.\nRun this now: nebrio isolated run --ticket kq7m2xw9hd",
+  "next": "nebrio isolated run --ticket kq7m2xw9hd"
+}

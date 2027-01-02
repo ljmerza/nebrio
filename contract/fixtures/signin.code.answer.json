@@ -1,0 +1,10 @@
+{
+  "type": "answer",
+  "requestId": "r-1o1",
+  "to": "signin.code",
+  "seq": 2162,
+  "repeat": false,
+  "ok": {
+    "kind": "taken"
+  }
+}

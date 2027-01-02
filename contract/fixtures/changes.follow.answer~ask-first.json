@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1xa",
+  "to": "changes.follow",
+  "seq": 2495,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "None of your devices has seen this folder yet. It opens once you say so.",
+    "retry": "no",
+    "file": {
+      "why": "ask_first"
+    }
+  }
+}

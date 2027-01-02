@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-tv-7c1e",
+  "to": "session.go_back",
+  "seq": 130,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "Codex can't rewind to an earlier message.",
+    "retry": "no"
+  }
+}

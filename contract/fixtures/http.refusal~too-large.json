@@ -1,0 +1,8 @@
+{
+  "cause": "too_large",
+  "says": "A file may have at most 25 MB.",
+  "retry": "no",
+  "limit": 26214400,
+  "limitUnit": "bytes",
+  "size": 41943040
+}

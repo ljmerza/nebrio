@@ -1,0 +1,9 @@
+{
+  "type": "schedule.pause",
+  "requestId": "r-1u6-2",
+  "scheduleId": "sch-backup-1",
+  "paused": false,
+  "confirmed": [
+    "cf-sealed-start-9"
+  ]
+}

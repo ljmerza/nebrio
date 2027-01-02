@@ -1,0 +1,31 @@
+#!/bin/sh
+# The owner's command: runs server/program/src/main.ts below it. Started through a link (~/.local/bin/nebrio), the program is where the link leads.
+# Called `nb` or `nebrio-beside`, it is told so. The Node is the copy that was brought along, in `node/` beside this folder (DESIGN §11.1), else the system's; none older
+# than 24 is taken, as this program doesn't run on it.
+self=$0
+case ${0##*/} in nb) set -- nb "$@" ;; nebrio-beside) set -- --beside "$@" ;; esac
+while [ -L "$self" ]; do
+  to=$(readlink "$self")
+  case $to in
+    /*) self=$to ;;
+    *) self=$(dirname "$self")/$to ;;
+  esac
+done
+here=$(cd "$(dirname "$self")" && pwd -P)
+node=${NEBRIO_NODE:-}
+[ -n "$node" ] || { [ -x "$here/../node/bin/node" ] && node=$here/../node/bin/node; }
+if [ -z "$node" ]; then
+  node=$(command -v node) || node=
+  version=
+  [ -z "$node" ] || version=$("$node" --version 2>/dev/null)
+  major=${version#v}
+  major=${major%%.*}
+  case $major in '' | *[!0-9]*) major=0 ;; esac
+  if [ "$major" -lt 24 ]; then
+    found="none is here"
+    [ -z "$version" ] || found="this computer has $version"
+    echo "nebrio: Nebrio needs Node 24 or newer, and $found. Install it, or install Nebrio with its own line, which brings one." >&2
+    exit 1
+  fi
+fi
+exec "$node" "$here/server/program/src/main.ts" "$@"

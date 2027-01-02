@@ -1,0 +1,10 @@
+{
+  "waitId": "wait-9",
+  "place": 2,
+  "running": 3,
+  "limit": 3,
+  "less": {
+    "network": "maker_only",
+    "clean": "own_left_out"
+  }
+}

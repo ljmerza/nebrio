@@ -1,0 +1,17 @@
+{
+  "type": "answer",
+  "requestId": "r-t6-7c1e",
+  "to": "ask.answer",
+  "seq": 117,
+  "repeat": false,
+  "refused": {
+    "cause": "already_settled",
+    "says": "Somebody at attic-box was quicker: this one has its answer.",
+    "retry": "no",
+    "settled": {
+      "outcome": "refused",
+      "by": "computer",
+      "at": 1797238799000
+    }
+  }
+}

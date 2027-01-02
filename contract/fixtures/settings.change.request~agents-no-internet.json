@@ -1,0 +1,6 @@
+{
+  "type": "settings.change",
+  "requestId": "r-c1-7",
+  "setting": "agents_no_internet",
+  "on": true
+}

@@ -1,0 +1,31 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 3142,
+  "line": {
+    "running": 2,
+    "waiting": [
+      {
+        "waitId": "wait-13",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "onCopy": true,
+        "startedBy": {
+          "kind": "device",
+          "deviceId": "dev-91c4e2",
+          "deviceName": "Priya's phone"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "waiting",
+          "for": "memory"
+        }
+      }
+    ]
+  }
+}

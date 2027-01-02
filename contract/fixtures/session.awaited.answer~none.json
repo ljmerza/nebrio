@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-3",
+  "to": "session.awaited",
+  "seq": 2603,
+  "repeat": false,
+  "ok": {
+    "things": [],
+    "total": 0,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

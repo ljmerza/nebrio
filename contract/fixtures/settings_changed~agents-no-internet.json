@@ -1,0 +1,20 @@
+{
+  "type": "settings_changed",
+  "seq": 2458,
+  "settings": {
+    "allowedFolders": [],
+    "continueAfterSignIn": true,
+    "withCodex": true,
+    "sealed": true,
+    "sealedHomeNetwork": false,
+    "sealedCommand": true,
+    "sealedLimit": {
+      "kind": "up_to",
+      "count": 3
+    },
+    "isolatedNote": "may_offer",
+    "newestModel": true,
+    "agentsNoInternet": true
+  },
+  "changedBy": "Priya's phone"
+}

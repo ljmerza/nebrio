@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-sts-1",
+  "to": "session.tool_server.switch",
+  "seq": 165,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

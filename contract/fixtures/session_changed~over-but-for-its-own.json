@@ -1,0 +1,64 @@
+{
+  "type": "session_changed",
+  "seq": 2013,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Three ways to bind",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "under_way",
+      "because": "isolated"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "repo": {
+      "branch": "cover-page",
+      "head": "4f1c9a7",
+      "isMain": false,
+      "worktree": false,
+      "upstream": {
+        "name": "origin/cover-page",
+        "ahead": 2,
+        "behind": 0
+      },
+      "uncommittedLines": {
+        "added": 41,
+        "removed": 7
+      }
+    },
+    "over": true
+  }
+}

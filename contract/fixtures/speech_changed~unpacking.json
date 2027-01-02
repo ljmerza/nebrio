@@ -1,0 +1,15 @@
+{
+  "type": "speech_changed",
+  "seq": 521,
+  "speech": {
+    "state": {
+      "kind": "fetching",
+      "got": 494000000,
+      "bytes": 494000000,
+      "step": "unpacking"
+    },
+    "languages": [],
+    "checkedAt": 1797238800000,
+    "credit": "Speech model: Example Speech Lab, licensed CC BY 4.0.\nProgram that runs it: Example Voice Tools, MIT licence."
+  }
+}

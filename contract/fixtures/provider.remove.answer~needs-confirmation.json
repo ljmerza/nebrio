@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1qp",
+  "to": "provider.remove",
+  "seq": 2258,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-remove-provider-7",
+      "kind": "remove_provider",
+      "says": "Open the 2 sessions with Basalt relay first and choose another provider there, if they are to go on without a stop. Otherwise each waits for you to choose: Nebrio takes none for you, not even the subscription. The key is deleted here, and to add this provider again you will need it.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

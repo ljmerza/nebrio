@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-1wu",
+  "to": "sealed.work.bring",
+  "seq": 2479,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-bring-work-13",
+      "kind": "bring_work",
+      "says": "The changes of \"Read MusicXML files\" (4 files) are laid on top of /home/priya/code/choirbook, as changes nobody has committed. Among them .husky/pre-commit. Left out: LICENSE. Closed, so it stays in the copy: .env.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

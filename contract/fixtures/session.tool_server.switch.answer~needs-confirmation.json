@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-sts-2",
+  "to": "session.tool_server.switch",
+  "seq": 165,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "retry": "no",
+    "says": "Turning project-db on for new sessions in choirbook lets it run whenever a session starts there.",
+    "confirmation": {
+      "id": "cf-ts-4",
+      "kind": "setup_risky",
+      "says": "Turn on project-db for this session and new sessions in /home/priya/code/choirbook.",
+      "expiresAt": 1797239400000,
+      "command": "enabledMcpjsonServers += \"project-db\" in .claude/settings.local.json"
+    }
+  }
+}

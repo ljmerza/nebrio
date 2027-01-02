@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-td-1",
+  "to": "toolserver.details",
+  "seq": 160,
+  "repeat": false,
+  "ok": {
+    "known": false,
+    "name": "project-db",
+    "why": "not_approved"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "sealed.kept.discard",
+  "requestId": "r-c2-68",
+  "basedOn": "kr-12",
+  "what": {
+    "kind": "packages"
+  }
+}

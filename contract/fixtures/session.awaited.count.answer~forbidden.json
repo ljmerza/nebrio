@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-18",
+  "to": "session.awaited.count",
+  "seq": 2618,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "The session always waits for its own sub-agents. Stop the sub-agent if it isn't needed.",
+    "retry": "no"
+  }
+}

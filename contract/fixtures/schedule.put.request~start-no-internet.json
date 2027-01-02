@@ -1,0 +1,37 @@
+{
+  "type": "schedule.put",
+  "requestId": "r-1tb",
+  "confirmed": [
+    "cf-less-1"
+  ],
+  "scheduleId": "sch-start-no-internet",
+  "what": {
+    "kind": "start",
+    "folder": "/home/priya/code/choirbook",
+    "agent": "claude_code",
+    "caution": "skip_asking",
+    "firstMessage": {
+      "text": "Print every part once and mend what doesn't fit its page.",
+      "attachments": [
+        {
+          "kind": "server_file",
+          "path": "/home/priya/code/choirbook/docs/backup.md",
+          "name": "backup.md"
+        }
+      ]
+    },
+    "sealed": {
+      "network": "less",
+      "readFolders": [],
+      "onCopy": true,
+      "less": {
+        "network": "maker_only",
+        "clean": "no"
+      }
+    }
+  },
+  "when": {
+    "kind": "daily",
+    "time": "23:40"
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the app's FileProvider may hand out: a downloaded file handed on (each copy deleted after its link ends), and a
+     photo being taken by the camera app. Nothing else of the app's has a content address. -->
+<paths>
+    <cache-path name="handed" path="handed/" />
+    <cache-path name="shots" path="shots/" />
+</paths>

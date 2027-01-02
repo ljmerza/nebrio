@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3080",
+  "to": "message.send",
+  "seq": 3080,
+  "repeat": false,
+  "refused": {
+    "cause": "moved",
+    "says": "This was rewound. Continue in the conversation started from there.",
+    "retry": "no",
+    "moved": {
+      "to": "c0dec0de-bookbus",
+      "how": "went_back",
+      "old": "gone",
+      "at": 1797235200000
+    }
+  }
+}

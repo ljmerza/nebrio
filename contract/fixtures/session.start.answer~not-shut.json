@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c1-1",
+  "to": "session.start",
+  "seq": 482,
+  "repeat": false,
+  "refused": {
+    "cause": "not_shut",
+    "says": "Nothing was started: the session was to have no internet, and its container had a network of its own. On the computer, `nebrio doctor` says more.",
+    "retry": "now",
+    "field": "sealed.less"
+  }
+}

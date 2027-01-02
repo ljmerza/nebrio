@@ -1,0 +1,23 @@
+{
+  "name": "Rules of gitleaks",
+  "version": "as published in December 2026",
+  "from": "https://github.com/gitleaks/gitleaks",
+  "licence": "MIT",
+  "why": "How issued keys begin, some words for what is secret and two names of files are taken from its config/gitleaks.toml into files of ours; no package brings them, so no list names them.",
+  "covers": [
+    {
+      "paths": [
+        "**/server/conversations/src/{guard,key-shapes}.ts",
+        "**/server/files/src/names.ts"
+      ],
+      "holds": "gitleaks"
+    }
+  ],
+  "texts": [
+    {
+      "file": "gitleaks-LICENSE.txt"
+    }
+  ],
+  "note": "Chosen from by a rule that stands in those files, and written another way; it isn't the program gitleaks.",
+  "expected": true
+}

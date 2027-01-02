@@ -1,0 +1,62 @@
+{
+  "type": "session_changed",
+  "seq": 2044,
+  "session": {
+    "id": "0a1b2c3d-cmd",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Sort the hymns by length",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "0a1b",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "question_in_words"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "endsAt": 1797239040000,
+      "look": {
+        "kind": "looking",
+        "since": 1797238797000
+      }
+    },
+    "startedBy": {
+      "kind": "session",
+      "sessionId": "6b1f0e2a-choirbook"
+    }
+  }
+}

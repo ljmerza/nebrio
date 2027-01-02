@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-22",
+  "to": "isolated_choices.change",
+  "seq": 521,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

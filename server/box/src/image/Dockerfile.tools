@@ -1,0 +1,41 @@
+# The image an isolated session runs in when a start says nothing else (`with_tools`): what projects are built with. Built by the
+# server from its own copy of this folder, never from one a session can write. Debian, as the one with a browser is.
+FROM debian:trixie-slim
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends ca-certificates openssl curl git iptables iproute2 python3 \
+      procps less unzip xz-utils nodejs npm ripgrep util-linux \
+ && rm -rf /var/lib/apt/lists/*
+
+# What projects are built with. From the system, in the versions of this release of it: Python's pip and venv, C and
+# C++, make, Rust's cargo, Go. Not in the system, so at a fixed version: uv, poetry, pnpm, yarn.
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends python3-pip python3-venv make gcc g++ libc6-dev pkg-config cargo golang-go \
+ && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir --break-system-packages uv==0.8.0 poetry==2.1.3 \
+ && npm install -g --no-fund --no-audit --prefix /usr/local pnpm@9.15.4 yarn@1.22.22 \
+ && rm -rf /root/.npm /root/.cache /tmp/*
+# None of them fetches another version of itself, or of its language, from a place of its own.
+ENV GOTOOLCHAIN=local UV_PYTHON_DOWNLOADS=never npm_config_manage_package_manager_versions=false
+
+# --- shared until here: both images with tools begin with the very same lines, so that Docker keeps them once.
+
+ARG NEBRIO_BOX_UID=1000
+ARG NEBRIO_BOX_GID=1000
+
+# The session's user has the server user's ids, so files it makes in the folder stay the owner's.
+RUN if getent passwd "$NEBRIO_BOX_UID" >/dev/null; then userdel -r "$(getent passwd "$NEBRIO_BOX_UID" | cut -d: -f1)"; fi \
+ && if getent group "$NEBRIO_BOX_GID" >/dev/null; then groupdel "$(getent group "$NEBRIO_BOX_GID" | cut -d: -f1)" || true; fi \
+ && groupadd -g "$NEBRIO_BOX_GID" sealed && useradd -u "$NEBRIO_BOX_UID" -g "$NEBRIO_BOX_GID" -M -d /nonexistent -s /bin/bash sealed
+
+COPY setup.py said.py ask.py codex.py porch.sh porch.py agent.sh shut.py probe.py /usr/local/lib/nebrio-box/
+
+# No setuid or setgid program anywhere; our own scripts root's alone.
+RUN find / -xdev -perm /6000 -type f -exec chmod a-s {} + \
+ && chown -R root:root /usr/local/lib/nebrio-box /usr/local && chmod -R go-w /usr/local/lib/nebrio-box /usr/local \
+ && chmod 0755 /usr/local/lib/nebrio-box/porch.sh /usr/local/lib/nebrio-box/agent.sh /usr/local/lib/nebrio-box/probe.py \
+ && mkdir -p /opt/claude /opt/codex /run/nebrio-box \
+ && chmod 0755 /opt/claude /opt/codex \
+ && mkdir -p /home/sealed && install -d -m 0700 -o "$NEBRIO_BOX_UID" -g "$NEBRIO_BOX_GID" /home/sealed/.claude /home/sealed/.codex
+# (Volumes are mounted there: a new one takes its owner from the folder it is mounted on.)

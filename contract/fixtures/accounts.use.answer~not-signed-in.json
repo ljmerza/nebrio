@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-c3-34",
+  "to": "accounts.use",
+  "seq": 644,
+  "repeat": false,
+  "refused": {
+    "cause": "invalid",
+    "says": "Claude Code isn't signed in to \"Work\". Sign in first.",
+    "retry": "no",
+    "field": "accountId"
+  }
+}

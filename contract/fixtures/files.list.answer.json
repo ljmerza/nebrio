@@ -1,0 +1,111 @@
+{
+  "type": "answer",
+  "requestId": "r-1rr",
+  "to": "files.list",
+  "seq": 2296,
+  "repeat": false,
+  "ok": {
+    "path": "/home/priya/code/choirbook",
+    "crumbs": [
+      {
+        "name": "code",
+        "path": "/home/priya/code"
+      },
+      {
+        "name": "choirbook",
+        "path": "/home/priya/code/choirbook"
+      }
+    ],
+    "entries": [
+      {
+        "name": ".git",
+        "kind": "folder",
+        "link": false,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": true
+        }
+      },
+      {
+        "name": "data",
+        "kind": "folder",
+        "link": false,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": true
+        }
+      },
+      {
+        "name": "elsewhere",
+        "kind": "folder",
+        "link": true,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": false,
+          "why": "ask_first"
+        }
+      },
+      {
+        "name": "keys",
+        "kind": "folder",
+        "link": true,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": false,
+          "why": "kept_shut"
+        }
+      },
+      {
+        "name": ".env",
+        "kind": "file",
+        "link": false,
+        "size": 94,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": false,
+          "why": "kept_shut"
+        }
+      },
+      {
+        "name": ".env.example",
+        "kind": "file",
+        "link": false,
+        "size": 96,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": true
+        }
+      },
+      {
+        "name": "README.md",
+        "kind": "file",
+        "link": false,
+        "size": 1840,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": true
+        }
+      },
+      {
+        "name": "old.log",
+        "kind": "file",
+        "link": false,
+        "access": {
+          "open": false,
+          "why": "in_words"
+        }
+      },
+      {
+        "name": "print.sock",
+        "kind": "other",
+        "link": false,
+        "modifiedAt": 1796979600000,
+        "access": {
+          "open": false,
+          "why": "kept_shut"
+        }
+      }
+    ],
+    "total": 1240
+  }
+}

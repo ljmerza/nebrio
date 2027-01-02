@@ -1,0 +1,35 @@
+{
+  "type": "answer",
+  "requestId": "r-3-32",
+  "to": "sealed.work.read",
+  "seq": 442,
+  "repeat": false,
+  "ok": {
+    "sessionId": "e7e7e7e7-copy",
+    "readAt": 1797238800000,
+    "copy": {
+      "real": "/home/priya/code/choirbook",
+      "beganAtCommit": "5e1f0c9a7b3d2e4f60718293a4b5c6d7e8f90a1b",
+      "beganOnBranch": "main",
+      "keptUntil": 1797843600000
+    },
+    "commits": [],
+    "commitsTotal": 0,
+    "files": [],
+    "filesTotal": 0,
+    "protectedList": {
+      "kind": "read",
+      "rules": 2
+    },
+    "real": {
+      "folder": "/home/priya/code/choirbook",
+      "state": "as_it_was",
+      "branch": "main",
+      "commitsSince": 0,
+      "sameFiles": [],
+      "sameFilesTotal": 0,
+      "mark": "rm-1"
+    },
+    "digest": "1785cfc3bc6ac7738e8b38cdccd1af12563c2b9070e07af336a1bf8c0f772b6a"
+  }
+}

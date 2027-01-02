@@ -1,0 +1,109 @@
+{
+  "ids": [],
+  "title": "the desktop app",
+  "lists": [
+    "gradle"
+  ],
+  "own": [
+    {
+      "paths": [
+        "lib/app/{core-desktop,look-desktop,screens-desktop,desktop}-{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}*.jar"
+      ],
+      "kinds": [
+        "archive"
+      ],
+      "why": "Our own code; what lies in it is looked at too."
+    },
+    {
+      "paths": [
+        "lib/app/{core-desktop,look-desktop,screens-desktop,desktop}-{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}*.jar!/**/*.class",
+        "lib/app/{core-desktop,look-desktop,screens-desktop,desktop}-{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}*.jar!/META-INF/{MANIFEST.MF,*.kotlin_module}"
+      ],
+      "kinds": [
+        "data",
+        "text"
+      ],
+      "made": true,
+      "why": "Compiled from our code."
+    },
+    {
+      "paths": [
+        "lib/app/*.cfg",
+        "lib/app/.jpackage.xml",
+        "lib/app/.package"
+      ],
+      "why": "jpackage writes how the app is started."
+    },
+    {
+      "paths": [
+        "lib/nebrio-desktop.png"
+      ],
+      "kinds": [
+        "picture"
+      ],
+      "why": "The owner's own drawing."
+    },
+    {
+      "paths": [
+        "lib/app/{core-desktop,look-desktop,screens-desktop,desktop}-{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}{0,1,2,3,4,5,6,7,8,9,a,b,c,d,e,f}*.jar!/**/*.{png,xml}"
+      ],
+      "kinds": [
+        "picture",
+        "text"
+      ],
+      "why": "The app's icon."
+    },
+    {
+      "paths": [
+        "lib/app/skiko-awt-runtime-*.jar",
+        "lib/app/skiko-awt-runtime-*.jar!/META-INF/MANIFEST.MF"
+      ],
+      "kinds": [
+        "archive",
+        "text"
+      ],
+      "made": true,
+      "why": "What Gradle's part for Compose leaves of this jar once it has put the library beside it."
+    },
+    {
+      "paths": [
+        "lib/app/*skiko*.sha256"
+      ],
+      "made": true,
+      "why": "The library's sum, written beside it by the build."
+    }
+  ],
+  "byHand": [
+    "androidx",
+    "compose-multiplatform",
+    "font-atkinson-hyperlegible-next",
+    "font-cascadia-mono",
+    "font-noto-sans",
+    "font-plus-jakarta-sans",
+    "java-runtime",
+    "jbr-api",
+    "jetbrains-annotations",
+    "jspecify",
+    "kotlin",
+    "kotlinx",
+    "kotlinx-collections-immutable",
+    "kotlinx-coroutines",
+    "okhttp",
+    "okhttp-public-suffixes",
+    "okio",
+    "org-json",
+    "skia-dng-sdk",
+    "skia-expat",
+    "skia-freetype",
+    "skia-harfbuzz",
+    "skia-icu",
+    "skia-libjpeg-turbo",
+    "skia-libpng",
+    "skia-libwebp",
+    "skia-piex",
+    "skia-wuffs",
+    "skia-zlib",
+    "skiko",
+    "skiko-native"
+  ]
+}

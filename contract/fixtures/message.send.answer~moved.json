@@ -1,0 +1,18 @@
+{
+  "type": "answer",
+  "requestId": "r-sm-7c1e",
+  "to": "message.send",
+  "seq": 109,
+  "repeat": false,
+  "refused": {
+    "cause": "moved",
+    "says": "Codex has taken this over. Continue in its session.",
+    "retry": "no",
+    "moved": {
+      "to": "c0dec0de-bookbus",
+      "how": "moved_agent",
+      "old": "finished",
+      "at": 1797235200000
+    }
+  }
+}

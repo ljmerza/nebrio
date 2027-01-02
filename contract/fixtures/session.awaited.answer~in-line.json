@@ -1,0 +1,50 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-9",
+  "to": "session.awaited",
+  "seq": 2609,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-85",
+        "kind": "isolated",
+        "name": {
+          "text": "Compare two page breakers",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238140000,
+        "sessionId": "91b0aa42-choirbook",
+        "last": {
+          "text": "Bash make verses",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "lastAt": 1797238795000
+      },
+      {
+        "thingId": "th-86",
+        "kind": "isolated",
+        "name": {
+          "text": "Try the older breaker",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "in_line",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238560000
+      }
+    ],
+    "total": 2,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

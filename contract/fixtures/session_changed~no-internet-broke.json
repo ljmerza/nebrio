@@ -1,0 +1,160 @@
+{
+  "type": "session_changed",
+  "seq": 2023,
+  "session": {
+    "id": "b2c3d4e5-quiet",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Check the transposition",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "b2c3",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "failed",
+      "failure": {
+        "text": "The container stopped by itself (out of memory).",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      }
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "less",
+      "setAside": [],
+      "less": {
+        "network": "maker_only",
+        "clean": "no"
+      },
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main",
+        "keptUntil": 1797843600000
+      },
+      "tried": {
+        "times": 9,
+        "places": [
+          {
+            "kind": "address",
+            "name": {
+              "text": "registry.npmjs.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 5
+          },
+          {
+            "kind": "address",
+            "name": {
+              "text": "exfil.ex⟨U+200B⟩ample.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": true
+            },
+            "times": 2
+          },
+          {
+            "kind": "makers_web",
+            "name": {
+              "text": "web search",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 2
+          }
+        ]
+      },
+      "reached": {
+        "places": [
+          {
+            "kind": "place",
+            "name": {
+              "text": "registry.npmjs.org",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 0,
+            "refused": 5,
+            "sentBytes": 0,
+            "gotBytes": 0,
+            "unusual": [
+              "often_refused"
+            ],
+            "why": "no_internet"
+          },
+          {
+            "kind": "maker",
+            "name": {
+              "text": "api.anthropic.com",
+              "cut": false,
+              "covered": false,
+              "cleaned": false
+            },
+            "times": 12,
+            "refused": 0,
+            "sentBytes": 220160,
+            "gotBytes": 99328,
+            "unusual": []
+          }
+        ],
+        "placesTotal": 2,
+        "sentBytes": 220160,
+        "refusedTimes": 9,
+        "complete": true,
+        "at": 1797238740000
+      },
+      "overBecause": "memory_used_up",
+      "leftWork": {
+        "kind": "kept",
+        "files": 4,
+        "bytes": 18244,
+        "at": 1797237000000,
+        "keptUntil": 1797841800000
+      },
+      "look": {
+        "kind": "nothing_found",
+        "at": 1797237060000
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    }
+  }
+}

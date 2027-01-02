@@ -1,0 +1,9 @@
+{
+  "type": "server_log_changed",
+  "seq": 51,
+  "serverLog": {
+    "on": true,
+    "endsAt": 1797325200000,
+    "size": 20480
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "session.tool_server.switch",
+  "requestId": "r-sts-1",
+  "sessionId": "6b1f0e2a-choirbook",
+  "name": "linear",
+  "on": false,
+  "keepForNewSessions": false
+}

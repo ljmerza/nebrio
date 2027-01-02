@@ -1,0 +1,27 @@
+{
+  "name": "Claude Code",
+  "version": {
+    "in": "opt/nebrio-agents/claude-code/lib/node_modules/@anthropic-ai/claude-code/package.json",
+    "matches": "\"version\":\\s*\"([^\"]+)\""
+  },
+  "from": "https://www.npmjs.com/package/@anthropic-ai/claude-code",
+  "licence": "Its maker's own: Anthropic's Commercial Terms of Service",
+  "why": "Whoever builds the image has npm fetch it, unchanged, unless `AGENTS` names the other one or none. It isn't in the lockfile, since the newest one is taken.",
+  "covers": [
+    {
+      "paths": [
+        "opt/nebrio-agents/claude-code/**"
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "file": "claude-code-LICENSE.md"
+    },
+    {
+      "in": "opt/nebrio-agents/claude-code/**/{LICENSE*,LICENCE*,NOTICE*,COPYING*}",
+      "ifThere": true
+    }
+  ],
+  "note": "It is Anthropic's program and not part of Nebrio. An image that holds it isn't yours to pass on unless those terms let you."
+}

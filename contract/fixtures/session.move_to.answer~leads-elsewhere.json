@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-27",
+  "to": "session.move_to",
+  "seq": 2326,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "Not started: ~/code/new-clone/.claude/settings.json brings ANTHROPIC_AUTH_TOKEN, and with it this session wouldn't run on \"Basalt relay\". Take ANTHROPIC_AUTH_TOKEN out there, or choose something else to run on.",
+    "retry": "no",
+    "field": "runsOn"
+  }
+}

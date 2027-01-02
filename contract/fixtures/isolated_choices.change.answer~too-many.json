@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-29",
+  "to": "isolated_choices.change",
+  "seq": 528,
+  "repeat": false,
+  "refused": {
+    "cause": "too_large",
+    "says": "There are 50 presets already. Remove one first.",
+    "retry": "no"
+  }
+}

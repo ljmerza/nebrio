@@ -1,0 +1,9 @@
+{
+  "type": "isolated_answers.take_back",
+  "requestId": "r-c4-31",
+  "agent": "claude_code",
+  "what": {
+    "kind": "folder",
+    "folder": "/home/priya/code/spokes"
+  }
+}

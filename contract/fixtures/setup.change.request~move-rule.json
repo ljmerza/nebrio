@@ -1,0 +1,12 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xn-7c1e",
+  "agent": "claude_code",
+  "level": "user",
+  "basedOn": "sha-91ab",
+  "change": {
+    "kind": "move_rule",
+    "id": "rl-1",
+    "toList": "ask"
+  }
+}

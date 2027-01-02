@@ -1,0 +1,11 @@
+#!/bin/sh
+# The short name: `nebrio nb …` of the program this lies in. Started through a link, that is where the link leads.
+self=$0
+while [ -L "$self" ]; do
+  to=$(readlink "$self")
+  case $to in
+    /*) self=$to ;;
+    *) self=$(dirname "$self")/$to ;;
+  esac
+done
+exec "$(dirname "$self")/nebrio" nb "$@"

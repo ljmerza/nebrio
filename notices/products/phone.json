@@ -1,0 +1,65 @@
+{
+  "ids": [
+    "nebrio-phone"
+  ],
+  "title": "the phone app",
+  "lists": [
+    "gradle"
+  ],
+  "notices": "assets/notices",
+  "own": [
+    {
+      "paths": [
+        "AndroidManifest.xml",
+        "classes*.dex",
+        "resources.arsc",
+        "res/**",
+        "DebugProbesKt.bin",
+        "kotlin/**/*.kotlin_builtins",
+        "META-INF/**",
+        "assets/dexopt/*"
+      ],
+      "kinds": [
+        "data",
+        "picture",
+        "text"
+      ],
+      "made": true,
+      "why": "Android's build makes these out of our code and the parts Gradle names."
+    },
+    {
+      "paths": [
+        "assets/atlas/icon/*.xml"
+      ],
+      "why": "The app's icon, the owner's own drawing."
+    }
+  ],
+  "byHand": [
+    "androidx",
+    "auto-value",
+    "camerax-native",
+    "compose-multiplatform",
+    "dagger",
+    "flatbuffers",
+    "font-atkinson-hyperlegible-next",
+    "font-cascadia-mono",
+    "font-noto-sans",
+    "font-plus-jakarta-sans",
+    "graphics-path-native",
+    "guava",
+    "inject",
+    "j2objc",
+    "jcip-annotations",
+    "jetbrains-annotations",
+    "jspecify",
+    "jsr305",
+    "kotlin",
+    "kotlinx",
+    "kotlinx-collections-immutable",
+    "kotlinx-coroutines",
+    "libyuv",
+    "okhttp",
+    "okhttp-public-suffixes",
+    "okio"
+  ]
+}

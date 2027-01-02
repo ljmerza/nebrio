@@ -1,0 +1,23 @@
+{
+  "for": "maven:org.jetbrains.kotlin:kotlin-stdlib@2.4.21",
+  "licence": "Apache-2.0, and for parts of kotlin.time BSD-3-Clause and of kotlin.math BSL-1.0",
+  "why": "license/README.md of github.com/JetBrains/kotlin at v2.4.21 names what others made in the standard library for Java: the collections (GWT), kotlin.time (ThreeTenBp), UnsignedJVM.kt (Guava) and MathJVM.kt (Boost). The jar says nothing of it.",
+  "texts": [
+    {
+      "file": "Apache-2.0.txt"
+    },
+    {
+      "file": "kotlin-threetenbp-LICENSE.txt"
+    },
+    {
+      "file": "kotlin-boost-LICENSE.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright 2010-2026 JetBrains s.r.o. and Kotlin Programming Language contributors.",
+    "Copyright 2007 Google Inc.",
+    "Copyright (c) 2007-present, Stephen Colebourne & Michael Nascimento Santos",
+    "Copyright 2011 The Guava Authors",
+    "Copyright Eric Ford & Hubert Holin 2001."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-c2-65",
+  "to": "sealed.kept.read",
+  "seq": 562,
+  "repeat": false,
+  "ok": {
+    "readAt": 1797238800000,
+    "revision": "kr-0",
+    "copies": [],
+    "copiesTotal": 0,
+    "copiesBytes": 0,
+    "packages": {
+      "count": 0,
+      "bytes": 0,
+      "mostBytes": 10737418240
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1un",
+  "to": "schedule.run_now",
+  "seq": 2400,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "Removed on another device.",
+    "retry": "no"
+  }
+}

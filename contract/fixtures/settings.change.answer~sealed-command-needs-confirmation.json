@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-1wh",
+  "to": "settings.change",
+  "seq": 2466,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-sealed-command-on-10",
+      "kind": "sealed_command_on",
+      "says": "A command on attic-box may then start isolated sessions: typed by you, or by an agent that decides so by itself.",
+      "warning": "An agent that was led astray could start them too. They can use the isolated sessions' sign-in, and so use up your limits; one with the internet could send that sign-in away.",
+      "expiresAt": 1797239100000
+    }
+  }
+}

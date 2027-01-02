@@ -1,0 +1,20 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-36",
+  "to": "provider.check",
+  "seq": 2329,
+  "repeat": false,
+  "ok": {
+    "result": "works",
+    "models": [
+      {
+        "id": "basalt/large",
+        "label": "Basalt Large"
+      },
+      {
+        "id": "basalt/small",
+        "label": "Basalt Small"
+      }
+    ]
+  }
+}

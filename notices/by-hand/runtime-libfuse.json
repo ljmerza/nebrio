@@ -1,0 +1,19 @@
+{
+  "name": "libfuse in the AppImage runtime",
+  "version": "3.15.0",
+  "from": "https://github.com/libfuse/libfuse",
+  "licence": "LGPL-2.1",
+  "why": "It is linked into the program at the beginning of an AppImage. The version stands in its makers' build script. Only files of lib/ and include/ are linked, which LICENSE puts under the LGPL. The holder is named in lib/fuse.c.",
+  "texts": [
+    {
+      "file": "libfuse-LICENSE.txt"
+    },
+    {
+      "file": "libfuse-LGPL2.txt"
+    }
+  ],
+  "copyright": [
+    "Copyright (C) 2001-2007 Miklos Szeredi <miklos@szeredi.hu>"
+  ],
+  "note": "You may change this library and build the runtime anew with it. Its source: https://github.com/libfuse/libfuse/releases/download/fuse-3.15.0/fuse-3.15.0.tar.xz. The change its makers put on it (patches/libfuse/mount.c.diff), the runtime's own source and how it is built: https://github.com/AppImage/type2-runtime/tree/20251108"
+}

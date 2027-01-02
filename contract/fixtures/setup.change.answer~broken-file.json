@@ -1,0 +1,15 @@
+{
+  "type": "answer",
+  "requestId": "r-1t1",
+  "to": "setup.change",
+  "seq": 2342,
+  "repeat": false,
+  "refused": {
+    "cause": "file_refused",
+    "says": "The settings file can't be read as JSON. Mend it at the computer.",
+    "retry": "no",
+    "file": {
+      "why": "in_words"
+    }
+  }
+}

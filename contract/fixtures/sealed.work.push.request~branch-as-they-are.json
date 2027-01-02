@@ -1,0 +1,12 @@
+{
+  "type": "sealed.work.push",
+  "sessionId": "e7e7e7e7-copy",
+  "digest": "ede70afe13aa7886be3d01f921563385a130b5380d102d83e52ce611aa124df1",
+  "placeMark": "pm-3",
+  "branch": "nebrio/Cut-the-rehearsal-recordings",
+  "commits": "as_they_are",
+  "title": "Cut the rehearsal recordings into songs",
+  "text": "",
+  "leaveOut": [],
+  "requestId": "r-c2-46"
+}

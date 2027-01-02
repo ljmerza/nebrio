@@ -1,0 +1,65 @@
+{
+  "type": "answer",
+  "requestId": "r-xa-7c1f",
+  "to": "models.list",
+  "seq": 210,
+  "repeat": false,
+  "ok": {
+    "usual": {
+      "id": "opus",
+      "label": "Opus 5.5"
+    },
+    "models": [
+      {
+        "model": {
+          "id": "opus",
+          "label": "Opus 5.5"
+        },
+        "purpose": "For most work, the hard parts too",
+        "contextTokens": 1000000,
+        "price": {
+          "in": {
+            "microUsd": 4000000
+          },
+          "out": {
+            "microUsd": 20000000
+          }
+        },
+        "free": false,
+        "week": {
+          "usedPercent": 100,
+          "atLimit": true
+        },
+        "hasNewer": false
+      },
+      {
+        "model": {
+          "id": "sonnet",
+          "label": "Sonnet 5.5"
+        },
+        "purpose": "For work you know the way of",
+        "contextTokens": 1000000,
+        "free": false,
+        "hasNewer": false
+      },
+      {
+        "model": {
+          "id": "claude-opus-4-1",
+          "label": "Opus 4.1"
+        },
+        "contextTokens": 200000,
+        "free": false,
+        "hasNewer": true
+      }
+    ],
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "readAt": 1797238800000,
+    "gap": "Claude Code can't be asked just now. These are the models it offered when it last was."
+  }
+}

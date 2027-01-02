@@ -1,0 +1,65 @@
+{
+  "type": "session_changed",
+  "seq": 2062,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Print the alto parts",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "at_rest",
+      "outcome": "stopped"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "stop": {
+      "wall": {
+        "kind": "account",
+        "agent": "claude_code",
+        "trouble": {
+          "kind": "pay",
+          "errand": "balance",
+          "page": "https://console.example.com/billing"
+        }
+      },
+      "since": 1797238200000,
+      "whatNext": {
+        "kind": "something_first",
+        "first": "pay"
+      }
+    },
+    "goOnSwitch": true
+  }
+}

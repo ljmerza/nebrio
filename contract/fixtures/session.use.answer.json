@@ -1,0 +1,29 @@
+{
+  "type": "answer",
+  "requestId": "r-ux-7c1e",
+  "to": "session.use",
+  "seq": 153,
+  "repeat": false,
+  "ok": {
+    "memory": {
+      "kind": "share",
+      "percent": 58,
+      "certain": true
+    },
+    "tokens": {
+      "fresh": 120311,
+      "written": 40210,
+      "reread": 2100431,
+      "output": 31004
+    },
+    "cost": {
+      "amount": {
+        "microUsd": 3412000
+      },
+      "saidByAgent": true,
+      "partlyUnpriced": false
+    },
+    "usesPlanWindows": true,
+    "readAt": 1797238800000
+  }
+}

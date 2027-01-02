@@ -1,0 +1,12 @@
+{
+  "type": "setup.change",
+  "requestId": "r-xs-7c1e",
+  "agent": "codex",
+  "level": "codex_config",
+  "basedOn": "rev-c-1",
+  "change": {
+    "kind": "tool_server_switch",
+    "name": "linear",
+    "on": false
+  }
+}

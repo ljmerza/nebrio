@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-1mt",
+  "to": "agent.update.switch",
+  "seq": 2118,
+  "repeat": false,
+  "refused": {
+    "cause": "gone",
+    "says": "Copilot isn't installed on attic-box any more.",
+    "retry": "no"
+  }
+}

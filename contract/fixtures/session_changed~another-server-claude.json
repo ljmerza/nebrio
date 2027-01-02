@@ -1,0 +1,98 @@
+{
+  "type": "session_changed",
+  "seq": 2011,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Book the stage piano",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "ask"
+    },
+    "asks": [
+      {
+        "id": "ask-tc-1",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238760000,
+        "announceAt": 1797238760000,
+        "silence": {
+          "then": "terminal_keeps",
+          "at": 1797239060000
+        },
+        "leftStack": true,
+        "digest": "8fe5615f55ee958b7ff124eaf27ef335061958c137d1e01564a280973c803092",
+        "kind": "tool",
+        "tool": "mcp__village_calendar__create_booking_for_shared_equipment",
+        "action": {
+          "kind": "other",
+          "summary": "create_booking_for_shared_equipment (village_calendar)",
+          "input": {
+            "thing": "stage piano",
+            "day": "2026-12-19"
+          }
+        },
+        "whole": true,
+        "cleaned": false,
+        "ruleOffers": [],
+        "short": {
+          "text": "Village calendar: book the stage piano on 19 December",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "answers": [
+          "allow_once",
+          "refuse"
+        ]
+      }
+    ],
+    "queue": [
+      {
+        "messageId": "m-typed-4",
+        "text": "The upright will do, too.",
+        "attachments": [],
+        "writtenAt": 1797238770000,
+        "where": "kept_by_server",
+        "heldBecause": "ask_open",
+        "changeable": true
+      }
+    ],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "callsOut": {
+      "running": 0,
+      "background": 0
+    }
+  }
+}

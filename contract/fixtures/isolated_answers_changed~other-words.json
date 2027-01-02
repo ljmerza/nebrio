@@ -1,0 +1,68 @@
+{
+  "type": "isolated_answers_changed",
+  "seq": 724,
+  "answers": [
+    {
+      "agent": "claude_code",
+      "version": "2.1.380",
+      "questions": [
+        {
+          "question": "welcome",
+          "says": "Claude Code greets whoever starts it for the first time, and asks which look its terminal is to have. Your answer is given in every isolated session here.",
+          "words": "Welcome to Claude Code\n\nChoose the text style that looks best with your terminal\n\nSecurity notes:\n1. Claude can make mistakes. You should always review Claude's responses, especially when running code.\n2. Due to prompt injection risks, only use it with code you trust.",
+          "choices": [
+            {
+              "id": "dark",
+              "label": "Dark mode"
+            },
+            {
+              "id": "light",
+              "label": "Light mode"
+            },
+            {
+              "id": "dark-daltonized",
+              "label": "Dark mode (colorblind-friendly)"
+            }
+          ],
+          "digest": "9a8e50cac37a8b5345de0753b404abe502179f27af391426f9b11e06d6c2e4f4",
+          "answered": {
+            "at": 1797152400000,
+            "by": {
+              "kind": "device",
+              "deviceId": "dev-phone-1",
+              "deviceName": "Priya's phone"
+            },
+            "choice": "dark"
+          }
+        },
+        {
+          "question": "works_unasked",
+          "says": "In an isolated session Claude Code works without asking before each step. That is only for isolated sessions here, never for others.",
+          "words": "WARNING: Claude Code running in Bypass Permissions mode\n\nIn Bypass Permissions mode, Claude Code will not ask for your approval before running potentially dangerous commands.\nThis mode should only be used in a sandboxed container/VM that has restricted internet access and can easily be restored if damaged.\n\nBy proceeding, you accept all responsibility for actions taken while running in Bypass Permissions mode.\n\nLogs of this mode may be kept for 30 days.",
+          "digest": "fcac243a2018a02b4284238b9cb510b67a8d830d7ed1c9dda6394cce60f47f2c"
+        }
+      ],
+      "folders": [
+        {
+          "folder": "/home/priya/code/choirbook",
+          "at": 1797238680000,
+          "by": {
+            "kind": "device",
+            "deviceId": "dev-phone-1",
+            "deviceName": "Priya's phone"
+          }
+        },
+        {
+          "folder": "/home/priya/code/spokes",
+          "at": 1797152400000,
+          "by": {
+            "kind": "device",
+            "deviceId": "dev-desk-1",
+            "deviceName": "Priya's desktop"
+          }
+        }
+      ],
+      "foldersTotal": 2
+    }
+  ]
+}

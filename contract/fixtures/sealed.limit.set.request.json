@@ -1,0 +1,8 @@
+{
+  "type": "sealed.limit.set",
+  "requestId": "r-1wk",
+  "limit": {
+    "kind": "up_to",
+    "count": 3
+  }
+}

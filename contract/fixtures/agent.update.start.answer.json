@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-yi-7c1e",
+  "to": "agent.update.start",
+  "seq": 222,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-c1-5",
+  "to": "session.move_provider",
+  "seq": 484,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "says": "This session has no internet, and another provider would be one more place it reaches. Start a new one instead.",
+    "retry": "no"
+  }
+}

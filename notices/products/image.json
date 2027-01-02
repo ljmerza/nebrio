@@ -1,0 +1,70 @@
+{
+  "ids": [
+    "nebrio-host-image"
+  ],
+  "title": "the server in a container",
+  "lists": [
+    "system"
+  ],
+  "madeOf": [
+    {
+      "product": "host",
+      "at": "opt/nebrio-host/program"
+    }
+  ],
+  "notices": "opt/nebrio-host/program",
+  "own": [
+    {
+      "paths": [
+        "opt/nebrio-host/program/.npmrc",
+        "opt/nebrio-host/program/container/{address,healthy,own,prepare}.ts",
+        "opt/nebrio-host/program/container/first.sh",
+        "opt/nebrio-host/program/server/*/*.md"
+      ],
+      "why": "What makes the server run in a container, and our own pages beside the parts of the server (container/Dockerfile.dockerignore lets them in)."
+    },
+    {
+      "paths": [
+        "opt/nebrio-agents/{claude-code,codex}.sha256"
+      ],
+      "made": true,
+      "why": "The sums of the agents' files, written while the image is built."
+    },
+    {
+      "paths": [
+        ".dockerenv",
+        "dev/**",
+        "etc/**",
+        "root/.*",
+        "var/{cache,lib}/**"
+      ],
+      "kinds": [
+        "data",
+        "text"
+      ],
+      "made": true,
+      "why": "The books and settings that installing packages and starting a container write."
+    }
+  ],
+  "system": {
+    "ca-certificates": "Whom an encrypted connection may trust: for git and the agents' commands.",
+    "curl": "What the agents' commands fetch with.",
+    "git": "The projects; what changed; copies for sessions.",
+    "less": "git shows long output with it.",
+    "openssh-client": "git over ssh.",
+    "procps": "`ps` and `pkill` for the agents' commands.",
+    "ripgrep": "Searching in projects.",
+    "tzdata": "The time zone the owner names.",
+    "util-linux": "`flock`, by which one container holds a volume."
+  },
+  "systemOnSome": {
+    "libatomic1": "Node's own image puts it in where its program was built to ask for it: that goes by the processor. Seen: not on x86-64."
+  },
+  "byHand": [
+    "claude-code",
+    "codex",
+    "docker-node",
+    "nodejs-in-image",
+    "yarn"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "speech.failed",
+  "takeId": "take-1",
+  "why": "hiccups",
+  "says": "It has hiccups."
+}

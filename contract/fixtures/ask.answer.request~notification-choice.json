@@ -1,0 +1,19 @@
+{
+  "type": "ask.answer",
+  "requestId": "r-aa-n1",
+  "sessionId": "6b1f0e2a-choirbook",
+  "askId": "ask-q-77",
+  "digest": "4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c",
+  "reply": {
+    "kind": "answer",
+    "answers": [
+      {
+        "questionId": "q1",
+        "chosen": [
+          1
+        ]
+      }
+    ]
+  },
+  "via": "notification"
+}

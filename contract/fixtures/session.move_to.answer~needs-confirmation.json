@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-22",
+  "to": "session.move_to",
+  "seq": 2321,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "This needs your approval.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-ro-2",
+      "kind": "other_entry",
+      "says": "The session moves from \"Home\" to \"Orchard key\". Claude Code reads the whole conversation again there and goes on as a new session; the one on \"Home\" ends and stays as it is.",
+      "warning": "Anthropic sees what you and Claude Code write. You pay Anthropic for what is used, apart from any subscription.",
+      "expiresAt": 1797239400000
+    }
+  }
+}

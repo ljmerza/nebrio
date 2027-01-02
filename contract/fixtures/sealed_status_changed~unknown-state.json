@@ -1,0 +1,24 @@
+{
+  "type": "sealed_status_changed",
+  "seq": 152,
+  "status": {
+    "container": {
+      "state": "podman_only",
+      "says": "Only Podman was found."
+    },
+    "signIn": {
+      "state": "ready",
+      "endsAt": 1828774800000
+    },
+    "canStart": true,
+    "checkedAt": 1797238800000,
+    "gpu": false,
+    "images": [
+      {
+        "image": "with_tools",
+        "state": "ready",
+        "builtAt": 1797152400000
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Never woken by the system (updatePeriodMillis 0): the app redraws it when what it shows changes (WidgetDrawer).
+     Android 12 (API 31)+ takes its size from targetCellWidth/Height and draws the widget itself (previewLayout) in the list to choose from. Android 10 and 11
+     know neither: the size there comes from minWidth/minHeight, and the list shows the app's icon, since no picture is declared (previewImage).
+     Lint's UnusedAttribute warnings are about those three. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="70dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget"
+    android:previewLayout="@layout/widget"
+    android:description="@string/widget_description"
+    android:widgetCategory="home_screen" />

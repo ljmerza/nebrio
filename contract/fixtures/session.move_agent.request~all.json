@@ -1,0 +1,8 @@
+{
+  "type": "session.move_agent",
+  "requestId": "r-1v8",
+  "sessionId": "6b1f0e2a-choirbook",
+  "tell": {
+    "what": "all"
+  }
+}

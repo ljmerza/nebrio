@@ -1,0 +1,13 @@
+{
+  "for": "maven:org.json:json@20260814",
+  "licence": "Public domain",
+  "why": "Its jar has no text; this is the file LICENSE of github.com/stleary/JSON-java at the tag 20260814.",
+  "texts": [
+    {
+      "file": "JSON-java-LICENSE.txt"
+    }
+  ],
+  "copyright": [
+    "No copyright is claimed: in the public domain"
+  ]
+}

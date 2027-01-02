@@ -1,0 +1,98 @@
+{
+  "type": "session_changed",
+  "seq": 2020,
+  "session": {
+    "id": "a1b2c3d4-alone",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Rename the voices",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "a1b2",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "menu"
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main"
+      }
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    },
+    "menu": {
+      "kind": "choices",
+      "showingId": "show-41",
+      "question": {
+        "text": "Install the terminal's key bindings?",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "options": [
+        {
+          "label": {
+            "text": "Yes",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "current": false
+        },
+        {
+          "label": {
+            "text": "No",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "current": true
+        }
+      ],
+      "multiple": false,
+      "more": false,
+      "answersItself": {
+        "at": 1797238920000,
+        "index": 1
+      }
+    }
+  }
+}

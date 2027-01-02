@@ -1,0 +1,7 @@
+{
+  "for": "maven:com.squareup.okio:*",
+  "why": "Its jar names nobody. The line stood in the sources of okio-jvm 3.6.0, the last that were read.",
+  "copyright": [
+    "Copyright (C) 2014-2023 Square, Inc."
+  ]
+}

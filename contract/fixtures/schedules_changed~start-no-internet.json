@@ -1,0 +1,44 @@
+{
+  "type": "schedules_changed",
+  "seq": 2408,
+  "schedules": [
+    {
+      "id": "sch-start-no-internet",
+      "revision": "sr-1",
+      "what": {
+        "kind": "start",
+        "folder": "/home/priya/code/choirbook",
+        "agent": "claude_code",
+        "caution": "skip_asking",
+        "firstMessage": {
+          "text": "Print every part once and mend what doesn't fit its page.",
+          "attachments": []
+        },
+        "sealed": {
+          "network": "less",
+          "readFolders": [],
+          "onCopy": true,
+          "less": {
+            "network": "maker_only",
+            "clean": "project_left_out_too"
+          }
+        }
+      },
+      "when": {
+        "kind": "daily",
+        "time": "23:40"
+      },
+      "paused": false,
+      "state": {
+        "kind": "waiting"
+      },
+      "failuresInRow": 0,
+      "setBy": {
+        "deviceId": "dev-91c4e2",
+        "deviceName": "Priya's phone"
+      },
+      "setAt": 1796720400000,
+      "nextAt": 1797291600000
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3051",
+  "to": "schedule.pause",
+  "seq": 3051,
+  "repeat": false,
+  "refused": {
+    "cause": "feature_off",
+    "says": "Codex can't be held to a list of places here, so it isn't started that way.",
+    "retry": "no"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-cf-2",
+  "to": "changes.follow",
+  "seq": 120,
+  "repeat": false,
+  "refused": {
+    "cause": "wait_first",
+    "says": "Four pages of changes are open already; close one first.",
+    "retry": "later",
+    "retryAfterSeconds": 30
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "server_update_changed",
+  "seq": 2456,
+  "serverUpdate": {
+    "switch": {
+      "available": true,
+      "on": true
+    },
+    "now": "idle",
+    "lastLookedAt": 1797237600000,
+    "failure": {
+      "release": "1.1.0",
+      "why": "moths",
+      "says": "Holes everywhere.",
+      "at": 1797237600000,
+      "nextTryAt": null
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "for": "maven:org.jetbrains.{compose,androidx}*:*",
+  "why": "JetBrains publishes AndroidX's Compose for other systems. Its jar names nobody. Every file with a holder in the sources of org.jetbrains.compose.ui:ui-desktop 1.12.1 and org.jetbrains.compose.desktop:desktop-jvm 1.12.1 names this one.",
+  "copyright": [
+    "Copyright The Android Open Source Project (the years differ from file to file)"
+  ]
+}

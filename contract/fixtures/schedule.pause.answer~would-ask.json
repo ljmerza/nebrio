@@ -1,0 +1,13 @@
+{
+  "type": "answer",
+  "requestId": "r-f3-3057",
+  "to": "schedule.pause",
+  "seq": 3057,
+  "repeat": false,
+  "refused": {
+    "cause": "would_ask",
+    "says": "Claude Code would ask whether to trust this folder. Start a session there once from the app, then start the schedule again.",
+    "retry": "no",
+    "wouldAsk": "trust"
+  }
+}

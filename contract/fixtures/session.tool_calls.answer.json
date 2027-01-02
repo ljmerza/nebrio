@@ -1,0 +1,68 @@
+{
+  "type": "answer",
+  "requestId": "r-c4-2",
+  "to": "session.tool_calls",
+  "seq": 704,
+  "repeat": false,
+  "ok": {
+    "calls": [
+      {
+        "callId": "tc-3",
+        "server": {
+          "text": "tests",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "run_suite",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238488000,
+        "where": "background",
+        "canStop": true
+      },
+      {
+        "callId": "tc-7",
+        "server": {
+          "text": "github",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "search_issues",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238759000,
+        "where": "turn",
+        "canStop": false
+      },
+      {
+        "callId": "tc-8",
+        "server": {
+          "text": "github",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "tool": {
+          "text": "search_code",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "startedAt": 1797238788000,
+        "where": "turn",
+        "canStop": false,
+        "helperId": "agent-b11"
+      }
+    ],
+    "total": 3,
+    "readAt": 1797238800000
+  }
+}

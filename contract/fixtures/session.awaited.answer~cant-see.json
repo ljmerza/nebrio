@@ -1,0 +1,33 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-8",
+  "to": "session.awaited",
+  "seq": 2608,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-81",
+        "kind": "helper",
+        "name": {
+          "text": "Look through the older books",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": true,
+        "canSay": false,
+        "startedAt": 1797238500000,
+        "helperId": "0199-thread"
+      }
+    ],
+    "total": 1,
+    "readAt": 1797238800000,
+    "cantSee": [
+      "commands",
+      "agent_programs",
+      "left_running"
+    ]
+  }
+}

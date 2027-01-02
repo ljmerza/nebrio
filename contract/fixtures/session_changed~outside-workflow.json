@@ -1,0 +1,76 @@
+{
+  "type": "session_changed",
+  "seq": 2114,
+  "session": {
+    "id": "6b1f0e2a-choirbook",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Lend out the scores",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "first_message"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "6b1f",
+    "place": "own_terminal",
+    "control": "types",
+    "caution": "ask",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "ask"
+    },
+    "asks": [
+      {
+        "kind": "outside",
+        "id": "ask-out-2114",
+        "sessionId": "6b1f0e2a-choirbook",
+        "openedAt": 1797238795000,
+        "announceAt": 1797238795000,
+        "silence": {
+          "then": "waits"
+        },
+        "leftStack": false,
+        "short": {
+          "text": "Wants to run a workflow on your computer: its agents can't be isolated",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "answers": [
+          "allow_once",
+          "refuse"
+        ],
+        "digest": "fff854e2b3d1a9546a9d2e9fae1b1efdad207980f241d14c660e35764f483972",
+        "what": "workflow",
+        "task": "Workflow \"concert-check\": 3 steps, up to 6 agents\n1. read every singer's part\n2. mend what is wrong\n3. write the summary",
+        "whole": true,
+        "cleaned": false
+      }
+    ],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238795000,
+    "waitsSince": 1797238795000,
+    "canStop": true,
+    "agentBehind": false
+  }
+}

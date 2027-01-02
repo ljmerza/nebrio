@@ -1,0 +1,26 @@
+{
+  "type": "answer",
+  "requestId": "r-cd-2",
+  "to": "changes.diff",
+  "seq": 125,
+  "repeat": false,
+  "ok": {
+    "kind": "text",
+    "how": "made",
+    "path": "data/big.csv",
+    "cut": true,
+    "totalLines": 250000,
+    "hunks": [
+      {
+        "oldStart": 0,
+        "newStart": 1,
+        "lines": [
+          "+id,name,voice",
+          "+1,ann,alto"
+        ]
+      }
+    ],
+    "added": 5000,
+    "removed": 0
+  }
+}

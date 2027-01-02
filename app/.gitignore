@@ -1,0 +1,16 @@
+# Beside the lines of ../.gitignore, which hold here too: the same kind of lines, for what the app's build and its tests make.
+
+# Gradle's and Kotlin's own, and all that is built
+.gradle/
+.kotlin/
+build/
+*.class
+*.hprof
+
+# Drawn anew by every run of the tests
+gallery/
+
+# Where this computer keeps Android's tools, and a signing key's words
+local.properties
+keystore.properties
+*.iml

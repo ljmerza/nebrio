@@ -1,0 +1,83 @@
+{
+  "type": "answer",
+  "requestId": "r-1lv",
+  "to": "account.check",
+  "seq": 2084,
+  "repeat": false,
+  "ok": {
+    "agent": "claude_code",
+    "version": "2.1.340",
+    "readiness": {
+      "ready": true
+    },
+    "account": {
+      "state": "stopped",
+      "trouble": {
+        "kind": "pay",
+        "errand": "balance",
+        "page": "https://console.example.com/billing"
+      },
+      "since": 1797238200000,
+      "occurrence": "oc-cc-1",
+      "says": "Your balance is used up."
+    },
+    "modelsOut": [],
+    "allowance": {
+      "state": "read",
+      "windows": [
+        {
+          "which": "short",
+          "lengthMinutes": 300,
+          "usedPercent": 27,
+          "resetsAt": 1797246000000,
+          "atLimit": false
+        },
+        {
+          "which": "week",
+          "lengthMinutes": 10080,
+          "usedPercent": 43,
+          "resetsAt": 1797584400000,
+          "atLimit": false
+        }
+      ],
+      "readAt": 1797238680000,
+      "trust": "fresh",
+      "perModel": {
+        "state": "missing"
+      }
+    },
+    "usualCaution": "ask",
+    "update": {
+      "standing": "behind",
+      "newest": "2.1.342",
+      "checkedAt": 1797220800000,
+      "fromPhone": {
+        "possible": true
+      },
+      "switch": {
+        "possible": true,
+        "on": false
+      },
+      "itself": "yes",
+      "history": [
+        {
+          "from": "2.1.338",
+          "to": "2.1.340",
+          "at": 1796720400000,
+          "how": "itself",
+          "result": "changed"
+        }
+      ]
+    },
+    "jobsBehind": 2,
+    "signInEnds": {
+      "reported": 1798016400000,
+      "earliest": 1797757200000
+    },
+    "health": {
+      "readAt": 1797237600000,
+      "canReport": true,
+      "problems": 1
+    }
+  }
+}

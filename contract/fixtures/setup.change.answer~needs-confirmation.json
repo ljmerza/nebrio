@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-y9-7c1e",
+  "to": "setup.change",
+  "seq": 217,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "Hooks run commands on attic-box.",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-su-1",
+      "kind": "setup_risky",
+      "says": "This adds a hook that runs on every prompt:",
+      "command": "\"hooks\": {\"UserPromptSubmit\": [{\"command\": \"~/bin/log-prompt.sh\"}]}",
+      "expiresAt": 1797239400000
+    }
+  }
+}

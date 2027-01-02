@@ -1,0 +1,5 @@
+{
+  "cause": "certificate_needed",
+  "says": "This device needs a new certificate.",
+  "retry": "now"
+}

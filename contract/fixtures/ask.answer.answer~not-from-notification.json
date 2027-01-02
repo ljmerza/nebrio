@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-aa-n1",
+  "to": "ask.answer",
+  "seq": 181,
+  "repeat": false,
+  "refused": {
+    "cause": "forbidden",
+    "retry": "no",
+    "says": "This question takes more than one choice or your own words; open it in the app."
+  }
+}

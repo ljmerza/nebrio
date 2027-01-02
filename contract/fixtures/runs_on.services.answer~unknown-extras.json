@@ -1,0 +1,29 @@
+{
+  "type": "answer",
+  "requestId": "r-ro-3",
+  "to": "runs_on.services",
+  "seq": 2307,
+  "repeat": false,
+  "ok": {
+    "services": [
+      {
+        "serviceId": "deepseek",
+        "name": "DeepSeek",
+        "addresses": [
+          {
+            "address": "https://api.deepseek.com/anthropic"
+          }
+        ],
+        "key": "two_keys",
+        "sees": "DeepSeek sees what you and Claude Code write, not Anthropic.",
+        "paid": "You pay DeepSeek, by its own terms.",
+        "notes": [
+          "It may not do everything Claude Code does with Anthropic's own models.",
+          "Names beginning claude-opus mean its large model, other claude names its fast one.",
+          "Its large model can't read pictures."
+        ],
+        "since": 2027
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "type": "session_changed",
+  "seq": 2019,
+  "session": {
+    "id": "a1b2c3d4-alone",
+    "agent": "claude_code",
+    "name": {
+      "text": {
+        "text": "Rename the voices",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      },
+      "source": "given"
+    },
+    "project": {
+      "folder": "/home/priya/code/choirbook",
+      "name": "choirbook",
+      "folderAccess": "open"
+    },
+    "shortId": "a1b2",
+    "place": "server",
+    "control": "runs",
+    "caution": "skip_asking",
+    "model": {
+      "id": "claude-opus-5-5",
+      "label": "Opus 5.5"
+    },
+    "provider": {
+      "id": "subscription",
+      "name": "Claude subscription"
+    },
+    "state": {
+      "kind": "asks_you",
+      "by": "question_in_words",
+      "question": {
+        "text": "Which of the two page formats do you want?",
+        "cut": false,
+        "covered": false,
+        "cleaned": false
+      }
+    },
+    "asks": [],
+    "queue": [],
+    "refusedCalls": 0,
+    "backgroundCommands": {
+      "running": 0,
+      "cantTell": 0
+    },
+    "stirredAt": 1797238620000,
+    "waitsSince": 1797238620000,
+    "canStop": true,
+    "agentBehind": false,
+    "sealed": {
+      "network": "internet_only",
+      "setAside": [],
+      "copy": {
+        "real": "/home/priya/code/choirbook",
+        "beganAtCommit": "4f1c9a7be2d05836a1f7c4e98b3d620571ace8f4",
+        "beganOnBranch": "main"
+      },
+      "answeredAlone": [
+        {
+          "question": {
+            "text": "Use the project's settings file?",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "choice": {
+            "text": "No, go on without it",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "at": 1797235800000,
+          "how": "beforehand"
+        },
+        {
+          "question": {
+            "text": "The editor plugin isn't there. Install it?",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "choice": {
+            "text": "No",
+            "cut": false,
+            "covered": false,
+            "cleaned": false
+          },
+          "at": 1797237600000,
+          "how": "after_waiting"
+        }
+      ]
+    },
+    "startedBy": {
+      "kind": "device",
+      "deviceId": "dev-91c4e2",
+      "deviceName": "Priya's phone"
+    },
+    "lastWords": {
+      "text": "Which of the two page formats do you want?",
+      "cut": false,
+      "covered": false,
+      "cleaned": false
+    }
+  }
+}

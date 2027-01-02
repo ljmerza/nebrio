@@ -1,0 +1,98 @@
+{
+  "type": "answer",
+  "requestId": "r-aw-4",
+  "to": "session.awaited",
+  "seq": 2604,
+  "repeat": false,
+  "ok": {
+    "things": [
+      {
+        "thingId": "th-43",
+        "kind": "command",
+        "name": {
+          "text": "Rebuild on every change",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": false,
+        "canSay": true,
+        "startedAt": 1797216000000,
+        "whyNot": "too_long",
+        "alike": {
+          "text": "npm run watch",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-41",
+        "kind": "command",
+        "name": {
+          "text": "Start the page server for trying",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": false,
+        "canSay": true,
+        "startedAt": 1797220080000,
+        "whyNot": "person",
+        "alike": {
+          "text": "make listen-again",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-42",
+        "kind": "command",
+        "name": {
+          "text": "Follow the server's log",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": false,
+        "canSay": true,
+        "startedAt": 1797228000000,
+        "whyNot": "alike",
+        "alike": {
+          "text": "tail -f server.log",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      },
+      {
+        "thingId": "th-44",
+        "kind": "command",
+        "name": {
+          "text": "python3 -m http.server",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "state": "running",
+        "counts": false,
+        "canSay": true,
+        "startedAt": 1797231600000,
+        "whyNot": "nobody_told",
+        "alike": {
+          "text": "python# -m http.server",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        }
+      }
+    ],
+    "total": 4,
+    "readAt": 1797238800000,
+    "cantSee": []
+  }
+}

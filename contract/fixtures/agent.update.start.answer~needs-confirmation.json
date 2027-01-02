@@ -1,0 +1,19 @@
+{
+  "type": "answer",
+  "requestId": "r-yj-7c1e",
+  "to": "agent.update.start",
+  "seq": 223,
+  "repeat": false,
+  "refused": {
+    "cause": "needs_confirmation",
+    "says": "Update Claude Code?",
+    "retry": "no",
+    "confirmation": {
+      "id": "cf-au-1",
+      "kind": "agent_update",
+      "says": "Claude Code 2.1.340 → 2.1.342 with its own updater. 3 sessions are running; they keep the version they began with.",
+      "command": "claude update",
+      "expiresAt": 1797239400000
+    }
+  }
+}

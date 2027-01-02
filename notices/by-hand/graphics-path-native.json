@@ -1,0 +1,11 @@
+{
+  "for": "maven:androidx.graphics:graphics-path@1.0.1",
+  "why": "Compiled from its own source; the names in it are its own and the system's.",
+  "covers": [
+    {
+      "paths": [
+        "**/libandroidx.graphics.path.so"
+      ]
+    }
+  ]
+}

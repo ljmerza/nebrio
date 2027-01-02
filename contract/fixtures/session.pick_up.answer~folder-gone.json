@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-u0-7c1e",
+  "to": "session.pick_up",
+  "seq": 134,
+  "repeat": false,
+  "refused": {
+    "cause": "folder_gone",
+    "says": "The folder /home/priya/code/bookbus-old is gone, so this session can't come back. It can still be read.",
+    "retry": "no"
+  }
+}

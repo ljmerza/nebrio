@@ -1,0 +1,12 @@
+{
+  "type": "message.send",
+  "requestId": "r-ms-n1",
+  "sessionId": "6b1f0e2a-choirbook",
+  "messageId": "m-n-0001",
+  "text": "Yes, go ahead and open the pull request.",
+  "attachments": [],
+  "via": "notification",
+  "ifStill": {
+    "lastReadableAt": 1797238400000
+  }
+}

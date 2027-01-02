@@ -1,0 +1,11 @@
+{
+  "type": "isolated_answers.take_back",
+  "requestId": "r-c4-33",
+  "agent": "claude_code",
+  "what": {
+    "kind": "everything_everywhere",
+    "inventedLater": {
+      "a": 1
+    }
+  }
+}

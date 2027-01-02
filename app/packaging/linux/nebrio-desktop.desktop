@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nebrio
+Comment=@SHORT@
+TryExec=@EXEC@
+Exec=@EXEC@ %u
+Icon=nebrio-desktop
+Terminal=false
+Categories=Development;
+MimeType=x-scheme-handler/nebrio;
+StartupWMClass=nebrio-desktop-MainKt

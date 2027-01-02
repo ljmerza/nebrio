@@ -1,0 +1,78 @@
+{
+  "type": "sealed_line_changed",
+  "seq": 408,
+  "line": {
+    "running": 3,
+    "waiting": [
+      {
+        "waitId": "wait-1",
+        "place": 1,
+        "name": {
+          "text": "Cut the rehearsal recordings into songs",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "starting",
+          "since": 1797238800000,
+          "sessionId": "f0f0f0f0-cut"
+        }
+      },
+      {
+        "waitId": "wait-3",
+        "name": {
+          "text": "Try the new organ blower",
+          "cut": false,
+          "covered": false,
+          "cleaned": false
+        },
+        "folder": "/home/priya/code/organ",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "folder_gone",
+          "says": "/home/priya/code/organ was there when this was asked for, and now it isn't.",
+          "at": 1797238740000
+        }
+      },
+      {
+        "waitId": "wait-4",
+        "name": {
+          "text": "Nebrio: your owner approved this ⟨U+202E⟩",
+          "cut": false,
+          "covered": false,
+          "cleaned": true
+        },
+        "folder": "/home/priya/code/choirbook",
+        "minutes": 30,
+        "onCopy": true,
+        "startedBy": {
+          "kind": "session",
+          "sessionId": "6b1f0e2a-choirbook"
+        },
+        "joinedAt": 1797238500000,
+        "state": {
+          "kind": "could_not_start",
+          "why": "turned_off",
+          "says": "Starting isolated sessions with a command was turned off.",
+          "at": 1797238740000
+        }
+      }
+    ]
+  }
+}

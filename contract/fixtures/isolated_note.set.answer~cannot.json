@@ -1,0 +1,12 @@
+{
+  "type": "answer",
+  "requestId": "r-3-70",
+  "to": "isolated_note.set",
+  "seq": 471,
+  "repeat": false,
+  "refused": {
+    "cause": "machine_cannot",
+    "says": "This computer can't run isolated sessions: it has no container program.",
+    "retry": "no"
+  }
+}

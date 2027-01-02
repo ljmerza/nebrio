@@ -1,0 +1,6 @@
+{
+  "type": "session.tool_call.stop",
+  "requestId": "r-c4-11",
+  "sessionId": "6b1f0e2a-choirbook",
+  "callId": "tc-3"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "answer",
+  "requestId": "r-1og",
+  "to": "signin.cancel",
+  "seq": 2177,
+  "repeat": false,
+  "ok": {
+    "done": true,
+    "already": true
+  }
+}
